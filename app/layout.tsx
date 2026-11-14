@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: '%s | BFF Frozen Corns — Exporter from India',
   },
   description:
-    'Baliraja Farm Fresh (BFF) — frozen vegetables exporter from India: IQF sweet corn, frozen okra cut & whole, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. FSSAI certified, APEDA registered. 50 MT/day IQF plant in Maharashtra. Bulk supply worldwide.',
+    'Baliraja Farm Fresh (BFF) — frozen vegetables exporter from India: IQF sweet corn, frozen okra cut & whole, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day IQF plant in Maharashtra. Bulk supply worldwide.',
   keywords: [
     'frozen vegetables exporter from India',
     'sweet corn exporter from India',
@@ -43,6 +43,8 @@ export const metadata: Metadata = {
     'BFF frozen corns',
     'frozen vegetables bulk export Maharashtra',
     'FSSAI certified frozen food India',
+    'HACCP certified frozen vegetables exporter India',
+    'ISO 22000 certified frozen food exporter India',
     'cold chain frozen food supplier India',
     'frozen vegetable manufacturer Maharashtra',
   ],
@@ -57,7 +59,7 @@ export const metadata: Metadata = {
     url: BASE_URL,
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter from India',
     description:
-      'Indian exporter of IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. FSSAI certified, APEDA registered. Trusted by buyers across Middle East, Europe & USA.',
+      'Indian exporter of IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Trusted by buyers across Middle East, Europe & USA.',
     siteName: 'BFF Frozen Corns — Baliraja Farm Fresh',
     images: [
       {
@@ -73,7 +75,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter India',
     description:
-      'IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli & more, exported from Indian farms. FSSAI certified, APEDA registered. Bulk supply worldwide.',
+      'IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli & more, exported from Indian farms. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Bulk supply worldwide.',
     images: ['/logo.png'],
   },
   robots: {
@@ -118,7 +120,7 @@ export default function RootLayout({
         },
         image: `${BASE_URL}/logo.png`,
         description:
-          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut and whole), bitter gourd, French fries, broccoli, baby corn, green peas, mixed vegetables and onion powder. FSSAI certified, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
+          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut and whole), bitter gourd, French fries, broccoli, baby corn, green peas, mixed vegetables and onion powder. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
         foundingDate: '2020',
         numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50 },
         address: {
@@ -167,7 +169,14 @@ export default function RootLayout({
           'Cold Chain Logistics',
           'Organic Farming',
           'Food Safety Standards',
+          'HACCP',
+          'ISO 22000 Food Safety Management',
         ],
+        hasCredential: ['HACCP', 'ISO 22000', 'FSSAI License', 'APEDA Registration', 'Importer Exporter Code (IEC)'].map((name) => ({
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'certification',
+          name,
+        })),
         areaServed: [
           'United Arab Emirates',
           'Saudi Arabia',
@@ -208,7 +217,7 @@ export default function RootLayout({
             name: 'Are you a sweet corn exporter from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. FSSAI certified, APEDA registered. Bulk supply to UAE, UK, USA, Germany and Asia.',
+              text: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Bulk supply to UAE, UK, USA, Germany and Asia.',
             },
           },
           {
@@ -265,6 +274,14 @@ export default function RootLayout({
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'We are a frozen vegetables exporter from India supplying a full IQF range: sweet corn kernels, frozen corn cobs, baby corn, frozen okra (cut and whole), frozen bitter gourd, frozen French fries, frozen broccoli, green peas and mixed vegetables. We also supply fresh onions, dry maize and onion powder from our certified facility in Ahilyanagar, Maharashtra, India.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for the Middle East, Europe, USA and other markets.',
             },
           },
           {

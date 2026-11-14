@@ -1,7 +1,8 @@
 'use client'
 
-import { useState } from 'react'
-import { Menu, X, Mail, Download, Phone } from 'lucide-react'
+import type { ReactNode } from 'react'
+import { Mail, Phone } from 'lucide-react'
+import SiteNav from '@/components/SiteNav'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
@@ -294,74 +295,27 @@ const products: Product[] = [
   },
 ]
 
-export default function ProductPage() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
+// Products 1–5 and 9–13 are frozen; 6–8 are fresh onions, dry maize and onion powder
+const NON_FROZEN_IDS = [6, 7, 8]
+
+export default function ProductPage({ children }: { children?: ReactNode }) {
   const params = useParams()
   const productId = parseInt(params.id as string)
   const product = products.find((p) => p.id === productId)
+  const isFrozen = !NON_FROZEN_IDS.includes(productId)
+  const relatedProducts = products
+    .filter((p) => p.id !== productId && NON_FROZEN_IDS.includes(p.id) === !isFrozen)
+    .slice(0, 4)
 
   const generateWhatsAppLink = (productName: string) => {
     const message = encodeURIComponent(`Hello Baliraja Farm Fresh, I'm interested in an export inquiry for ${productName}. Please share pricing and MOQ details.`)
     return `https://wa.me/917559258750?text=${message}`
   }
 
-  const NavBar = () => (
-    <nav className="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-amber-100">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          <Link href="/" className="flex items-center gap-3">
-            <Image src={brandIcon} alt="Baliraja Farm Fresh Logo" width={48} height={48} className="rounded-full" />
-            <span className="text-lg sm:text-xl font-bold text-gray-900 tracking-tight">Baliraja Farm Fresh</span>
-          </Link>
-
-          <div className="hidden md:flex items-center space-x-7">
-            <Link href="/" className="text-gray-700 hover:text-amber-600 transition-colors text-sm">Home</Link>
-            <Link href="/#about" className="text-gray-700 hover:text-amber-600 transition-colors text-sm">About</Link>
-            <Link href="/#export" className="text-amber-600 font-semibold hover:text-amber-700 transition-colors text-sm">Export</Link>
-            <Link href="/#products" className="text-gray-700 hover:text-amber-600 transition-colors text-sm">Products</Link>
-            <Link href="/#contact" className="text-gray-700 hover:text-amber-600 transition-colors text-sm">Contact</Link>
-            <a
-              href="/Baliraja.pdf"
-              download="Baliraja_Farm_Fresh_Brochure.pdf"
-              className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm px-4 py-2 rounded-md transition-colors"
-            >
-              <Download className="h-4 w-4" /> Download Brochure
-            </a>
-          </div>
-
-          <div className="md:hidden">
-            <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="text-gray-700 hover:text-amber-600" type="button" aria-label="Toggle menu">
-              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </button>
-          </div>
-        </div>
-
-        {isMenuOpen && (
-          <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
-              {[['/', 'Home'], ['/#about', 'About'], ['/#export', 'Export'], ['/#products', 'Products'], ['/#contact', 'Contact']].map(([href, label]) => (
-                <Link key={href} href={href} className="block px-3 py-2 text-gray-700 hover:text-amber-600 text-sm" onClick={() => setIsMenuOpen(false)}>
-                  {label}
-                </Link>
-              ))}
-              <a
-                href="/Baliraja.pdf"
-                download="Baliraja_Farm_Fresh_Brochure.pdf"
-                className="flex items-center justify-center gap-2 w-full mt-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm px-4 py-2.5 rounded-md transition-colors"
-              >
-                <Download className="h-4 w-4" /> Download Brochure
-              </a>
-            </div>
-          </div>
-        )}
-      </div>
-    </nav>
-  )
-
   if (!product) {
     return (
       <div className="min-h-screen bg-white">
-        <NavBar />
+        <SiteNav />
         <div className="min-h-screen flex items-center justify-center">
           <div className="text-center px-4">
             <h1 className="text-3xl font-bold text-gray-900 mb-4">Product Not Found</h1>
@@ -377,7 +331,7 @@ export default function ProductPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <NavBar />
+      <SiteNav />
 
       {/* Product Showcase */}
       <div className="pb-16 bg-white">
@@ -399,6 +353,8 @@ export default function ProductPage() {
                 <span className="bg-amber-100 text-amber-700 text-xs font-semibold px-3 py-1 rounded-full">Export Ready</span>
                 <span className="bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">FSSAI Certified</span>
                 <span className="bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full">APEDA Registered</span>
+                <span className="bg-red-100 text-red-700 text-xs font-semibold px-3 py-1 rounded-full">HACCP</span>
+                <span className="bg-indigo-100 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full">ISO 22000</span>
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 mb-3 leading-tight">{product.name}</h2>
@@ -410,7 +366,7 @@ export default function ProductPage() {
                   ['Shelf Life', product.storage.shelfLife],
                   ['Min Order', '1 MT'],
                   ['Origin', 'Maharashtra, India'],
-                  ['Certifications', 'FSSAI · APEDA'],
+                  ['Certifications', 'FSSAI · APEDA · HACCP · ISO 22000'],
                 ].map(([k, v]) => (
                   <div key={k} className="bg-gray-50 border border-gray-100 rounded-xl p-3">
                     <div className="text-xs text-gray-400 uppercase tracking-wide mb-0.5">{k}</div>
@@ -436,6 +392,13 @@ export default function ProductPage() {
                   <Mail className="h-4 w-4" /> Email Inquiry
                 </a>
               </div>
+
+              <a
+                href="#enquiry"
+                className="mt-3 inline-flex items-center justify-center border-2 border-gray-200 hover:border-amber-400 text-gray-700 hover:text-amber-700 font-semibold py-2.5 px-5 rounded-xl transition-colors text-sm"
+              >
+                Request a Quote →
+              </a>
 
               <p className="text-xs text-gray-400 mt-3 text-center">
                 Typical response within 24 hours · Custom packaging available
@@ -525,6 +488,46 @@ export default function ProductPage() {
           </div>
         </div>
       </div>
+
+      {children}
+
+      {/* Related Products */}
+      {relatedProducts.length > 0 && (
+        <div className="py-12 bg-gray-50 border-t border-gray-100">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-end justify-between mb-6 gap-4">
+              <h2 className="text-2xl font-bold text-gray-900">Related Products</h2>
+              {isFrozen && (
+                <Link href="/frozen-vegetables" className="text-amber-600 font-semibold hover:text-amber-700 text-sm whitespace-nowrap">
+                  All frozen vegetables →
+                </Link>
+              )}
+            </div>
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+              {relatedProducts.map((p) => (
+                <Link
+                  key={p.id}
+                  href={`/products/${p.id}`}
+                  className="group bg-white rounded-xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <div className="relative h-32 sm:h-40 overflow-hidden">
+                    <Image
+                      src={p.image}
+                      alt={p.name}
+                      fill
+                      sizes="(min-width: 1024px) 25vw, 50vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                  <div className="p-3">
+                    <h3 className="text-sm font-semibold text-gray-900 group-hover:text-amber-700 leading-snug">{p.name}</h3>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Export CTA */}
       <div className="py-16 bg-gray-900">

@@ -1,5 +1,15 @@
 import type { Metadata } from 'next'
-import { getProductSeo, buildProductJsonLd, buildBreadcrumbJsonLd, productSeoData } from '@/lib/productData'
+import {
+  getProductSeo,
+  buildProductJsonLd,
+  buildBreadcrumbJsonLd,
+  productSeoData,
+  isFrozenProduct,
+  EXPORT_MARKETS,
+  FROZEN_PACKAGING_POINTS,
+  CERTIFICATIONS_SHORT,
+} from '@/lib/productData'
+import EnquiryForm from '@/components/EnquiryForm'
 import ProductClient from './ProductClient'
 
 const BASE_URL = 'https://bfffrozencorns.com'
@@ -70,7 +80,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(buildBreadcrumbJsonLd(product.name, product.id)),
+              __html: JSON.stringify(buildBreadcrumbJsonLd(product)),
             }}
           />
           {/* Server-rendered SEO header — Google indexes this immediately */}
@@ -79,12 +89,16 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
               <nav className="text-sm text-gray-500 mb-4" aria-label="Breadcrumb">
                 <a href="/" className="hover:text-amber-600 transition-colors">Home</a>
                 <span className="mx-2">›</span>
-                <a href="/#products" className="hover:text-amber-600 transition-colors">Products</a>
+                {isFrozenProduct(product) ? (
+                  <a href="/frozen-vegetables" className="hover:text-amber-600 transition-colors">Frozen Vegetables</a>
+                ) : (
+                  <a href="/#products" className="hover:text-amber-600 transition-colors">Products</a>
+                )}
                 <span className="mx-2">›</span>
                 <span className="text-gray-800 font-medium">{product.name}</span>
               </nav>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
-                {product.name} — Export-Quality IQF from India
+                {product.name} — {isFrozenProduct(product) ? 'Export-Quality IQF from India' : 'Export Quality from India'}
               </h1>
               <p className="text-lg text-gray-600 mb-5 max-w-3xl leading-relaxed">
                 {product.seoDescription}
@@ -93,6 +107,8 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                 {[
                   `🌿 ${product.category}`,
                   `📦 Shelf Life: ${product.shelfLife}`,
+                  '✓ HACCP Certified',
+                  '✓ ISO 22000 Certified',
                   '✓ FSSAI Certified',
                   '✓ APEDA Registered',
                   '🚢 Min Order: 1 MT',
@@ -118,7 +134,59 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
           </div>
         </>
       )}
-      <ProductClient />
+      <ProductClient>
+        {product && (
+          <>
+            {isFrozenProduct(product) && (
+              <div className="py-12 bg-white border-t border-gray-100">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mb-6">Packaging &amp; Shipping</h2>
+                  <div className="bg-gray-50 border border-gray-100 rounded-2xl divide-y divide-gray-100">
+                    {FROZEN_PACKAGING_POINTS.map(([k, v]) => (
+                      <div key={k} className="flex flex-col sm:flex-row gap-1 sm:gap-4 px-6 py-3 text-sm">
+                        <span className="text-gray-500 font-medium sm:w-36 flex-shrink-0">{k}</span>
+                        <span className="text-gray-800">{v}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div className="py-12 bg-gray-50 border-t border-gray-100">
+              <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 className="text-2xl font-bold text-gray-900 mb-2">{product.name} Export Markets</h2>
+                <p className="text-gray-600 mb-8 max-w-3xl">
+                  We export {product.name.toLowerCase()} from India to importers, distributors and food-service
+                  companies in 10+ countries, produced under {CERTIFICATIONS_SHORT} certified systems.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {EXPORT_MARKETS.map((market) => (
+                    <div key={market.region} className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm">
+                      <h3 className="text-lg font-bold text-gray-900 mb-1">
+                        {product.name} Exporter to {market.region}
+                      </h3>
+                      <p className="text-xs text-amber-700 font-semibold mb-3">{market.countries}</p>
+                      <p className="text-gray-600 text-sm leading-relaxed">{market.copy(product.name)}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div id="enquiry" className="py-12 bg-white border-t border-gray-100 scroll-mt-20">
+              <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 className="text-2xl font-bold text-gray-900 mb-2">Request a Quote for {product.name}</h2>
+                <p className="text-gray-600 mb-6">
+                  Tell us your quantity, destination and packing needs. Our export team will reply with pricing and
+                  availability.
+                </p>
+                <EnquiryForm defaultProduct={product.name} />
+              </div>
+            </div>
+          </>
+        )}
+      </ProductClient>
     </>
   )
 }

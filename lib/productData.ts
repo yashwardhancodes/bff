@@ -325,6 +325,57 @@ export const productSeoData: ProductSeoData[] = [
   },
 ]
 
+export function isFrozenProduct(product: ProductSeoData): boolean {
+  return product.category.startsWith('Frozen')
+}
+
+export const frozenProducts = productSeoData.filter(isFrozenProduct)
+
+export const CERTIFICATIONS_SHORT = 'HACCP, ISO 22000, FSSAI, APEDA'
+
+export interface ExportMarket {
+  region: string
+  countries: string
+  copy: (productName: string) => string
+}
+
+export const EXPORT_MARKETS: ExportMarket[] = [
+  {
+    region: 'UAE & Middle East',
+    countries: 'UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain',
+    copy: (name) =>
+      `We ship ${name.toLowerCase()} in reefer containers from Nhava Sheva (JNPT) to Jebel Ali, Dammam, Hamad and other Gulf ports. The short sea route keeps transit times low, and bilingual Arabic/English labelling is available for retail packs.`,
+  },
+  {
+    region: 'United Kingdom & Europe',
+    countries: 'United Kingdom, Germany, Netherlands and the wider EU',
+    copy: (name) =>
+      `For UK and European importers we supply ${name.toLowerCase()} produced under our HACCP and ISO 22000 food safety systems, with phytosanitary certificate, certificate of origin and certificate of analysis prepared for each shipment.`,
+  },
+  {
+    region: 'USA & Canada',
+    countries: 'United States, Canada',
+    copy: (name) =>
+      `North American distributors and ethnic grocery chains buy ${name.toLowerCase()} from us in bulk cartons and private-label retail packs. We work with your customs broker on the documentation needed for FDA (USA) and CFIA (Canada) import requirements.`,
+  },
+  {
+    region: 'Asia Pacific',
+    countries: 'Singapore, Malaysia, Japan, Australia',
+    copy: (name) =>
+      `We export ${name.toLowerCase()} to importers and food-service companies across Southeast Asia and Australia, with full cold-chain handling and documentation support for import permits where the destination requires them.`,
+  },
+]
+
+export const FROZEN_PACKAGING_POINTS: [string, string][] = [
+  ['Pack sizes', 'Retail packs and bulk export cartons, packed to your specification'],
+  ['Private label', 'Custom branding and labelling for your market'],
+  ['Packaging', 'Food-grade packaging, sealed against moisture and freezer burn'],
+  ['Freezing', 'IQF (Individual Quick Freezing), stored and shipped at -18°C or below'],
+  ['Shipping', '20 ft and 40 ft reefer containers, cold chain from plant to port'],
+  ['Documents', 'Phytosanitary certificate, certificate of origin, COA, packing list, invoice, bill of lading'],
+  ['Min order', '1 MT per product'],
+]
+
 export function getProductSeo(id: number): ProductSeoData | undefined {
   return productSeoData.find((p) => p.id === id)
 }
@@ -363,7 +414,8 @@ export function buildProductJsonLd(product: ProductSeoData) {
   }
 }
 
-export function buildBreadcrumbJsonLd(productName: string, productId: number) {
+export function buildBreadcrumbJsonLd(product: ProductSeoData) {
+  const frozen = isFrozenProduct(product)
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -377,14 +429,14 @@ export function buildBreadcrumbJsonLd(productName: string, productId: number) {
       {
         '@type': 'ListItem',
         position: 2,
-        name: 'Products',
-        item: `${BASE_URL}/#products`,
+        name: frozen ? 'Frozen Vegetables' : 'Products',
+        item: frozen ? `${BASE_URL}/frozen-vegetables` : `${BASE_URL}/#products`,
       },
       {
         '@type': 'ListItem',
         position: 3,
-        name: productName,
-        item: `${BASE_URL}/products/${productId}`,
+        name: product.name,
+        item: `${BASE_URL}/products/${product.id}`,
       },
     ],
   }

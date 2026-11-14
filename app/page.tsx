@@ -1,7 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { Menu, X, Leaf, Phone, Mail, MapPin, Star, Globe, ShieldCheck, Truck, Award, Download } from 'lucide-react'
+import { Leaf, Phone, Mail, MapPin, Star, Globe, ShieldCheck, Truck, Award, BadgeCheck, FileCheck2 } from 'lucide-react'
+import SiteNav from '@/components/SiteNav'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import Image, { StaticImageData } from 'next/image'
@@ -49,7 +50,6 @@ interface Product {
 }
 
 export default function Home() {
-  const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false)
   const [showMore, setShowMore] = useState<boolean>(true)
 
     const generateWhatsAppLink = (productName: string) => {
@@ -455,112 +455,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Navigation (Unchanged) */}
-      <nav className="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-amber-100">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="flex justify-between items-center h-16">
-                        <div className="flex items-center space-x-2">
-                          <Link href="/" className="flex items-center gap-3">
-                            <Image
-                                src={brandIcon}
-                                alt="Baliraja Farm Fresh Logo"
-                                width={48}
-                                height={48}
-                                className="rounded-full"
-                            />
-                            <span className="text-lg sm:text-xl font-bold text-gray-900 tracking-tight">
-                                Baliraja Farm Fresh
-                            </span>
-                            </Link>
-                        </div>
-
-                        {/* Desktop Navigation */}
-                        <div className="hidden md:flex items-center space-x-8">
-                            <a href="/" className="text-gray-700 hover:text-amber-600 transition-colors">
-                                Home
-                            </a>
-                            <a href="#about" className="text-gray-700 hover:text-amber-600 transition-colors">
-                                About
-                            </a>
-                            <a href="#export" className="text-amber-600 font-semibold hover:text-amber-700 transition-colors">
-                                Export
-                            </a>
-                            <a href="#products" className="text-gray-700 hover:text-amber-600 transition-colors">
-                                Products
-                            </a>
-                            <a href="#contact" className="text-gray-700 hover:text-amber-600 transition-colors">
-                                Contact
-                            </a>
-                            <a
-                                href="/Baliraja.pdf"
-                                download="Baliraja_Farm_Fresh_Brochure.pdf"
-                                className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm px-4 py-2 rounded-md transition-colors"
-                            >
-                                <Download className="h-4 w-4" />
-                                Download Brochure
-                            </a>
-                        </div>
-
-                        {/* Mobile menu button */}
-                        <div className="md:hidden">
-                            <button
-                                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                                className="text-gray-700 hover:text-amber-600"
-                                type="button"
-                                aria-label="Toggle menu"
-                            >
-                                {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-                            </button>
-                        </div>
-                    </div>
-
-                    {/* Mobile Navigation */}
-                    {isMenuOpen && (
-                        <div className="md:hidden">
-                            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
-                                <a
-                                    href="/"
-                                    className="block px-3 py-2 text-gray-700 hover:text-amber-600"
-                                >
-                                    Home
-                                </a>
-                                <a
-                                    href="#about"
-                                    className="block px-3 py-2 text-gray-700 hover:text-amber-600"
-                                >
-                                    About
-                                </a>
-                                <a
-                                    href="#export"
-                                    className="block px-3 py-2 text-amber-600 font-semibold hover:text-amber-700"
-                                >
-                                    Export
-                                </a>
-                                <a
-                                    href="#products"
-                                    className="block px-3 py-2 text-gray-700 hover:text-amber-600"
-                                >
-                                    Products
-                                </a>
-                                <a
-                                    href="#contact"
-                                    className="block px-3 py-2 text-gray-700 hover:text-amber-600"
-                                >
-                                    Contact
-                                </a>
-                                <a
-                                    href="/Baliraja.pdf"
-                                    download="Baliraja_Farm_Fresh_Brochure.pdf"
-                                    className="flex items-center justify-center gap-2 w-full mt-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm px-4 py-2.5 rounded-md transition-colors"
-                                >
-                                    <Download className="h-4 w-4" />
-                                    Download Brochure
-                                </a>
-                            </div>
-                        </div>
-                    )}
-                </div>
-            </nav>
+      <SiteNav />
 
       {/* Hero Section */}
       <section id="home" className="relative min-h-screen flex items-center">
@@ -606,7 +501,7 @@ export default function Home() {
 
               <p className="text-lg text-white/75 mb-10">
                 IQF sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas &amp; mixed
-                vegetables. FSSAI certified, APEDA registered.
+                vegetables. HACCP &amp; ISO 22000 certified, FSSAI licensed, APEDA registered.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -642,7 +537,7 @@ export default function Home() {
                   ))}
                 </div>
                 <div className="mt-4 pt-4 border-t border-white/15 space-y-1.5">
-                  {['FSSAI Certified', 'APEDA Registered', '100% Organic'].map((item) => (
+                  {['HACCP Certified', 'ISO 22000 Certified', 'FSSAI Certified', 'APEDA Registered'].map((item) => (
                     <div key={item} className="flex items-center gap-2 text-white/75 text-sm">
                       <span className="text-amber-400">✓</span> {item}
                     </div>
@@ -663,7 +558,7 @@ export default function Home() {
               India&apos;s Trusted Frozen Vegetables Exporter
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Baliraja Farm Fresh is a FSSAI certified, APEDA registered frozen vegetables exporter
+              Baliraja Farm Fresh is a HACCP and ISO 22000 certified, FSSAI licensed and APEDA registered frozen vegetables exporter
               from Maharashtra, India. Since 2020 we have supplied global buyers with IQF frozen
               sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas and mixed vegetables.
             </p>
@@ -753,8 +648,10 @@ export default function Home() {
           </div>
 
           {/* Certifications */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-6">
             {[
+              { Icon: BadgeCheck, color: 'text-red-600', bg: 'bg-red-100', label: 'HACCP Certified', desc: 'Hazard Analysis & Critical Control Points' },
+              { Icon: FileCheck2, color: 'text-indigo-600', bg: 'bg-indigo-100', label: 'ISO 22000 Certified', desc: 'Food Safety Management System' },
               { Icon: ShieldCheck, color: 'text-green-600', bg: 'bg-green-100', label: 'FSSAI Certified', desc: 'Indian Food Safety Compliant' },
               { Icon: Award, color: 'text-amber-600', bg: 'bg-amber-100', label: 'APEDA Registered', desc: 'Agri Export Approved' },
               { Icon: Leaf, color: 'text-emerald-600', bg: 'bg-emerald-100', label: 'Organic Certified', desc: 'Non-GMO & Pesticide-Free' },
@@ -768,6 +665,11 @@ export default function Home() {
                 <p className="text-xs text-gray-500">{desc}</p>
               </div>
             ))}
+          </div>
+          <div className="text-center mb-16">
+            <Link href="/certifications" className="inline-flex items-center gap-1 text-amber-600 font-semibold hover:text-amber-700 text-sm">
+              View all certifications →
+            </Link>
           </div>
 
           {/* Key Stats */}
@@ -908,6 +810,15 @@ export default function Home() {
             >
               {showMore ? 'Show Less' : 'Explore All Products'}
             </Button>
+            <div className="mt-4 flex flex-col sm:flex-row gap-3 justify-center text-sm">
+              <Link href="/frozen-vegetables" className="text-amber-600 font-semibold hover:text-amber-700">
+                View our full frozen vegetables range →
+              </Link>
+              <span className="hidden sm:inline text-gray-300">|</span>
+              <Link href="/blog" className="text-amber-600 font-semibold hover:text-amber-700">
+                Read our export guides for importers →
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -964,7 +875,7 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, Organic'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
@@ -1015,7 +926,7 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, Organic'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', '500 g, 1 kg, bulk export bags'],
                   ].map(([k, v]) => (
@@ -1071,7 +982,7 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
@@ -1122,7 +1033,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Slice', 'Approx. 4–5 mm, caliper-checked'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
@@ -1172,7 +1083,7 @@ export default function Home() {
                     ['Origin', 'India'],
                     ['Processing', 'Straight-cut, IQF-frozen'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
@@ -1233,7 +1144,7 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, Organic'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
                     ['Min Order', '1 MT per product'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
@@ -1285,7 +1196,7 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Dehydration & Fine Grinding'],
                     ['Shelf Life', '18 months (sealed)'],
-                    ['Certifications', 'FSSAI, APEDA'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
                     ['Min Order', '1 MT'],
                     ['Packing', '25 kg bulk export bags'],
                   ].map(([k, v]) => (
@@ -1348,8 +1259,8 @@ export default function Home() {
                 a: 'We are a frozen vegetables exporter from India supplying a full IQF range: sweet corn kernels, frozen corn cobs, baby corn, frozen okra (cut and whole), frozen bitter gourd, frozen French fries, frozen broccoli, green peas and mixed vegetables. We also supply fresh onions, dry maize and onion powder from our certified facility in Ahilyanagar, Maharashtra, India.',
               },
               {
-                q: 'Are you a FSSAI certified and APEDA registered frozen food exporter?',
-                a: 'Yes. Baliraja Farm Fresh is FSSAI certified and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for the Middle East, Europe, USA and other markets.',
+                q: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',
+                a: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for the Middle East, Europe, USA and other markets.',
               },
               {
                 q: 'What is the minimum order quantity for frozen vegetables export?',
