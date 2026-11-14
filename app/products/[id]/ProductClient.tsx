@@ -3,6 +3,9 @@
 import type { ReactNode } from 'react'
 import { Mail, Phone } from 'lucide-react'
 import SiteNav from '@/components/SiteNav'
+import ProductPhoto from '@/components/ProductPhoto'
+import { productSeoData, type ProductSeoData } from '@/lib/productData'
+import { productImages } from '@/lib/productImages'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
@@ -27,10 +30,10 @@ interface Product {
   id: number
   name: string
   description: string
-  image: StaticImageData
+  image?: StaticImageData
   details: string
   highlights: string[]
-  nutrition: {
+  nutrition?: {
     servingSize: string
     calories: number
     totalFat: string
@@ -86,15 +89,15 @@ const products: Product[] = [
   },
   {
     id: 3,
-    name: 'Organic Mixed Vegetables',
-    description: 'A vibrant blend of organic carrots, peas, corn and green beans — IQF-frozen at peak ripeness.',
+    name: 'IQF Mixed Vegetables',
+    description: 'IQF 4-way (peas, sweet corn, carrot, French beans) and 3-way (peas, sweet corn, carrot) blends.',
     image: mixed,
-    details: 'A carefully crafted blend of tender carrots, sweet peas, crisp corn kernels and fresh green beans — sourced from sustainable farms and IQF-frozen at peak ripeness. No preservatives, no additives. Ready to cook straight from frozen.',
+    details: 'Two standard IQF blends: a 4-way mix of green peas, sweet corn, carrot and French beans in equal parts by weight, and a 3-way mix of green peas, sweet corn and carrot. Each vegetable follows its own cut and grade specification, so the blend cooks evenly. Custom blends to your requirement.',
     highlights: [
-      '100% organic, four premium vegetables',
-      'IQF-frozen for maximum nutrition',
-      'No preservatives or additives',
-      'Available in 1 kg and bulk export packs',
+      '4-way blend: peas, corn, carrot, French beans (25% each)',
+      '3-way blend: peas, corn, carrot (one-third each)',
+      'Custom blends to your requirement',
+      'Any pack size; private label available',
     ],
     nutrition: { servingSize: '1 cup (134g)', calories: 54, totalFat: '0.1g', sodium: '38mg', totalCarbs: '12g', protein: '2.8g' },
     storage: {
@@ -124,15 +127,15 @@ const products: Product[] = [
   },
   {
     id: 5,
-    name: 'Organic Green Peas',
-    description: 'Sweet, tender organic green peas — IQF-frozen to preserve natural flavour and nutrients.',
+    name: 'IQF Green Peas',
+    description: 'Uniform, tender IQF green peas — free-flowing, packed in 10 kg cartons, private label available.',
     image: peas,
-    details: 'Harvested at peak ripeness from our sustainable family farms and IQF-frozen to lock in sweetness and nutrition. Perfect for soups, curries, salads and side dishes. Rich in protein and dietary fibre.',
+    details: 'Our IQF green peas are uniform and tender, free from hard fibrous material, and individually quick frozen so every pea stays separate. Harvested in the December–February season and packed in 10 kg food-grade LDPE bags inside 5-ply cartons. Ideal for food manufacturers, ready meals, food service and retail.',
     highlights: [
-      '100% organic and non-GMO',
-      'Rich in protein and dietary fibre',
-      'No added preservatives',
-      'Available in 500 g, 1 kg, 5 kg and bulk packs',
+      'Uniform, tender peas, free from hard fibrous material',
+      'IQF-frozen: free-flowing, no clumping',
+      '18-month shelf life at -18°C or below',
+      '10 kg master cartons; private label available',
     ],
     nutrition: { servingSize: '1 cup (134g)', calories: 79, totalFat: '0.4g', sodium: '7mg', totalCarbs: '14g', protein: '5g' },
     storage: {
@@ -295,15 +298,34 @@ const products: Product[] = [
   },
 ]
 
-// Products 1–5 and 9–13 are frozen; 6–8 are fresh onions, dry maize and onion powder
+// Products without a hand-written entry above (e.g. 14–21 from the spec catalogue) are built from productSeoData
+function fromSeo(seo: ProductSeoData): Product {
+  return {
+    id: seo.id,
+    name: seo.name,
+    description: seo.details.split('. ')[0] + '.',
+    image: productImages[seo.id],
+    details: seo.details,
+    highlights: seo.highlights,
+    storage: {
+      instructions: 'Store in freezer at -18°C or below. Do not refreeze once thawed.',
+      shelfLife: seo.shelfLife,
+      usageTips: [],
+    },
+  }
+}
+
+const allProducts: Product[] = productSeoData.map((seo) => products.find((p) => p.id === seo.id) ?? fromSeo(seo))
+
+// 6–8 are fresh onions, dry maize and onion powder; everything else is frozen
 const NON_FROZEN_IDS = [6, 7, 8]
 
 export default function ProductPage({ children }: { children?: ReactNode }) {
   const params = useParams()
   const productId = parseInt(params.id as string)
-  const product = products.find((p) => p.id === productId)
+  const product = allProducts.find((p) => p.id === productId)
   const isFrozen = !NON_FROZEN_IDS.includes(productId)
-  const relatedProducts = products
+  const relatedProducts = allProducts
     .filter((p) => p.id !== productId && NON_FROZEN_IDS.includes(p.id) === !isFrozen)
     .slice(0, 4)
 
@@ -339,12 +361,8 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
 
             {/* Image */}
-            <div className="rounded-2xl overflow-hidden shadow-md border border-gray-100">
-              <Image
-                src={product.image}
-                alt={product.name}
-                className="w-full h-[420px] object-cover"
-              />
+            <div className="relative h-[420px] rounded-2xl overflow-hidden shadow-md border border-gray-100">
+              <ProductPhoto src={product.image} alt={product.name} sizes="(min-width: 1024px) 50vw, 100vw" priority />
             </div>
 
             {/* Info */}
@@ -364,7 +382,7 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
               <div className="grid grid-cols-2 gap-3 mb-6">
                 {[
                   ['Shelf Life', product.storage.shelfLife],
-                  ['Min Order', '1 MT'],
+                  ['Min Order', isFrozen ? '1 × 40 ft reefer (mixed OK)' : 'Full container load'],
                   ['Origin', 'Maharashtra, India'],
                   ['Certifications', 'FSSAI · APEDA · HACCP · ISO 22000'],
                 ].map(([k, v]) => (
@@ -436,9 +454,10 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
       {/* Nutrition + Storage */}
       <div className="py-12 bg-gray-50 border-t border-gray-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className={`grid grid-cols-1 gap-8 ${product.nutrition ? 'lg:grid-cols-2' : 'max-w-2xl'}`}>
 
             {/* Nutrition */}
+            {product.nutrition && (
             <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
               <div className="bg-gray-900 px-6 py-4">
                 <h2 className="text-lg font-bold text-white">Nutrition Facts</h2>
@@ -459,6 +478,7 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
                 ))}
               </div>
             </div>
+            )}
 
             {/* Storage */}
             <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
@@ -471,6 +491,7 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">Storage Instructions</p>
                   <p className="text-gray-700 text-sm">{product.storage.instructions}</p>
                 </div>
+                {product.storage.usageTips.length > 0 && (
                 <div>
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-2">Usage Tips</p>
                   <ul className="space-y-2">
@@ -482,6 +503,7 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
                     ))}
                   </ul>
                 </div>
+                )}
               </div>
             </div>
 
@@ -511,12 +533,11 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
                   className="group bg-white rounded-xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-shadow"
                 >
                   <div className="relative h-32 sm:h-40 overflow-hidden">
-                    <Image
+                    <ProductPhoto
                       src={p.image}
                       alt={p.name}
-                      fill
                       sizes="(min-width: 1024px) 25vw, 50vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-300"
+                      className="group-hover:scale-105 transition-transform duration-300"
                     />
                   </div>
                   <div className="p-3">

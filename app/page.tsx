@@ -3,6 +3,9 @@
 import { useState } from 'react'
 import { Leaf, Phone, Mail, MapPin, Star, Globe, ShieldCheck, Truck, Award, BadgeCheck, FileCheck2 } from 'lucide-react'
 import SiteNav from '@/components/SiteNav'
+import ProductPhoto from '@/components/ProductPhoto'
+import { productSeoData } from '@/lib/productData'
+import { productImages } from '@/lib/productImages'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import Image, { StaticImageData } from 'next/image'
@@ -122,8 +125,8 @@ export default function Home() {
     },
     {
       id: 3,
-      name: 'Organic Mixed Vegetables',
-      description: 'A vibrant blend of organic, farm-sourced carrots, peas, corn, and green beans.',
+      name: 'IQF Mixed Vegetables',
+      description: 'IQF 4-way (peas, sweet corn, carrot, French beans) and 3-way (peas, sweet corn, carrot) blends.',
       image: mixed,
       details: 'Our Organic Mixed Vegetables combine the best of nature’s bounty, sourced from sustainable family farms. This carefully crafted blend of tender carrots, sweet peas, crisp corn kernels, and fresh green beans is flash-frozen at peak ripeness. Perfect for busy families seeking organic, farm-fresh nutrition without the prep work.',
       highlights: [
@@ -183,15 +186,15 @@ export default function Home() {
     },
     {
       id: 5,
-      name: 'Organic Green Peas',
-      description: 'Sweet, tender organic green peas, flash-frozen to preserve their natural flavor and nutrients.',
+      name: 'IQF Green Peas',
+      description: 'Uniform, tender IQF green peas — free-flowing, packed in 10 kg cartons, private label available.',
       image: peas,
-      details: 'Sourced from our sustainable family farms, these Organic Green Peas are harvested at peak ripeness and flash-frozen to lock in their sweetness and nutrition. Perfect for soups, curries, salads, and side dishes.',
+      details: 'Our IQF green peas are uniform and tender, free from hard fibrous material, and individually quick frozen so every pea stays separate. Packed in 10 kg food-grade LDPE bags inside 5-ply cartons.',
       highlights: [
-        '100% organic and non-GMO',
-        'Sourced from sustainable family farms',
-        'Rich in protein and fiber',
-        'Available in 1lb and 5lb packages',
+        'Uniform, tender peas, free from hard fibrous material',
+        'IQF-frozen: free-flowing, no clumping',
+        '18-month shelf life at -18°C or below',
+        '10 kg master cartons; private label available',
       ],
       nutrition: {
         servingSize: '1 cup (134g)',
@@ -453,6 +456,22 @@ export default function Home() {
     },
   ];
 
+  // Products added from the spec catalogue have no hand-written card above; list them after the frozen range
+  const nonFrozenIds = [6, 7, 8]
+  const extraProducts = productSeoData
+    .filter((seo) => !products.some((p) => p.id === seo.id))
+    .map((seo) => ({
+      id: seo.id,
+      name: seo.name,
+      description: seo.details.split('. ')[0] + '.',
+      image: productImages[seo.id] as StaticImageData | undefined,
+    }))
+  const productCards = [
+    ...products.filter((p) => !nonFrozenIds.includes(p.id)),
+    ...extraProducts,
+    ...products.filter((p) => nonFrozenIds.includes(p.id)),
+  ]
+
   return (
     <div className="min-h-screen bg-white">
       <SiteNav />
@@ -500,8 +519,8 @@ export default function Home() {
               </h1>
 
               <p className="text-lg text-white/75 mb-10">
-                IQF sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas &amp; mixed
-                vegetables. HACCP &amp; ISO 22000 certified, FSSAI licensed, APEDA registered.
+                IQF sweet corn, okra, green peas, cauliflower, beans, bitter gourd, drumsticks, French fries &amp;
+                more. Full or mixed 40 ft reefer containers, any pack size. HACCP &amp; ISO 22000 certified.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -527,7 +546,7 @@ export default function Home() {
                   {[
                     { number: '50 MT', label: 'Daily Capacity' },
                     { number: '10+',  label: 'Countries' },
-                    { number: '13',   label: 'Products' },
+                    { number: String(productSeoData.length), label: 'Products' },
                     { number: '18mo', label: 'Shelf Life' },
                   ].map(({ number, label }) => (
                     <div key={label} className="bg-white/10 rounded-xl p-4 text-center">
@@ -729,7 +748,7 @@ export default function Home() {
               {[
                 'Consistent quality across seasons — farm-controlled harvest',
                 'Customisable packaging and labelling for international markets',
-                'Competitive pricing with flexible MOQ for bulk orders',
+                'Mixed containers: combine several products in one 40 ft reefer',
                 'Cold chain logistics from farm gate to port of origin',
                 'Full documentation: Phytosanitary, COA, HACCP &amp; more',
                 'Three generations of organic farming — zero compromise on quality',
@@ -778,16 +797,17 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products.filter((_, index) => showMore || index < 3).map((product) => (
+            {productCards.filter((_, index) => showMore || index < 3).map((product) => (
               <Card
                 key={product.id}
                 className="group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
               >
-                <div className="relative overflow-hidden rounded-t-lg">
-                  <Image
+                <div className="relative h-48 overflow-hidden rounded-t-lg">
+                  <ProductPhoto
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    className="group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <CardContent className="p-6">
@@ -876,7 +896,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -927,7 +947,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', '500 g, 1 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -983,7 +1003,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1034,7 +1054,7 @@ export default function Home() {
                     ['Slice', 'Approx. 4–5 mm, caliper-checked'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1084,7 +1104,7 @@ export default function Home() {
                     ['Processing', 'Straight-cut, IQF-frozen'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1103,8 +1123,8 @@ export default function Home() {
                   Frozen Mixed Vegetables, Green Peas &amp; Broccoli Exporter from India
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-4">
-                  Our IQF frozen mixed vegetables — a blend of carrots, peas, sweet corn and green beans — and
-                  standalone frozen green peas are processed from organically grown produce sourced across Maharashtra.
+                  Our IQF frozen mixed vegetables — a blend of green peas, sweet corn, carrot and French beans — and
+                  standalone IQF green peas are processed from produce sourced across Maharashtra.
                   Both products are IQF-frozen at peak ripeness with no preservatives or additives. Ideal for ready-meal
                   manufacturers, food service companies, and retail chains in the Middle East, Europe and North America,
                   our frozen mixed vegetables and green peas are export-ready with full certification and cold chain logistics
@@ -1112,8 +1132,8 @@ export default function Home() {
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
-                    '100% organic, four-vegetable blend — no preservatives',
-                    'IQF-frozen green peas — rich in protein and dietary fibre',
+                    '4-way blend (peas, sweet corn, carrot, French beans in equal parts); 3-way blend also available',
+                    'IQF green peas — uniform, tender, 18-month shelf life',
                     'Consistent grading and sizing for retail and food service',
                     'IQF broccoli florets — bright green, uniformly cut',
                     'No washing or prep required — cook straight from frozen',
@@ -1145,7 +1165,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 MT per product'],
+                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1197,7 +1217,7 @@ export default function Home() {
                     ['Processing', 'Dehydration & Fine Grinding'],
                     ['Shelf Life', '18 months (sealed)'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 MT'],
+                    ['Min Order', 'Full container load'],
                     ['Packing', '25 kg bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1240,7 +1260,7 @@ export default function Home() {
               },
               {
                 q: 'Are you a green peas exporter from India?',
-                a: 'Yes. Baliraja Farm Fresh exports IQF organic frozen green peas from India. Harvested at peak ripeness and flash-frozen to lock in nutrition and sweetness. Available in 500 g, 1 kg, 5 kg and bulk export bags. We supply importers, food processors and distributors worldwide.',
+                a: 'Yes. Baliraja Farm Fresh is an IQF green peas supplier and exporter from India. Our peas are uniform and tender, individually quick frozen, and packed in 10 kg cartons, with private label available. Shelf life is 18 months at -18°C or below. We supply importers, food processors and distributors worldwide.',
               },
               {
                 q: 'Are you a frozen okra exporter from India?',
@@ -1264,7 +1284,7 @@ export default function Home() {
               },
               {
                 q: 'What is the minimum order quantity for frozen vegetables export?',
-                a: 'Our minimum order quantity for export is typically 1 MT per product. We offer flexible bulk packaging options and can customise labelling and pack sizes to meet the requirements of your market.',
+                a: 'Our minimum order is one full 40 ft reefer container. You can mix several products in that container, for example sweet corn, okra and green peas, and we pack any pack size to your requirement with custom labelling for your market.',
               },
               {
                 q: 'Which countries do you export frozen sweet corn and vegetables to?',

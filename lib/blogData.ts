@@ -169,7 +169,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Frozen okra from Baliraja Farm Fresh',
         paragraphs: [
-          'Baliraja Farm Fresh exports IQF frozen okra cut and frozen okra whole from our HACCP and ISO 22000 certified plant in Maharashtra. Okra is washed, graded and IQF-frozen within hours of harvest, packed in retail or bulk cartons, including private label, and shipped in reefer containers to Gulf ports. Our minimum order is 1 MT per product, and we can combine okra with other frozen vegetables such as bitter gourd and mixed vegetables.',
+          'Baliraja Farm Fresh exports IQF frozen okra cut and frozen okra whole from our HACCP and ISO 22000 certified plant in Maharashtra. Okra is washed, graded and IQF-frozen within hours of harvest, packed in retail or bulk cartons, including private label, and shipped in reefer containers to Gulf ports. Our minimum order is one 40 ft reefer container, and you can mix okra with other frozen vegetables such as bitter gourd, drumsticks and mixed vegetables in the same container.',
         ],
       },
     ],
@@ -235,7 +235,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Sweet corn from Baliraja Farm Fresh',
         paragraphs: [
-          'Sweet corn is where Baliraja Farm Fresh started. We export IQF sweet corn kernels, frozen corn cobs and frozen baby corn from our HACCP and ISO 22000 certified plant in Ahilyanagar, Maharashtra, with 50 MT/day processing capacity and 2000 MT of cold storage. Corn is sourced from our 2000+ farmer network and frozen within hours of harvest. Minimum order is 1 MT per product, with retail, bulk and private-label packing available.',
+          'Sweet corn is where Baliraja Farm Fresh started. We export IQF sweet corn kernels, frozen corn cobs and frozen baby corn from our HACCP and ISO 22000 certified plant in Ahilyanagar, Maharashtra, with 50 MT/day processing capacity and 2000 MT of cold storage. Corn is sourced from our 2000+ farmer network and frozen within hours of harvest. Minimum order is one 40 ft reefer container, which can be a mix of sweet corn and other frozen vegetables, with any pack size and private-label packing available.',
         ],
       },
     ],

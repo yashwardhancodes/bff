@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
+import ProductPhoto from '@/components/ProductPhoto'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import EnquiryForm from '@/components/EnquiryForm'
-import { frozenProducts } from '@/lib/productData'
+import { frozenProducts, MADE_TO_ORDER_VEGETABLES } from '@/lib/productData'
 import { productImages } from '@/lib/productImages'
 
 const BASE_URL = 'https://bfffrozencorns.com'
@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     q: 'What is the minimum order quantity?',
-    a: 'Our minimum order is typically 1 MT per product. Mixed-product orders can be discussed with our export team for buyers who want several vegetables in one shipment.',
+    a: 'Our minimum order is one full 40 ft reefer container. You can mix several vegetables in that container, for example sweet corn, okra, green peas and mixed vegetables, so you can stock a full range from one supplier in one shipment.',
   },
   {
     q: 'Do you offer private label packaging?',
@@ -96,17 +96,22 @@ export default function FrozenVegetablesPage() {
             <p>
               Baliraja Farm Fresh is a frozen vegetables exporter from Maharashtra, India, supplying importers,
               distributors, supermarket chains and food manufacturers since 2020. Our range covers IQF sweet corn,
-              corn cobs, baby corn, frozen okra (cut and whole), bitter gourd, French fries, broccoli, green peas and
-              mixed vegetables.
+              corn cobs, baby corn, okra (cut, whole and baby), green peas, cauliflower, green beans, French beans,
+              carrot dices, bitter gourd, tindora, drumsticks, red chilli, broccoli, French fries and mixed vegetable
+              blends.
+            </p>
+            <p>
+              Our minimum order is one 40 ft reefer container, and you can mix several vegetables in that container.
+              We pack in any pack size to your requirement, with private label available.
             </p>
             <p>
               Vegetables are sourced from a network of 2000+ farmers, processed and IQF-frozen within hours of harvest
               at our 50 MT/day plant in Ahilyanagar, and held in 2000 MT of cold storage until shipment. Production runs
-              under HACCP and ISO 22000 certified food safety systems, and we are FSSAI licensed and APEDA registered.
+              under HACCP and ISO 22000 certified food safety systems, and we are APEDA registered.
             </p>
           </div>
           <div className="flex flex-wrap gap-3 mt-6">
-            {['HACCP Certified', 'ISO 22000 Certified', 'FSSAI Licensed', 'APEDA Registered', '18-Month Shelf Life', 'Min Order 1 MT'].map((tag) => (
+            {['HACCP Certified', 'ISO 22000 Certified', 'APEDA Registered', 'IEC Registered', 'Any Pack Size', 'Mixed 40 ft Containers'].map((tag) => (
               <span key={tag} className="bg-white border border-amber-200 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium">
                 ✓ {tag}
               </span>
@@ -127,12 +132,11 @@ export default function FrozenVegetablesPage() {
                 className="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col"
               >
                 <div className="relative h-48 overflow-hidden">
-                  <Image
+                  <ProductPhoto
                     src={productImages[p.id]}
-                    alt={`${p.name} — frozen vegetables exporter India`}
-                    fill
+                    alt={p.name}
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <div className="p-5 flex flex-col flex-1">
@@ -150,6 +154,26 @@ export default function FrozenVegetablesPage() {
                 </div>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Made to order */}
+      <section className="pb-14">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-amber-50 border border-amber-100 rounded-2xl p-6 md:p-8">
+            <h2 className="text-2xl font-bold text-gray-900 mb-2">More Vegetables, Processed to Order</h2>
+            <p className="text-gray-600 mb-5 max-w-3xl">
+              We also IQF-process the following vegetables to your requirements. Cut size, grade and packing are agreed
+              per order, and they can be added to a mixed container.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {MADE_TO_ORDER_VEGETABLES.map((v) => (
+                <span key={v} className="bg-white border border-amber-200 text-gray-800 text-sm px-3 py-1.5 rounded-full">
+                  {v}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </section>

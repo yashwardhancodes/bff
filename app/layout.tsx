@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     'onion exporter from India',
     'baby corn exporter from India',
     'green peas exporter from India',
+    'IQF green peas supplier India',
     'onion powder exporter from India',
     'frozen mixed vegetables exporter from India',
     'frozen vegetables exporter India',
@@ -241,7 +242,7 @@ export default function RootLayout({
             name: 'Are you a green peas exporter from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh exports IQF organic frozen green peas from India. Harvested at peak ripeness, flash-frozen to lock in nutrition and sweetness. Available in 500 g, 1 kg, 5 kg and bulk export bags.',
+              text: 'Yes. Baliraja Farm Fresh is an IQF green peas supplier and exporter from India. Our peas are uniform and tender, individually quick frozen, and packed in 10 kg cartons, with private label available. Shelf life is 18 months at -18°C or below.',
             },
           },
           {
@@ -289,7 +290,7 @@ export default function RootLayout({
             name: 'What is the minimum order quantity for export?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Our minimum order quantity for export is typically 1 MT per product. We offer flexible bulk packaging options and can customise labelling for international markets.',
+              text: 'Our minimum order is one full 40 ft reefer container. You can mix several products in that container, and we pack any pack size to your requirement with custom labelling for international markets.',
             },
           },
           {

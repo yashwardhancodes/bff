@@ -10,6 +10,12 @@ export interface ProductSeoData {
   highlights: string[]
   shelfLife: string
   category: string
+  /** Technical specification rows from the Baliraja specification catalogue */
+  specs?: [string, string][]
+  /** Microbiological limits from the specification catalogue */
+  microLimits?: [string, string][]
+  /** Product-specific FAQs shown on the product page */
+  faqs?: { q: string; a: string }[]
 }
 
 export const productSeoData: ProductSeoData[] = [
@@ -36,6 +42,20 @@ export const productSeoData: ProductSeoData[] = [
     ],
     shelfLife: '18 months',
     category: 'Frozen Sweet Corn',
+    specs: [
+      ['Product', 'IQF frozen sweet corn kernels'],
+      ['Harvest season', 'June–August'],
+      ['Brix (corrected at 20°C)', '12.0–13.0'],
+      ['Colour', 'Characteristic yellow'],
+      ['Flavour / aroma', 'Characteristic sweet corn'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', '10 kg food-grade LDPE bag in 5-ply carton; any pack size on request'],
+      ['Cartons per 40 ft reefer', '2,300 × 10 kg'],
+    ],
+    microLimits: [
+      ['E. coli', '<10 cfu/g'],
+      ['Total plate count', '<10,000 cfu/g'],
+    ],
   },
   {
     id: 2,
@@ -63,34 +83,43 @@ export const productSeoData: ProductSeoData[] = [
   },
   {
     id: 3,
-    name: 'Organic Mixed Vegetables',
-    seoTitle: 'Frozen Mixed Vegetables Exporter from India | IQF Blend — BFF',
+    name: 'IQF Mixed Vegetables',
+    seoTitle: 'Frozen Mixed Vegetables Exporter from India | IQF 4-Way & 3-Way Blends — BFF',
     seoDescription:
-      'Frozen mixed vegetables exporter from India — IQF carrots, peas, corn & green beans. FSSAI certified, no preservatives. Bulk supply worldwide.',
+      'Frozen mixed vegetables exporter from India — IQF 4-way blend (peas, sweet corn, carrot, French beans) and 3-way blend (peas, sweet corn, carrot). Any pack size, private label.',
     keywords: [
       'frozen mixed vegetables exporter from India',
+      'IQF mixed vegetables supplier India',
+      '4 way mixed vegetables frozen',
       'frozen vegetables exporter from India',
-      'IQF mixed vegetables bulk supplier India',
-      'organic frozen vegetables export India',
       'mixed vegetables manufacturer Maharashtra',
     ],
     details:
-      'A carefully crafted blend of tender carrots, sweet peas, crisp corn kernels, and fresh green beans — sourced from sustainable farms and IQF-frozen at peak ripeness.',
+      'Two standard IQF blends: a 4-way mix of green peas, sweet corn, carrot and French beans in equal parts by weight, and a 3-way mix of green peas, sweet corn and carrot. Each vegetable follows its own approved cut and grade specification, so the blend cooks evenly. Custom blends can be made to your requirement.',
     highlights: [
-      '100% organic, four premium vegetables',
-      'IQF-frozen for maximum nutrition',
-      'No preservatives or additives',
-      'Available in 1 kg and bulk export packs',
+      '4-way blend: peas, corn, carrot, French beans (25% each)',
+      '3-way blend: peas, corn, carrot (one-third each)',
+      'Custom blends to your requirement',
+      'Any pack size; private label available',
     ],
-    shelfLife: '18 months',
+    shelfLife: 'As per order specification',
     category: 'Frozen Mixed Vegetables',
+    specs: [
+      ['4-way blend', 'Green peas 25% · Sweet corn 25% · Carrot 25% · French beans 25% (by weight)'],
+      ['3-way blend', 'Green peas 33.33% · Sweet corn 33.33% · Carrot 33.34% (by weight)'],
+      ['Presentation', 'Mixed IQF pieces; each vegetable cut and graded to its own specification'],
+      ['Colour / flavour', 'Natural colours and flavour of each vegetable, free from off-flavours'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', 'Food-grade LDPE inner in 5-ply carton; any pack size on request'],
+      ['Micro criteria', 'Confirmed per batch by laboratory analysis / COA'],
+    ],
   },
   {
     id: 4,
     name: 'Organic Frozen Baby Corns',
     seoTitle: 'Baby Corn Exporter from India | IQF Frozen Baby Corn Bulk — BFF',
     seoDescription:
-      'Baby corn exporter from India — premium IQF organic frozen baby corn. Tender, pesticide-free. Bulk export to UAE, UK, USA & Asia. FSSAI certified. Min order 1 MT.',
+      'Baby corn exporter from India — premium IQF organic frozen baby corn. Tender, pesticide-free. Bulk export to UAE, UK, USA & Asia. Full and mixed 40 ft reefer containers.',
     keywords: [
       'baby corn exporter from India',
       'frozen baby corn exporter from India',
@@ -111,27 +140,77 @@ export const productSeoData: ProductSeoData[] = [
   },
   {
     id: 5,
-    name: 'Organic Green Peas',
-    seoTitle: 'Green Peas Exporter from India | IQF Frozen Green Peas Bulk — BFF',
+    name: 'IQF Green Peas',
+    seoTitle: 'IQF Green Peas Supplier & Exporter from India | Frozen Peas Bulk — BFF',
     seoDescription:
-      'Green peas exporter from India — IQF organic frozen green peas. Non-GMO, FSSAI certified, 18-month shelf life. Bulk supply for importers & food processors worldwide.',
+      'IQF green peas supplier and exporter from India — uniform, tender frozen peas in 10 kg cartons, private label available. 18-month shelf life. HACCP & ISO 22000 certified.',
     keywords: [
-      'green peas exporter from India',
+      'IQF green peas',
+      'IQF peas supplier',
+      'IQF green peas supplier India',
       'frozen green peas exporter from India',
-      'IQF green peas bulk supplier India',
-      'organic frozen peas export India',
-      'green peas manufacturer Maharashtra',
+      'green peas exporter from India',
+      'frozen peas bulk supplier India',
     ],
     details:
-      'Harvested at peak ripeness from our sustainable farms and IQF-frozen to lock in sweetness and nutrition. Perfect for soups, curries, salads, and side dishes.',
+      'Our IQF green peas are uniform and tender, free from hard fibrous material, and individually quick frozen so every pea stays separate and free-flowing. Peas are harvested in the December–February season and packed in 10 kg food-grade LDPE bags inside 5-ply cartons, with private label and other pack formats available on request. Ideal for food manufacturers, ready-meal producers, food service and retail.',
     highlights: [
-      '100% organic and non-GMO',
-      'Rich in protein and dietary fibre',
-      'No added preservatives',
-      'Available in 500 g, 1 kg, 5 kg and bulk packs',
+      'Uniform, tender peas, free from hard fibrous material',
+      'IQF-frozen: free-flowing, no clumping',
+      '18-month shelf life at -18°C or below',
+      '10 kg master cartons; private label available',
     ],
     shelfLife: '18 months',
     category: 'Frozen Green Peas',
+    specs: [
+      ['Product', 'IQF frozen green peas'],
+      ['Ingredient', 'Green peas (100%)'],
+      ['Harvest season', 'December–February'],
+      ['Colour', 'Uniform green, characteristic of tender green peas'],
+      ['Flavour / aroma', 'Characteristic of green peas, free from off-flavours'],
+      ['Appearance', 'Uniform, tender, free from hard fibrous material'],
+      ['Freezing', 'IQF (Individual Quick Freezing)'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg food-grade LDPE bag in 5-ply carton; other formats on request'],
+      ['Private label', 'Available'],
+    ],
+    microLimits: [
+      ['E. coli', 'Absent in 1 g'],
+      ['Total plate count', '<40,000 cfu/g'],
+      ['Yeast & mould', '<100 count/g'],
+      ['Coliforms', 'Absent in 1 g'],
+    ],
+    faqs: [
+      {
+        q: 'Are you an IQF green peas supplier from India?',
+        a: 'Yes. Baliraja Farm Fresh supplies IQF green peas from Maharashtra, India, to importers, food manufacturers, food-service companies and retailers. Our peas are individually quick frozen, so they stay free-flowing in the pack.',
+      },
+      {
+        q: 'How are your IQF green peas packed?',
+        a: 'Our standard pack is a 10 kg food-grade LDPE bag inside a 5-ply carton. Other pack formats, including retail packs and private label, are available on request.',
+      },
+      {
+        q: 'What is the shelf life of your frozen green peas?',
+        a: '18 months from the date of manufacture when stored frozen at -18°C or below.',
+      },
+      {
+        q: 'Do you offer private label green peas?',
+        a: 'Yes. We can pack IQF green peas under your brand, with your pack design and labelling for your destination market.',
+      },
+      {
+        q: 'What microbiological standards do your green peas meet?',
+        a: 'Our specification is E. coli absent in 1 g, coliforms absent in 1 g, total plate count below 40,000 cfu/g and yeast & mould below 100 count/g. A certificate of analysis is provided with shipments.',
+      },
+      {
+        q: 'When are green peas harvested?',
+        a: 'Green peas are harvested from December to February. IQF freezing lets us supply frozen peas all year from cold storage.',
+      },
+      {
+        q: 'Which certifications do you hold?',
+        a: 'We are HACCP certified and ISO 22000:2018 certified, APEDA registered and hold an Importer Exporter Code. Certificate details are on our certifications page.',
+      },
+    ],
   },
   {
     id: 6,
@@ -162,7 +241,7 @@ export const productSeoData: ProductSeoData[] = [
     name: 'Dry Mature Maize',
     seoTitle: 'Dry Maize Exporter India | Dry Corn Bulk Supplier Baliraja',
     seoDescription:
-      'Naturally dried mature maize from Maharashtra, India. Ideal for maize flour, popcorn and starch processing. Bulk export, APEDA registered. Min order 1 MT.',
+      'Naturally dried mature maize from Maharashtra, India. Ideal for maize flour, popcorn and starch processing. Bulk export, APEDA registered. Full container loads.',
     keywords: [
       'dry maize exporter India',
       'dry corn bulk supplier India',
@@ -209,7 +288,7 @@ export const productSeoData: ProductSeoData[] = [
     name: 'Frozen Okra Cut',
     seoTitle: 'Frozen Okra Exporter from India | IQF Okra Cut (Bhindi) Bulk — BFF',
     seoDescription:
-      'Frozen okra exporter from India — IQF cut okra (bhindi), uniformly cut, bright green and free-flowing. FSSAI certified, APEDA registered. Bulk export to UAE, UK, USA & worldwide.',
+      'Frozen okra exporter from India — IQF cut okra (bhindi), uniformly cut, bright green and free-flowing. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA & worldwide.',
     keywords: [
       'frozen okra exporter from India',
       'IQF okra cut exporter India',
@@ -223,17 +302,30 @@ export const productSeoData: ProductSeoData[] = [
       'Tender, young okra — uniform cut pieces',
       'IQF-frozen, free-flowing, no clumping',
       'Bright green colour, no added preservatives',
-      'Available in retail packs and bulk export cartons',
+      '2,300 cartons (10 kg) per 40 ft reefer; any pack size',
     ],
     shelfLife: '18 months',
     category: 'Frozen Okra',
+    specs: [
+      ['Product', 'IQF frozen okra cut (blanched)'],
+      ['Harvest season', 'December–September'],
+      ['Colour', 'Characteristic green of blanched okra'],
+      ['Cut size', 'Uniform pieces; size grade to your specification'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+      ['Cartons per 40 ft reefer', '2,300 × 10 kg'],
+    ],
+    microLimits: [
+      ['E. coli', '<10 cfu/g'],
+      ['Total plate count', '<10,000 cfu/g'],
+    ],
   },
   {
     id: 10,
     name: 'Frozen Okra Whole',
     seoTitle: 'Frozen Whole Okra Exporter from India | IQF Bhindi Whole — BFF',
     seoDescription:
-      'Frozen whole okra exporter from India — IQF whole bhindi, tender pods, stem trimmed. FSSAI certified, APEDA registered. Bulk supply for importers, retailers & food service worldwide.',
+      'Frozen whole okra exporter from India — IQF whole bhindi, tender pods, stem trimmed. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, retailers & food service worldwide.',
     keywords: [
       'frozen whole okra exporter from India',
       'frozen okra exporter from India',
@@ -247,17 +339,30 @@ export const productSeoData: ProductSeoData[] = [
       'Hand-selected tender pods, stem trimmed',
       'IQF-frozen whole — shape and texture retained',
       'Popular with Middle East and South Asian buyers',
-      'Available in retail packs and bulk export cartons',
+      '2,300 cartons (10 kg) per 40 ft reefer; any pack size',
     ],
     shelfLife: '18 months',
     category: 'Frozen Okra',
+    specs: [
+      ['Product', 'IQF frozen whole okra (blanched)'],
+      ['Harvest season', 'December–September'],
+      ['Colour', 'Characteristic green of blanched okra'],
+      ['Pod length', 'Graded by length; small and large pod grades available'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+      ['Cartons per 40 ft reefer', '2,300 × 10 kg'],
+    ],
+    microLimits: [
+      ['E. coli', '<10 cfu/g'],
+      ['Total plate count', '<10,000 cfu/g'],
+    ],
   },
   {
     id: 11,
     name: 'Frozen Bitter Gourd Slices',
     seoTitle: 'Frozen Bitter Gourd Exporter from India | IQF Karela Slices — BFF',
     seoDescription:
-      'Frozen bitter gourd exporter from India — IQF karela slices, uniformly cut and caliper-checked. FSSAI certified, APEDA registered. Bulk export to UAE, UK, USA, Canada & worldwide.',
+      'Frozen bitter gourd exporter from India — IQF karela slices, uniformly cut and caliper-checked. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA, Canada & worldwide.',
     keywords: [
       'frozen bitter gourd exporter from India',
       'frozen karela exporter from India',
@@ -271,17 +376,26 @@ export const productSeoData: ProductSeoData[] = [
       'Uniform slices, approx. 4–5 mm, caliper-checked',
       'IQF-frozen, deep green colour retained',
       'High demand with South Asian diaspora markets',
-      'Available in retail packs and bulk export cartons',
+      '18-month shelf life; any pack size on request',
     ],
     shelfLife: '18 months',
     category: 'Frozen Bitter Gourd',
+    specs: [
+      ['Product', 'IQF frozen bitter gourd (karela) slices'],
+      ['Harvest season', 'August–September'],
+      ['Cut', 'Ring-shaped slices, approx. 4–5 mm, caliper-checked'],
+      ['Colour', 'Characteristic green'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+    ],
   },
   {
     id: 12,
     name: 'Frozen French Fries (Finger Chips)',
     seoTitle: 'Frozen French Fries Exporter from India | Finger Chips Bulk — BFF',
     seoDescription:
-      'Frozen French fries exporter from India — straight-cut potato finger chips, IQF-frozen and ready to fry. FSSAI certified, APEDA registered. Bulk supply for QSR, HoReCa & distributors.',
+      'Frozen French fries exporter from India — straight-cut potato finger chips, IQF-frozen and ready to fry. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for QSR, HoReCa & distributors.',
     keywords: [
       'frozen french fries exporter from India',
       'frozen finger chips exporter India',
@@ -305,7 +419,7 @@ export const productSeoData: ProductSeoData[] = [
     name: 'Frozen Broccoli Florets',
     seoTitle: 'Frozen Broccoli Exporter from India | IQF Broccoli Florets — BFF',
     seoDescription:
-      'Frozen broccoli exporter from India — IQF broccoli florets, bright green and uniformly cut. FSSAI certified, APEDA registered. Bulk supply for importers, food processors & food service.',
+      'Frozen broccoli exporter from India — IQF broccoli florets, bright green and uniformly cut. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, food processors & food service.',
     keywords: [
       'frozen broccoli exporter from India',
       'IQF broccoli florets bulk supplier India',
@@ -323,6 +437,305 @@ export const productSeoData: ProductSeoData[] = [
     shelfLife: '18 months',
     category: 'Frozen Broccoli',
   },
+  // ── Products 14–21: from the Baliraja IQF specification catalogue (v1.0, Nov 2026) ──
+  {
+    id: 14,
+    name: 'Frozen Cauliflower Florets',
+    seoTitle: 'Frozen Cauliflower Exporter from India | IQF Cauliflower Florets — BFF',
+    seoDescription:
+      'Frozen cauliflower exporter from India — blanched IQF cauliflower florets in grades 2–4 cm, 3–5 cm and 4–6 cm. 10 kg cartons, any pack size. HACCP & ISO 22000 certified.',
+    keywords: [
+      'frozen cauliflower exporter from India',
+      'IQF cauliflower florets supplier India',
+      'frozen cauliflower bulk supplier',
+      'frozen vegetables exporter from India',
+    ],
+    details:
+      'White cauliflower cut into florets, blanched and IQF-frozen so each floret stays separate. Available in three floret grades for retail, food service and ready-meal production. Harvested November–February and packed in 10 kg food-grade LDPE bags inside 5-ply cartons, or any pack size to order.',
+    highlights: [
+      'Three floret grades: 2–4 cm, 3–5 cm, 4–6 cm',
+      'Blanched and IQF-frozen, free-flowing',
+      '2,300 cartons (10 kg) per 40 ft reefer',
+      'Any pack size; private label available',
+    ],
+    shelfLife: 'As per order specification',
+    category: 'Frozen Cauliflower',
+    specs: [
+      ['Product', 'IQF frozen cauliflower florets (blanched)'],
+      ['Harvest season', 'November–February'],
+      ['Grades', 'Grade A: 2–4 cm · Grade B: 3–5 cm · Grade C: 4–6 cm'],
+      ['Flavour / aroma', 'Characteristic'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+      ['Cartons per 40 ft reefer', '2,300 × 10 kg'],
+    ],
+    microLimits: [
+      ['E. coli', '<10 cfu/g'],
+      ['Total plate count', '<10,000 cfu/g'],
+      ['Yeast & mould', '<100 cfu/g'],
+      ['Coliforms', '<500 cfu/g'],
+    ],
+  },
+  {
+    id: 15,
+    name: 'Frozen Cut Green Beans',
+    seoTitle: 'Frozen Green Beans Exporter from India | IQF Cut Beans 2–3.5 cm — BFF',
+    seoDescription:
+      'Frozen green beans exporter from India — IQF cut beans, 2–3.5 cm, fresh green colour. 10 kg cartons, 2,300 cartons per 40 ft reefer. HACCP & ISO 22000 certified.',
+    keywords: [
+      'frozen green beans exporter from India',
+      'IQF cut beans supplier India',
+      'frozen beans bulk supplier India',
+      'frozen vegetables exporter from India',
+    ],
+    details:
+      'Fresh green beans cut to 2–3.5 cm and IQF-frozen to keep their bright colour and bite. Harvested April–October, giving a long supply season. Packed in 10 kg LDPE bags inside 5-ply cartons, or any pack size to order.',
+    highlights: [
+      'Cut size 2–3.5 cm',
+      'Fresh green colour, IQF-frozen',
+      'Long harvest season: April–October',
+      '2,300 cartons (10 kg) per 40 ft reefer',
+    ],
+    shelfLife: 'As per order specification',
+    category: 'Frozen Beans',
+    specs: [
+      ['Product', 'IQF frozen cut green beans'],
+      ['Harvest season', 'April–October'],
+      ['Cut size', '2–3.5 cm'],
+      ['Colour', 'Fresh green'],
+      ['Storage', '-18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+      ['Cartons per 40 ft reefer', '2,300 × 10 kg'],
+    ],
+    microLimits: [
+      ['E. coli', '<10 cfu/g'],
+      ['Total plate count', '<10,000 cfu/g'],
+      ['Yeast & mould', '<100 cfu/g'],
+      ['Coliforms', '<500 cfu/g'],
+    ],
+  },
+  {
+    id: 16,
+    name: 'Frozen French Beans',
+    seoTitle: 'Frozen French Beans Exporter from India | IQF French Beans 20–35 mm — BFF',
+    seoDescription:
+      'Frozen French beans exporter from India — blanched IQF French beans, cut 20–35 mm. 10 kg cartons plus 500 g and 1 kg retail pouches. 18-month shelf life. HACCP & ISO 22000 certified.',
+    keywords: [
+      'frozen french beans exporter from India',
+      'IQF french beans supplier India',
+      'frozen french beans bulk supplier',
+      'frozen vegetables exporter from India',
+    ],
+    details:
+      'Tender French beans, blanched and cut to 20–35 mm, then IQF-frozen. Supplied in 10 kg bulk cartons or ready for retail in 500 g pouches (20 per carton) and 1 kg pouches (10 per carton). Harvested November–January.',
+    highlights: [
+      'Blanched, cut 20–35 mm',
+      'Retail-ready 500 g and 1 kg pouches',
+      '18-month shelf life at -18°C',
+      'Any pack size; private label available',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Beans',
+    specs: [
+      ['Product', 'IQF frozen French beans (blanched)'],
+      ['Harvest season', 'November–January'],
+      ['Cut size', '20–35 mm'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton · 500 g pouch × 20 · 1 kg pouch × 10 · any size on request'],
+    ],
+    microLimits: [
+      ['E. coli', 'Absent in 1 g'],
+      ['Total plate count', '<40,000 cfu/g'],
+      ['Yeast & mould', '<100 count/g'],
+      ['Coliforms', 'Absent in 1 g'],
+    ],
+  },
+  {
+    id: 17,
+    name: 'Frozen Carrot Dices',
+    seoTitle: 'Frozen Carrot Exporter from India | IQF Carrot Dices Bulk — BFF',
+    seoDescription:
+      'Frozen carrot exporter from India — blanched IQF carrot dices with full, distinct carrot colour. 10 kg cartons, any pack size. 18-month shelf life. HACCP & ISO 22000 certified.',
+    keywords: [
+      'frozen carrot exporter from India',
+      'IQF carrot dices supplier India',
+      'frozen diced carrots bulk supplier',
+      'frozen vegetables exporter from India',
+    ],
+    details:
+      'Carrots blanched, diced and IQF-frozen to keep their full, distinct orange colour. Used on their own or in mixed vegetable blends, soups and ready meals. Harvested February–March; dice size agreed to your specification.',
+    highlights: [
+      'Full, distinct carrot colour',
+      'Blanched and IQF-frozen dices',
+      'Dice size to your specification',
+      '18-month shelf life at -18°C',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Carrot',
+    specs: [
+      ['Product', 'IQF frozen carrot dices (blanched)'],
+      ['Harvest season', 'February–March'],
+      ['Colour', 'Characteristic, full, distinct carrot colour'],
+      ['Dice size', 'To customer specification'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+    ],
+  },
+  {
+    id: 18,
+    name: 'Frozen Tindora (Ivy Gourd)',
+    seoTitle: 'Frozen Tindora Exporter from India | IQF Ivy Gourd (Tendli) — BFF',
+    seoDescription:
+      'Frozen tindora (ivy gourd, tendli) exporter from India — blanched, IQF-frozen. 10 kg cartons, any pack size. 18-month shelf life. Bulk supply for ethnic grocers worldwide.',
+    keywords: [
+      'frozen tindora exporter from India',
+      'frozen ivy gourd supplier India',
+      'frozen tendli exporter',
+      'frozen Indian vegetables exporter',
+    ],
+    details:
+      'Tindora (ivy gourd, also called tendli or kundru) is a staple of South Asian cooking. We blanch and IQF-freeze it at peak freshness for importers and ethnic grocery chains serving Indian communities in the Gulf, UK, USA, Canada and Australia. Harvested July–September.',
+    highlights: [
+      'Blanched and IQF-frozen',
+      'Popular with South Asian diaspora markets',
+      '18-month shelf life at -18°C',
+      'Any pack size; private label available',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Tindora',
+    specs: [
+      ['Product', 'IQF frozen tindora / ivy gourd (blanched)'],
+      ['Harvest season', 'July–September'],
+      ['Colour', 'Characteristic tindora green'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+    ],
+  },
+  {
+    id: 19,
+    name: 'Frozen Baby Okra',
+    seoTitle: 'Frozen Baby Okra Exporter from India | IQF Baby Bhindi — BFF',
+    seoDescription:
+      'Frozen baby okra exporter from India — small, tender, blanched IQF okra for bamia and bhindi dishes. 10 kg cartons, any pack size. 18-month shelf life.',
+    keywords: [
+      'frozen baby okra exporter from India',
+      'IQF baby okra supplier',
+      'frozen baby bamia supplier',
+      'frozen okra exporter from India',
+    ],
+    details:
+      'Small, tender baby okra pods, blanched and IQF-frozen whole. Baby okra is prized in Middle Eastern bamia and premium bhindi dishes. Harvested June–August and packed in 10 kg cartons or any pack size to order.',
+    highlights: [
+      'Small, tender whole pods',
+      'Blanched and IQF-frozen',
+      'Premium choice for bamia',
+      '18-month shelf life at -18°C',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Okra',
+    specs: [
+      ['Product', 'IQF frozen baby okra (blanched)'],
+      ['Harvest season', 'June–August'],
+      ['Colour', 'Characteristic green'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton; any pack size on request'],
+    ],
+  },
+  {
+    id: 20,
+    name: 'Frozen Drumsticks (Moringa)',
+    seoTitle: 'Frozen Drumsticks Exporter from India | IQF Moringa Pods 65 mm — BFF',
+    seoDescription:
+      'Frozen drumsticks (moringa) exporter from India — IQF drumstick pieces, 65 mm long, 12 mm diameter. 10 kg cartons or 25 kg bulk. 18-month shelf life.',
+    keywords: [
+      'frozen drumsticks exporter from India',
+      'frozen moringa pods supplier',
+      'IQF drumstick exporter India',
+      'frozen Indian vegetables exporter',
+    ],
+    details:
+      'Moringa drumsticks cut into uniform 65 mm pieces, free from hard fibrous material, and IQF-frozen. An essential ingredient in sambar and South Indian curries, in steady demand with diaspora markets worldwide. Harvested March–April.',
+    highlights: [
+      'Uniform pieces: 65 mm (±5) × 12 mm (±2)',
+      'Free from hard fibrous material',
+      '10 kg cartons or 25 kg bulk bags',
+      '18-month shelf life at -18°C',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Drumsticks',
+    specs: [
+      ['Product', 'IQF frozen drumsticks / moringa pods'],
+      ['Harvest season', 'March–April'],
+      ['Size', 'Length 65 mm (±5 mm), diameter 12 mm (±2 mm)'],
+      ['Appearance', 'Greenish smooth surface, uniform, free from hard fibrous material'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton · 25 kg bulk (LDPE inner, HDPE outer) · any size on request'],
+    ],
+    microLimits: [
+      ['E. coli', 'Absent in 1 g'],
+      ['Total plate count', '<40,000 cfu/g'],
+      ['Yeast & mould', '<100 count/g'],
+      ['Coliforms', 'Absent in 1 g'],
+    ],
+  },
+  {
+    id: 21,
+    name: 'Frozen Red Chilli',
+    seoTitle: 'Frozen Red Chilli Exporter from India | IQF Red Chillies Bulk — BFF',
+    seoDescription:
+      'Frozen red chilli exporter from India — blanched IQF red chillies, 50–90 mm. 10 kg cartons or 25 kg bulk. 18-month shelf life. For food manufacturers and food service.',
+    keywords: [
+      'frozen red chilli exporter from India',
+      'IQF red chilli supplier India',
+      'frozen chillies bulk supplier',
+      'frozen vegetables exporter from India',
+    ],
+    details:
+      'Red chillies, blanched and IQF-frozen to keep their colour and heat. Used by sauce and paste manufacturers, food service and ethnic retail. Harvested April–August.',
+    highlights: [
+      'Blanched red chillies, 50–90 mm',
+      'Characteristic red colour',
+      '10 kg cartons or 25 kg bulk bags',
+      '18-month shelf life at -18°C',
+    ],
+    shelfLife: '18 months',
+    category: 'Frozen Red Chilli',
+    specs: [
+      ['Product', 'IQF frozen red chilli (blanched)'],
+      ['Harvest season', 'April–August'],
+      ['Size', '50–90 mm'],
+      ['Colour', 'Characteristic red chilli colour'],
+      ['Storage', '-18°C or below'],
+      ['Shelf life', '18 months from manufacture at -18°C or below'],
+      ['Packaging', '10 kg LDPE bag in 5-ply carton · 25 kg bulk (LDPE inner, HDPE outer) · any size on request'],
+    ],
+    microLimits: [
+      ['E. coli', 'Absent in 1 g'],
+      ['Total plate count', '<40,000 cfu/g'],
+      ['Yeast & mould', '<100 count/g'],
+      ['Coliforms', 'Absent in 1 g'],
+    ],
+  },
+]
+
+/** Vegetables processed to customer requirements (specs agreed per order) */
+export const MADE_TO_ORDER_VEGETABLES = [
+  'Yellow pumpkin',
+  'Capsicum',
+  'Coriander leaves',
+  'Lima beans',
+  'Yam',
+  'Farsi (flat beans)',
+  'Guar (cluster beans)',
+  'Kerala methi',
+  'Snake gourd',
+  'Turai (ridge gourd)',
+  'Knol khol',
 ]
 
 export function isFrozenProduct(product: ProductSeoData): boolean {
@@ -331,7 +744,7 @@ export function isFrozenProduct(product: ProductSeoData): boolean {
 
 export const frozenProducts = productSeoData.filter(isFrozenProduct)
 
-export const CERTIFICATIONS_SHORT = 'HACCP, ISO 22000, FSSAI, APEDA'
+export const CERTIFICATIONS_SHORT = 'HACCP and ISO 22000'
 
 export interface ExportMarket {
   region: string
@@ -367,13 +780,13 @@ export const EXPORT_MARKETS: ExportMarket[] = [
 ]
 
 export const FROZEN_PACKAGING_POINTS: [string, string][] = [
-  ['Pack sizes', 'Retail packs and bulk export cartons, packed to your specification'],
+  ['Pack sizes', 'Standard 10 kg food-grade LDPE bag in 5-ply carton; any pack size on request'],
   ['Private label', 'Custom branding and labelling for your market'],
   ['Packaging', 'Food-grade packaging, sealed against moisture and freezer burn'],
   ['Freezing', 'IQF (Individual Quick Freezing), stored and shipped at -18°C or below'],
   ['Shipping', '20 ft and 40 ft reefer containers, cold chain from plant to port'],
   ['Documents', 'Phytosanitary certificate, certificate of origin, COA, packing list, invoice, bill of lading'],
-  ['Min order', '1 MT per product'],
+  ['Min order', 'One 40 ft reefer container — mixed products in one container accepted'],
 ]
 
 export function getProductSeo(id: number): ProductSeoData | undefined {

@@ -98,7 +98,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                 <span className="text-gray-800 font-medium">{product.name}</span>
               </nav>
               <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
-                {product.name} — {isFrozenProduct(product) ? 'Export-Quality IQF from India' : 'Export Quality from India'}
+                {product.name} — {isFrozenProduct(product) && !product.name.startsWith('IQF') ? 'Export-Quality IQF from India' : 'Export Quality from India'}
               </h1>
               <p className="text-lg text-gray-600 mb-5 max-w-3xl leading-relaxed">
                 {product.seoDescription}
@@ -111,7 +111,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                   '✓ ISO 22000 Certified',
                   '✓ FSSAI Certified',
                   '✓ APEDA Registered',
-                  '🚢 Min Order: 1 MT',
+                  isFrozenProduct(product) ? '🚢 Min Order: 1 × 40 ft reefer (mixed loads OK)' : '🚢 Min Order: Full container load',
                   '🇮🇳 Origin: Maharashtra, India',
                 ].map((tag) => (
                   <span
@@ -137,6 +137,39 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
       <ProductClient>
         {product && (
           <>
+            {product.specs && (
+              <div className="py-12 bg-white border-t border-gray-100">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mb-6">{product.name} — Technical Specifications</h2>
+                  <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div className="lg:col-span-2 bg-gray-50 border border-gray-100 rounded-2xl divide-y divide-gray-100">
+                      {product.specs.map(([k, v]) => (
+                        <div key={k} className="flex flex-col sm:flex-row gap-1 sm:gap-4 px-6 py-3 text-sm">
+                          <span className="text-gray-500 font-medium sm:w-40 flex-shrink-0">{k}</span>
+                          <span className="text-gray-800">{v}</span>
+                        </div>
+                      ))}
+                    </div>
+                    {product.microLimits && (
+                      <div className="bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden self-start">
+                        <div className="bg-gray-900 px-6 py-4">
+                          <h3 className="text-base font-bold text-white">Microbiological Limits</h3>
+                        </div>
+                        <div className="divide-y divide-gray-50">
+                          {product.microLimits.map(([k, v]) => (
+                            <div key={k} className="flex justify-between items-center gap-4 px-6 py-3 text-sm">
+                              <span className="text-gray-600">{k}</span>
+                              <span className="font-semibold text-gray-900 text-right">{v}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            )}
+
             {isFrozenProduct(product) && (
               <div className="py-12 bg-white border-t border-gray-100">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -174,7 +207,23 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
               </div>
             </div>
 
-            <div id="enquiry" className="py-12 bg-white border-t border-gray-100 scroll-mt-20">
+            {product.faqs && (
+              <div className="py-12 bg-white border-t border-gray-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                  <h2 className="text-2xl font-bold text-gray-900 mb-6">{product.name} — FAQs</h2>
+                  <div className="space-y-4">
+                    {product.faqs.map(({ q, a }) => (
+                      <div key={q} className="bg-gray-50 rounded-xl border border-gray-100 p-6">
+                        <h3 className="font-semibold text-gray-900 mb-2">{q}</h3>
+                        <p className="text-gray-600 text-sm leading-relaxed">{a}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div id="enquiry" className="py-12 bg-gray-50 border-t border-gray-100 scroll-mt-20">
               <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h2 className="text-2xl font-bold text-gray-900 mb-2">Request a Quote for {product.name}</h2>
                 <p className="text-gray-600 mb-6">
