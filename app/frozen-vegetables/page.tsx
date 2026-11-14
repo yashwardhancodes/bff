@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import ProductPhoto from '@/components/ProductPhoto'
 import Link from 'next/link'
+import { OG_IMAGE } from '@/lib/productData'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import EnquiryForm from '@/components/EnquiryForm'
@@ -30,6 +31,7 @@ export const metadata: Metadata = {
       'IQF sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas and mixed vegetables. HACCP & ISO 22000 certified exporter.',
     url: `${BASE_URL}/frozen-vegetables`,
     type: 'website',
+    images: [OG_IMAGE],
   },
 }
 

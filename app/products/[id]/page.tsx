@@ -8,7 +8,9 @@ import {
   EXPORT_MARKETS,
   FROZEN_PACKAGING_POINTS,
   CERTIFICATIONS_SHORT,
+  OG_IMAGE,
 } from '@/lib/productData'
+import { productImages } from '@/lib/productImages'
 import EnquiryForm from '@/components/EnquiryForm'
 import ProductClient from './ProductClient'
 
@@ -28,10 +30,16 @@ export async function generateMetadata({
 
   if (!product) {
     return {
-      title: 'Product Not Found | BFF Frozen Corns',
+      title: 'Product Not Found',
       robots: { index: false, follow: false },
     }
   }
+
+  // Product photo as the link preview, falling back to the site-wide banner
+  const photo = productImages[product.id]
+  const previewImage = photo
+    ? { url: photo.src, width: photo.width, height: photo.height, alt: `${product.name} — Baliraja Farm Fresh, India` }
+    : OG_IMAGE
 
   return {
     title: product.seoTitle,
@@ -46,19 +54,13 @@ export async function generateMetadata({
       url: `${BASE_URL}/products/${product.id}`,
       type: 'website',
       siteName: 'BFF Frozen Corns — Baliraja Farm Fresh',
-      images: [
-        {
-          url: '/logo.png',
-          width: 800,
-          height: 800,
-          alt: `${product.name} — Baliraja Farm Fresh India`,
-        },
-      ],
+      images: [previewImage],
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
       title: product.seoTitle,
       description: product.seoDescription,
+      images: [previewImage.url],
     },
   }
 }

@@ -3,6 +3,7 @@ import path from 'path'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { OG_IMAGE } from '@/lib/productData'
 import { BadgeCheck, Download, ExternalLink, FileText } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import SiteNav from '@/components/SiteNav'
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
     description: 'HACCP and ISO 22000:2018 certified, FSSAI licensed, APEDA and IEC registered frozen vegetables exporter from India.',
     url: `${BASE_URL}/certifications`,
     type: 'website',
+    images: [OG_IMAGE],
   },
 }
 

@@ -10,19 +10,19 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
-import { FaInstagram, FaFacebook, FaWhatsapp, FaLinkedin } from 'react-icons/fa';
+import { FaWhatsapp, FaLinkedin } from 'react-icons/fa';
 
  
 // Import image files with proper TypeScript typing
 import brandIcon from '@/app/icon.png'
 import frozen from '@/public/frozen.jpg'
-import cob from '@/public/cob.png'
-import mixed from '@/public/mixed.png'
-import babycorn from '@/public/babycorn.png'
-import maize from '@/public/maize.png'
-import onion from '@/public/onion.png'
+import cob from '@/public/cob.jpg'
+import mixed from '@/public/mixed.jpg'
+import babycorn from '@/public/babycorn.jpg'
+import maize from '@/public/maize.jpg'
+import onion from '@/public/onion.jpg'
 import onionPowder from '@/public/onionPowder.jpg'
-import peas from '@/public/peas.png'
+import peas from '@/public/peas.jpg'
 import okraCut from '@/public/okra-cut.jpg'
 import okraWhole from '@/public/okra-whole.jpg'
 import bitterGourd from '@/public/bitter-gourd.jpg'
@@ -1316,9 +1316,11 @@ export default function Home() {
 
       {/* ✅ Image Added Here */}
       <div className="flex justify-center mb-6">
-        <img
-          src="/logo2.png" // replace with your image path
-          alt="Contact Us"
+        <Image
+          src="/logo2.png"
+          alt="Baliraja Farm Fresh — contact our export team"
+          width={208}
+          height={208}
           className="w-52 h-52 object-cover"
         />
       </div>
@@ -1393,24 +1395,6 @@ export default function Home() {
           </div>
           <div className="flex space-x-4 mb-4 md:mb-0">
             <a
-              href="https://www.instagram.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-white transition-colors"
-              aria-label="Instagram"
-            >
-              <FaInstagram size={24} />
-            </a>
-            <a
-              href="https://www.facebook.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-white transition-colors"
-              aria-label="Facebook"
-            >
-              <FaFacebook size={24} />
-            </a>
-            <a
               href="https://wa.me/917559258750?text=Hello%20BFF%20Frozen%20Corns%2C%20I%20have%20an%20export%20inquiry."
               target="_blank"
               rel="noopener noreferrer"
@@ -1420,7 +1404,7 @@ export default function Home() {
               <FaWhatsapp size={24} />
             </a>
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/company/baliraja-farm-fresh"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-white transition-colors"

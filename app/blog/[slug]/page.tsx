@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const post = getBlogPost(slug)
   if (!post) return { title: 'Article Not Found', robots: { index: false, follow: false } }
+  const cover = productImages[post.coverProductId]
 
   return {
     title: post.title,
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: 'article',
       publishedTime: post.date,
       siteName: 'BFF Frozen Corns — Baliraja Farm Fresh',
+      images: [{ url: cover.src, width: cover.width, height: cover.height, alt: post.title }],
     },
   }
 }

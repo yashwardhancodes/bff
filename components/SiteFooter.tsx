@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { FaInstagram, FaFacebook, FaWhatsapp, FaLinkedin } from 'react-icons/fa'
+import { FaWhatsapp, FaLinkedin } from 'react-icons/fa'
 import brandIcon from '@/app/icon.png'
 
 // Same design as the footer on the homepage and product pages.
@@ -14,16 +14,10 @@ export default function SiteFooter() {
             <span className="text-lg font-bold text-white">Baliraja Farm Fresh</span>
           </Link>
           <div className="flex space-x-4">
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
-              <FaInstagram size={22} />
-            </a>
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-              <FaFacebook size={22} />
-            </a>
             <a href="https://wa.me/917559258750" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="WhatsApp">
               <FaWhatsapp size={22} />
             </a>
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/company/baliraja-farm-fresh" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
               <FaLinkedin size={22} />
             </a>
           </div>

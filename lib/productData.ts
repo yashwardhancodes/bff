@@ -1,5 +1,13 @@
 const BASE_URL = 'https://bfffrozencorns.com'
 
+/** Default link-preview image (WhatsApp, LinkedIn, Facebook, X) — 1200×630 */
+export const OG_IMAGE = {
+  url: '/og-image.jpg',
+  width: 1200,
+  height: 630,
+  alt: 'Baliraja Farm Fresh — IQF frozen vegetables exporter from India',
+}
+
 export interface ProductSeoData {
   id: number
   name: string
@@ -22,7 +30,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 1,
     name: 'Organic Sweet Corn Kernels',
-    seoTitle: 'Sweet Corn Exporter from India | IQF Frozen Corn Kernels — BFF',
+    seoTitle: 'Sweet Corn Exporter from India | IQF Frozen Corn Kernels',
     seoDescription:
       'Sweet corn exporter from India — IQF organic frozen sweet corn kernels. Non-GMO, FSSAI certified, 18-month shelf life. Bulk supply to UAE, UK, USA & worldwide.',
     keywords: [
@@ -60,7 +68,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 2,
     name: 'Farm-Fresh Frozen Corn Cobs',
-    seoTitle: 'Frozen Corn Cobs Exporter from India | IQF Corn Cob Bulk — BFF',
+    seoTitle: 'Frozen Corn Cobs Exporter from India | IQF Corn Cob Bulk',
     seoDescription:
       'Frozen corn cob exporter from India — organic, IQF-frozen, pesticide-free. Bulk export to Middle East, Europe & USA. FSSAI & APEDA certified.',
     keywords: [
@@ -84,7 +92,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 3,
     name: 'IQF Mixed Vegetables',
-    seoTitle: 'Frozen Mixed Vegetables Exporter from India | IQF 4-Way & 3-Way Blends — BFF',
+    seoTitle: 'Frozen Mixed Vegetables Exporter from India | IQF 4-Way & 3-Way Blends',
     seoDescription:
       'Frozen mixed vegetables exporter from India — IQF 4-way blend (peas, sweet corn, carrot, French beans) and 3-way blend (peas, sweet corn, carrot). Any pack size, private label.',
     keywords: [
@@ -117,7 +125,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 4,
     name: 'Organic Frozen Baby Corns',
-    seoTitle: 'Baby Corn Exporter from India | IQF Frozen Baby Corn Bulk — BFF',
+    seoTitle: 'Baby Corn Exporter from India | IQF Frozen Baby Corn Bulk',
     seoDescription:
       'Baby corn exporter from India — premium IQF organic frozen baby corn. Tender, pesticide-free. Bulk export to UAE, UK, USA & Asia. Full and mixed 40 ft reefer containers.',
     keywords: [
@@ -141,7 +149,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 5,
     name: 'IQF Green Peas',
-    seoTitle: 'IQF Green Peas Supplier & Exporter from India | Frozen Peas Bulk — BFF',
+    seoTitle: 'IQF Green Peas Supplier & Exporter from India | Frozen Peas Bulk',
     seoDescription:
       'IQF green peas supplier and exporter from India — uniform, tender frozen peas in 10 kg cartons, private label available. 18-month shelf life. HACCP & ISO 22000 certified.',
     keywords: [
@@ -215,7 +223,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 6,
     name: 'Fresh Onions',
-    seoTitle: 'Onion Exporter from India | Fresh Onions Bulk Supplier — BFF',
+    seoTitle: 'Onion Exporter from India | Fresh Onions Bulk Supplier',
     seoDescription:
       'Onion exporter from India — farm-fresh Maharashtra onions. Sustainably grown, firm & flavourful. Bulk supply in 2 kg, 5 kg mesh bags. APEDA registered exporter.',
     keywords: [
@@ -239,7 +247,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 7,
     name: 'Dry Mature Maize',
-    seoTitle: 'Dry Maize Exporter India | Dry Corn Bulk Supplier Baliraja',
+    seoTitle: 'Dry Maize Exporter India | Dry Corn Bulk Supplier',
     seoDescription:
       'Naturally dried mature maize from Maharashtra, India. Ideal for maize flour, popcorn and starch processing. Bulk export, APEDA registered. Full container loads.',
     keywords: [
@@ -262,7 +270,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 8,
     name: 'Onion Powder',
-    seoTitle: 'Onion Powder Exporter from India | Dehydrated Onion Bulk — BFF',
+    seoTitle: 'Onion Powder Exporter from India | Dehydrated Onion Bulk',
     seoDescription:
       'Onion powder exporter from India — premium dehydrated onion powder, no additives, consistent flavour. Bulk export in 25 kg bags. Ideal for food manufacturers & spice blenders.',
     keywords: [
@@ -286,7 +294,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 9,
     name: 'Frozen Okra Cut',
-    seoTitle: 'Frozen Okra Exporter from India | IQF Okra Cut (Bhindi) Bulk — BFF',
+    seoTitle: 'Frozen Okra Exporter from India | IQF Okra Cut (Bhindi) Bulk',
     seoDescription:
       'Frozen okra exporter from India — IQF cut okra (bhindi), uniformly cut, bright green and free-flowing. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA & worldwide.',
     keywords: [
@@ -323,7 +331,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 10,
     name: 'Frozen Okra Whole',
-    seoTitle: 'Frozen Whole Okra Exporter from India | IQF Bhindi Whole — BFF',
+    seoTitle: 'Frozen Whole Okra Exporter from India | IQF Bhindi Whole',
     seoDescription:
       'Frozen whole okra exporter from India — IQF whole bhindi, tender pods, stem trimmed. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, retailers & food service worldwide.',
     keywords: [
@@ -360,7 +368,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 11,
     name: 'Frozen Bitter Gourd Slices',
-    seoTitle: 'Frozen Bitter Gourd Exporter from India | IQF Karela Slices — BFF',
+    seoTitle: 'Frozen Bitter Gourd Exporter from India | IQF Karela Slices',
     seoDescription:
       'Frozen bitter gourd exporter from India — IQF karela slices, uniformly cut and caliper-checked. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA, Canada & worldwide.',
     keywords: [
@@ -393,7 +401,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 12,
     name: 'Frozen French Fries (Finger Chips)',
-    seoTitle: 'Frozen French Fries Exporter from India | Finger Chips Bulk — BFF',
+    seoTitle: 'Frozen French Fries Exporter from India | Finger Chips Bulk',
     seoDescription:
       'Frozen French fries exporter from India — straight-cut potato finger chips, IQF-frozen and ready to fry. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for QSR, HoReCa & distributors.',
     keywords: [
@@ -417,7 +425,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 13,
     name: 'Frozen Broccoli Florets',
-    seoTitle: 'Frozen Broccoli Exporter from India | IQF Broccoli Florets — BFF',
+    seoTitle: 'Frozen Broccoli Exporter from India | IQF Broccoli Florets',
     seoDescription:
       'Frozen broccoli exporter from India — IQF broccoli florets, bright green and uniformly cut. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, food processors & food service.',
     keywords: [
@@ -441,7 +449,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 14,
     name: 'Frozen Cauliflower Florets',
-    seoTitle: 'Frozen Cauliflower Exporter from India | IQF Cauliflower Florets — BFF',
+    seoTitle: 'Frozen Cauliflower Exporter from India | IQF Cauliflower Florets',
     seoDescription:
       'Frozen cauliflower exporter from India — blanched IQF cauliflower florets in grades 2–4 cm, 3–5 cm and 4–6 cm. 10 kg cartons, any pack size. HACCP & ISO 22000 certified.',
     keywords: [
@@ -479,7 +487,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 15,
     name: 'Frozen Cut Green Beans',
-    seoTitle: 'Frozen Green Beans Exporter from India | IQF Cut Beans 2–3.5 cm — BFF',
+    seoTitle: 'Frozen Green Beans Exporter from India | IQF Cut Beans 2–3.5 cm',
     seoDescription:
       'Frozen green beans exporter from India — IQF cut beans, 2–3.5 cm, fresh green colour. 10 kg cartons, 2,300 cartons per 40 ft reefer. HACCP & ISO 22000 certified.',
     keywords: [
@@ -517,7 +525,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 16,
     name: 'Frozen French Beans',
-    seoTitle: 'Frozen French Beans Exporter from India | IQF French Beans 20–35 mm — BFF',
+    seoTitle: 'Frozen French Beans Exporter from India | IQF French Beans 20–35 mm',
     seoDescription:
       'Frozen French beans exporter from India — blanched IQF French beans, cut 20–35 mm. 10 kg cartons plus 500 g and 1 kg retail pouches. 18-month shelf life. HACCP & ISO 22000 certified.',
     keywords: [
@@ -554,7 +562,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 17,
     name: 'Frozen Carrot Dices',
-    seoTitle: 'Frozen Carrot Exporter from India | IQF Carrot Dices Bulk — BFF',
+    seoTitle: 'Frozen Carrot Exporter from India | IQF Carrot Dices Bulk',
     seoDescription:
       'Frozen carrot exporter from India — blanched IQF carrot dices with full, distinct carrot colour. 10 kg cartons, any pack size. 18-month shelf life. HACCP & ISO 22000 certified.',
     keywords: [
@@ -586,7 +594,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 18,
     name: 'Frozen Tindora (Ivy Gourd)',
-    seoTitle: 'Frozen Tindora Exporter from India | IQF Ivy Gourd (Tendli) — BFF',
+    seoTitle: 'Frozen Tindora Exporter from India | IQF Ivy Gourd (Tendli)',
     seoDescription:
       'Frozen tindora (ivy gourd, tendli) exporter from India — blanched, IQF-frozen. 10 kg cartons, any pack size. 18-month shelf life. Bulk supply for ethnic grocers worldwide.',
     keywords: [
@@ -617,7 +625,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 19,
     name: 'Frozen Baby Okra',
-    seoTitle: 'Frozen Baby Okra Exporter from India | IQF Baby Bhindi — BFF',
+    seoTitle: 'Frozen Baby Okra Exporter from India | IQF Baby Bhindi',
     seoDescription:
       'Frozen baby okra exporter from India — small, tender, blanched IQF okra for bamia and bhindi dishes. 10 kg cartons, any pack size. 18-month shelf life.',
     keywords: [
@@ -648,7 +656,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 20,
     name: 'Frozen Drumsticks (Moringa)',
-    seoTitle: 'Frozen Drumsticks Exporter from India | IQF Moringa Pods 65 mm — BFF',
+    seoTitle: 'Frozen Drumsticks Exporter from India | IQF Moringa Pods 65 mm',
     seoDescription:
       'Frozen drumsticks (moringa) exporter from India — IQF drumstick pieces, 65 mm long, 12 mm diameter. 10 kg cartons or 25 kg bulk. 18-month shelf life.',
     keywords: [
@@ -686,7 +694,7 @@ export const productSeoData: ProductSeoData[] = [
   {
     id: 21,
     name: 'Frozen Red Chilli',
-    seoTitle: 'Frozen Red Chilli Exporter from India | IQF Red Chillies Bulk — BFF',
+    seoTitle: 'Frozen Red Chilli Exporter from India | IQF Red Chillies Bulk',
     seoDescription:
       'Frozen red chilli exporter from India — blanched IQF red chillies, 50–90 mm. 10 kg cartons or 25 kg bulk. 18-month shelf life. For food manufacturers and food service.',
     keywords: [

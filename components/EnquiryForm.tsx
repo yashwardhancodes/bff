@@ -4,6 +4,7 @@ import { FormEvent } from 'react'
 import { Mail } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import { productSeoData } from '@/lib/productData'
+import { trackEvent } from '@/components/Analytics'
 
 const WHATSAPP_NUMBER = '917559258750'
 const EXPORT_EMAIL = 'exports@bfffrozencorns.com'
@@ -30,6 +31,12 @@ export default function EnquiryForm({ defaultProduct }: { defaultProduct?: strin
     ].filter(Boolean) as string[]
 
     const submitter = (e.nativeEvent as SubmitEvent).submitter as HTMLButtonElement | null
+    trackEvent('generate_lead', {
+      method: submitter?.value === 'email' ? 'enquiry_form_email' : 'enquiry_form_whatsapp',
+      product,
+      country: field('country'),
+      page: window.location.pathname,
+    })
     if (submitter?.value === 'email') {
       const subject = `Export Enquiry — ${product}`
       window.location.href = `mailto:${EXPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`

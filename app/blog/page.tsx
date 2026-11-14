@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { OG_IMAGE } from '@/lib/productData'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import { blogPosts, formatDate } from '@/lib/blogData'
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     description: 'Practical guides for importers sourcing IQF frozen vegetables from India.',
     url: `${BASE_URL}/blog`,
     type: 'website',
+    images: [OG_IMAGE],
   },
 }
 

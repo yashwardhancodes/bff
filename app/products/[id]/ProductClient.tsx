@@ -9,16 +9,16 @@ import { productImages } from '@/lib/productImages'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
-import { FaInstagram, FaFacebook, FaWhatsapp, FaLinkedin } from 'react-icons/fa'
+import { FaWhatsapp, FaLinkedin } from 'react-icons/fa'
 
 import brandIcon from '@/app/icon.png'
 import frozen from '@/public/frozen.jpg'
-import cob from '@/public/cob.png'
-import mixed from '@/public/mixed.png'
-import babycorn from '@/public/babycorn.png'
-import peas from '@/public/peas.png'
-import onion from '@/public/onion.png'
-import maize from '@/public/maize.png'
+import cob from '@/public/cob.jpg'
+import mixed from '@/public/mixed.jpg'
+import babycorn from '@/public/babycorn.jpg'
+import peas from '@/public/peas.jpg'
+import onion from '@/public/onion.jpg'
+import maize from '@/public/maize.jpg'
 import onionPowder from '@/public/onionPowder.jpg'
 import okraCut from '@/public/okra-cut.jpg'
 import okraWhole from '@/public/okra-whole.jpg'
@@ -594,16 +594,10 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
               <span className="text-lg font-bold text-white">Baliraja Farm Fresh</span>
             </Link>
             <div className="flex space-x-4">
-              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
-                <FaInstagram size={22} />
-              </a>
-              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
-                <FaFacebook size={22} />
-              </a>
               <a href="https://wa.me/917559258750" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="WhatsApp">
                 <FaWhatsapp size={22} />
               </a>
-              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/company/baliraja-farm-fresh" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
                 <FaLinkedin size={22} />
               </a>
             </div>
