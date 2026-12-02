@@ -9,11 +9,12 @@ import { frozenProducts, MADE_TO_ORDER_VEGETABLES } from '@/lib/productData'
 import { productImages } from '@/lib/productImages'
 
 const BASE_URL = 'https://bfffrozencorns.com'
+const SHOW_MADE_TO_ORDER = false
 
 export const metadata: Metadata = {
   title: 'Frozen Vegetables Exporter from India | IQF Bulk Supplier',
   description:
-    'Frozen vegetables exporter from India — IQF sweet corn, okra cut & whole, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export worldwide.',
+    'Frozen vegetables exporter from India — IQF sweet corn, okra (cut, whole & baby), bitter gourd, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export worldwide.',
   keywords: [
     'frozen vegetables exporter from India',
     'IQF frozen vegetables supplier India',
@@ -22,13 +23,13 @@ export const metadata: Metadata = {
     'frozen sweet corn exporter India',
     'frozen okra exporter India',
     'frozen bitter gourd exporter India',
-    'frozen french fries exporter India',
+    'frozen green peas exporter India',
   ],
   alternates: { canonical: '/frozen-vegetables' },
   openGraph: {
     title: 'Frozen Vegetables Exporter from India | Baliraja Farm Fresh',
     description:
-      'IQF sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas and mixed vegetables. HACCP & ISO 22000 certified exporter.',
+      'IQF sweet corn, okra, bitter gourd, green peas and mixed vegetables. HACCP & ISO 22000 certified exporter.',
     url: `${BASE_URL}/frozen-vegetables`,
     type: 'website',
     images: [OG_IMAGE],
@@ -98,9 +99,7 @@ export default function FrozenVegetablesPage() {
             <p>
               Baliraja Farm Fresh is a frozen vegetables exporter from Maharashtra, India, supplying importers,
               distributors, supermarket chains and food manufacturers since 2020. Our range covers IQF sweet corn,
-              corn cobs, baby corn, okra (cut, whole and baby), green peas, cauliflower, green beans, French beans,
-              carrot dices, bitter gourd, tindora, drumsticks, red chilli, broccoli, French fries and mixed vegetable
-              blends.
+              corn cobs, okra (cut, whole and baby), green peas, bitter gourd and mixed vegetable blends.
             </p>
             <p>
               Our minimum order is one 40 ft reefer container, and you can mix several vegetables in that container.
@@ -160,7 +159,8 @@ export default function FrozenVegetablesPage() {
         </div>
       </section>
 
-      {/* Made to order */}
+      {/* Made to order — hidden for now; set SHOW_MADE_TO_ORDER to true to show again */}
+      {SHOW_MADE_TO_ORDER && (
       <section className="pb-14">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-amber-50 border border-amber-100 rounded-2xl p-6 md:p-8">
@@ -179,6 +179,7 @@ export default function FrozenVegetablesPage() {
           </div>
         </div>
       </section>
+      )}
 
       {/* Why BFF */}
       <section className="py-14 bg-gray-50 border-t border-gray-100">
@@ -204,7 +205,7 @@ export default function FrozenVegetablesPage() {
               'Private label and custom packaging for your market',
               'Cold chain from our plant to port in 20 ft and 40 ft reefer containers',
               'Full export documentation with every shipment',
-              'One supplier for sweet corn, okra, bitter gourd, fries, broccoli and more',
+              'One supplier for sweet corn, okra, bitter gourd, green peas and mixed vegetables',
             ].map((point) => (
               <div key={point} className="flex items-start gap-2 text-gray-700 text-sm">
                 <span className="text-amber-500 font-bold mt-0.5 flex-shrink-0">✓</span>

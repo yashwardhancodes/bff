@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Leaf, Phone, Mail, MapPin, Star, Globe, ShieldCheck, Truck, Award, BadgeCheck, FileCheck2 } from 'lucide-react'
 import SiteNav from '@/components/SiteNav'
 import ProductPhoto from '@/components/ProductPhoto'
-import { productSeoData } from '@/lib/productData'
+import { productSeoData, isProductVisible } from '@/lib/productData'
 import { productImages } from '@/lib/productImages'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
@@ -470,7 +470,7 @@ export default function Home() {
     ...products.filter((p) => !nonFrozenIds.includes(p.id)),
     ...extraProducts,
     ...products.filter((p) => nonFrozenIds.includes(p.id)),
-  ]
+  ].filter((p) => isProductVisible(p.id))
 
   return (
     <div className="min-h-screen bg-white">
@@ -487,8 +487,8 @@ export default function Home() {
             { src: bitterGourd, alt: 'Frozen bitter gourd slices' },
             { src: peas, alt: 'Frozen green peas' },
             { src: okraCut, alt: 'Frozen cut okra' },
-            { src: broccoli, alt: 'Frozen broccoli florets' },
-            { src: frenchFries, alt: 'Frozen French fries' },
+            { src: cob, alt: 'Frozen sweet corn cobs' },
+            { src: productImages[19], alt: 'Frozen baby okra' },
           ].map(({ src, alt }, i) => (
             <div key={alt} className="relative overflow-hidden">
               <Image
@@ -519,8 +519,8 @@ export default function Home() {
               </h1>
 
               <p className="text-lg text-white/75 mb-10">
-                IQF sweet corn, okra, green peas, cauliflower, beans, bitter gourd, drumsticks, French fries &amp;
-                more. Full or mixed 40 ft reefer containers, any pack size. HACCP &amp; ISO 22000 certified.
+                IQF sweet corn, okra, green peas, bitter gourd &amp; mixed vegetables.
+                Full or mixed 40 ft reefer containers, any pack size. HACCP &amp; ISO 22000 certified.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -579,7 +579,7 @@ export default function Home() {
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Baliraja Farm Fresh is a HACCP and ISO 22000 certified, FSSAI licensed and APEDA registered frozen vegetables exporter
               from Maharashtra, India. Since 2020 we have supplied global buyers with IQF frozen
-              sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas and mixed vegetables.
+              sweet corn, okra, bitter gourd, green peas and mixed vegetables.
             </p>
           </div>
 
@@ -596,7 +596,7 @@ export default function Home() {
                     </h3>
                     <p className="text-gray-600">
                       Advanced IQF processing plant with 50 MT daily capacity. Frozen sweet corn, okra,
-                      bitter gourd, French fries, broccoli, baby corn, green peas and mixed vegetables are
+                      bitter gourd, green peas and mixed vegetables are
                       processed and packed to international food safety standards.
                     </p>
                   </div>
@@ -660,8 +660,8 @@ export default function Home() {
               Frozen Vegetables Exporter from India — Bulk Supply Worldwide
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We export IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli, baby corn,
-              green peas, mixed vegetables and onion powder to importers, distributors and food-service
+              We export IQF frozen sweet corn, okra, bitter gourd,
+              green peas and mixed vegetables to importers, distributors and food-service
               chains across the Middle East, Europe, North America and Southeast Asia.
             </p>
           </div>
@@ -791,7 +791,7 @@ export default function Home() {
               Frozen Vegetables for Export — Our Product Range
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              IQF frozen sweet corn, okra (cut &amp; whole), bitter gourd, French fries, broccoli, baby corn,
+              IQF frozen sweet corn, okra (cut, whole &amp; baby), bitter gourd,
               green peas and mixed vegetables, all export-ready from our certified processing facility in Maharashtra, India.
             </p>
           </div>
@@ -909,6 +909,7 @@ export default function Home() {
             </div>
 
             {/* Baby Corn */}
+            {isProductVisible(4) && (
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
               <div className="lg:col-span-3">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
@@ -958,6 +959,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
+            )}
 
             {/* Okra */}
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
@@ -1067,6 +1069,7 @@ export default function Home() {
             </div>
 
             {/* French Fries */}
+            {isProductVisible(12) && (
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
               <div className="lg:col-span-3">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
@@ -1115,12 +1118,13 @@ export default function Home() {
                 </div>
               </div>
             </div>
+            )}
 
             {/* Mixed Veg & Green Peas */}
-            <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
+            <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
               <div className="lg:col-span-3">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  Frozen Mixed Vegetables, Green Peas &amp; Broccoli Exporter from India
+                  Frozen Mixed Vegetables &amp; Green Peas Exporter from India
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-4">
                   Our IQF frozen mixed vegetables — a blend of green peas, sweet corn, carrot and French beans — and
@@ -1135,7 +1139,6 @@ export default function Home() {
                     '4-way blend (peas, sweet corn, carrot, French beans in equal parts); 3-way blend also available',
                     'IQF green peas — uniform, tender, 18-month shelf life',
                     'Consistent grading and sizing for retail and food service',
-                    'IQF broccoli florets — bright green, uniformly cut',
                     'No washing or prep required — cook straight from frozen',
                     'Available in 1 kg consumer packs and bulk export bags',
                   ].map((p) => (
@@ -1151,16 +1154,13 @@ export default function Home() {
                   <Link href="/products/5" className="inline-flex items-center gap-1 text-amber-600 font-semibold hover:text-amber-700 text-sm">
                     View Green Peas →
                   </Link>
-                  <Link href="/products/13" className="inline-flex items-center gap-1 text-amber-600 font-semibold hover:text-amber-700 text-sm">
-                    View Broccoli →
-                  </Link>
                 </div>
               </div>
               <div className="lg:col-span-2 bg-amber-50 rounded-xl p-6 border border-amber-100">
                 <h4 className="font-bold text-gray-800 mb-4 text-sm uppercase tracking-wide">Export Specifications</h4>
                 <div className="space-y-3 text-sm">
                   {[
-                    ['Products', 'Mixed Veg Blend / Green Peas / Broccoli'],
+                    ['Products', 'Mixed Veg Blend / Green Peas'],
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
@@ -1178,7 +1178,8 @@ export default function Home() {
             </div>
 
             {/* Onion Powder */}
-            <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+            {isProductVisible(8) && (
+            <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pt-16 border-t border-gray-100">
               <div className="lg:col-span-3">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
                   Onion Exporter from India — Fresh Onions &amp; Dehydrated Onion Powder
@@ -1228,6 +1229,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
+            )}
 
           </div>
         </div>
@@ -1251,14 +1253,6 @@ export default function Home() {
                 a: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. Our sweet corn is organic, non-GMO and supplied to importers in UAE, UK, USA, Germany and across Asia.',
               },
               {
-                q: 'Are you an onion exporter from India?',
-                a: 'Yes. Baliraja Farm Fresh exports fresh onions and dehydrated onion powder from Maharashtra, India. Our fresh onions are sustainably grown in Maharashtra and available in 2 kg and 5 kg mesh bags. Our onion powder is available in 25 kg bulk export bags — ideal for food manufacturers and spice blenders worldwide.',
-              },
-              {
-                q: 'Are you a baby corn exporter from India?',
-                a: 'Yes. We export organic IQF frozen baby corn from India. Hand-picked at peak freshness from Maharashtra farms and frozen within hours of harvest. Available in consumer packs and bulk export bags — perfect for Asian cuisine, food service and supermarket chains in UAE, UK, Singapore, Japan and beyond.',
-              },
-              {
                 q: 'Are you a green peas exporter from India?',
                 a: 'Yes. Baliraja Farm Fresh is an IQF green peas supplier and exporter from India. Our peas are uniform and tender, individually quick frozen, and packed in 10 kg cartons, with private label available. Shelf life is 18 months at -18°C or below. We supply importers, food processors and distributors worldwide.',
               },
@@ -1271,12 +1265,8 @@ export default function Home() {
                 a: 'Yes. Baliraja Farm Fresh exports IQF frozen bitter gourd slices from India. Slices are cut to a uniform thickness of approx. 4–5 mm, checked with digital calipers on every batch, and IQF-frozen to keep their green colour. Supplied in bulk to importers and ethnic grocers worldwide.',
               },
               {
-                q: 'Do you export frozen French fries (finger chips)?',
-                a: 'Yes. We export straight-cut frozen French fries (potato finger chips) from India. They are IQF-frozen and fry straight from frozen, making them ideal for QSR, hotels, caterers and retail. Available in bulk export cartons and private-label retail packs.',
-              },
-              {
                 q: 'Which frozen vegetables do you export from India?',
-                a: 'We are a frozen vegetables exporter from India supplying a full IQF range: sweet corn kernels, frozen corn cobs, baby corn, frozen okra (cut and whole), frozen bitter gourd, frozen French fries, frozen broccoli, green peas and mixed vegetables. We also supply fresh onions, dry maize and onion powder from our certified facility in Ahilyanagar, Maharashtra, India.',
+                a: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
               },
               {
                 q: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',

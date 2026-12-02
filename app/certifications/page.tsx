@@ -71,7 +71,7 @@ export default function CertificationsPage() {
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl leading-relaxed">
             Baliraja Farm Fresh is HACCP certified, ISO 22000:2018 certified, FSSAI licensed, APEDA registered and holds an Importer Exporter Code (IEC). Every
-            shipment of IQF sweet corn, okra, bitter gourd, French fries, broccoli and other frozen vegetables is
+            shipment of IQF sweet corn, okra, bitter gourd, green peas and mixed vegetables is
             produced under these food safety systems at our facility in Ahilyanagar, Maharashtra.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">

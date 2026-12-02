@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: '%s | BFF',
   },
   description:
-    'Baliraja Farm Fresh (BFF) — frozen vegetables exporter from India: IQF sweet corn, frozen okra cut & whole, bitter gourd, French fries, broccoli, baby corn, green peas & mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day IQF plant in Maharashtra. Bulk supply worldwide.',
+    'Baliraja Farm Fresh (BFF) — frozen vegetables exporter from India: IQF sweet corn, frozen okra cut, whole & baby, bitter gourd, green peas & mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day IQF plant in Maharashtra. Bulk supply worldwide.',
   keywords: [
     'frozen vegetables exporter from India',
     'sweet corn exporter from India',
@@ -27,14 +27,8 @@ export const metadata: Metadata = {
     'frozen whole okra exporter India',
     'frozen bitter gourd exporter from India',
     'frozen karela exporter India',
-    'frozen french fries exporter from India',
-    'frozen finger chips exporter India',
-    'frozen broccoli exporter from India',
-    'onion exporter from India',
-    'baby corn exporter from India',
     'green peas exporter from India',
     'IQF green peas supplier India',
-    'onion powder exporter from India',
     'frozen mixed vegetables exporter from India',
     'frozen vegetables exporter India',
     'IQF frozen vegetables manufacturer India',
@@ -61,7 +55,7 @@ export const metadata: Metadata = {
     url: BASE_URL,
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter from India',
     description:
-      'Indian exporter of IQF frozen sweet corn, okra, green peas, cauliflower, beans, drumsticks & more. Full or mixed 40 ft reefer containers, any pack size. HACCP & ISO 22000 certified.',
+      'Indian exporter of IQF frozen sweet corn, okra, green peas, bitter gourd & mixed vegetables. Full or mixed 40 ft reefer containers, any pack size. HACCP & ISO 22000 certified.',
     siteName: 'BFF Frozen Corns — Baliraja Farm Fresh',
     images: [OG_IMAGE],
     locale: 'en_US',
@@ -70,7 +64,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter India',
     description:
-      'IQF frozen sweet corn, okra, green peas, cauliflower, beans, drumsticks & more from India. Full or mixed 40 ft reefer containers. HACCP & ISO 22000 certified.',
+      'IQF frozen sweet corn, okra, green peas, bitter gourd & mixed vegetables from India. Full or mixed 40 ft reefer containers. HACCP & ISO 22000 certified.',
     images: [OG_IMAGE.url],
   },
   robots: {
@@ -115,7 +109,7 @@ export default function RootLayout({
         },
         image: `${BASE_URL}/logo.png`,
         description:
-          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut and whole), bitter gourd, French fries, broccoli, baby corn, green peas, mixed vegetables and onion powder. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
+          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut, whole and baby), bitter gourd, green peas and mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
         foundingDate: '2020',
         numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50 },
         address: {
@@ -190,7 +184,7 @@ export default function RootLayout({
         url: BASE_URL,
         name: 'BFF Frozen Corns — Baliraja Farm Fresh',
         description:
-          'Frozen vegetables exporter from India. Bulk supply of IQF frozen sweet corn, okra, bitter gourd, French fries, broccoli, baby corn, green peas, mixed vegetables and onion powder.',
+          'Frozen vegetables exporter from India. Bulk supply of IQF frozen sweet corn, okra, bitter gourd, green peas and mixed vegetables.',
         publisher: { '@id': `${BASE_URL}/#organization` },
         inLanguage: 'en-US',
         potentialAction: {
@@ -211,22 +205,6 @@ export default function RootLayout({
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Bulk supply to UAE, UK, USA, Germany and Asia.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Are you an onion exporter from India?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh exports fresh onions and dehydrated onion powder from Maharashtra, India. Fresh onions in 2 kg and 5 kg mesh bags; onion powder in 25 kg bulk export bags — ideal for food manufacturers and spice blenders worldwide.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Are you a baby corn exporter from India?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes. We export organic IQF frozen baby corn from India. Hand-picked at peak freshness from Maharashtra farms, frozen within hours of harvest. Available in consumer packs and bulk export bags for food service and supermarket chains in UAE, UK, Singapore and Japan.',
             },
           },
           {
@@ -255,18 +233,10 @@ export default function RootLayout({
           },
           {
             '@type': 'Question',
-            name: 'Do you export frozen French fries (finger chips)?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes. We export straight-cut frozen French fries (potato finger chips) from India. They are IQF-frozen and fry straight from frozen, making them ideal for QSR, hotels, caterers and retail. Available in bulk export cartons and private-label retail packs.',
-            },
-          },
-          {
-            '@type': 'Question',
             name: 'Which frozen vegetables do you export from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'We are a frozen vegetables exporter from India supplying a full IQF range: sweet corn kernels, frozen corn cobs, baby corn, frozen okra (cut and whole), frozen bitter gourd, frozen French fries, frozen broccoli, green peas and mixed vegetables. We also supply fresh onions, dry maize and onion powder from our certified facility in Ahilyanagar, Maharashtra, India.',
+              text: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
             },
           },
           {

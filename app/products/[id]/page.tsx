@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
 import {
   getProductSeo,
   buildProductJsonLd,
@@ -15,6 +16,9 @@ import EnquiryForm from '@/components/EnquiryForm'
 import ProductClient from './ProductClient'
 
 const BASE_URL = 'https://bfffrozencorns.com'
+
+// Only visible products get a page; hidden product URLs return 404
+export const dynamicParams = false
 
 export function generateStaticParams() {
   return productSeoData.map((p) => ({ id: String(p.id) }))
@@ -68,6 +72,7 @@ export async function generateMetadata({
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   const product = getProductSeo(parseInt(id))
+  if (!product) notFound()
 
   return (
     <>

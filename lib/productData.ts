@@ -26,7 +26,8 @@ export interface ProductSeoData {
   faqs?: { q: string; a: string }[]
 }
 
-export const productSeoData: ProductSeoData[] = [
+/** Full catalogue, including products currently hidden from the website */
+export const allProductSeoData: ProductSeoData[] = [
   {
     id: 1,
     name: 'Organic Sweet Corn Kernels',
@@ -745,6 +746,19 @@ export const MADE_TO_ORDER_VEGETABLES = [
   'Turai (ridge gourd)',
   'Knol khol',
 ]
+
+/**
+ * Products currently shown on the website. Everything else in allProductSeoData is hidden
+ * (no product page, not in sitemap, listings or enquiry form). Add an id back here to show it again.
+ * 1–2 sweet corn · 3 mixed veg · 5 green peas · 9, 10, 19 okra · 11 bitter gourd
+ */
+export const VISIBLE_PRODUCT_IDS = [1, 2, 3, 5, 9, 10, 19, 11]
+
+export function isProductVisible(id: number): boolean {
+  return VISIBLE_PRODUCT_IDS.includes(id)
+}
+
+export const productSeoData: ProductSeoData[] = allProductSeoData.filter((p) => isProductVisible(p.id))
 
 export function isFrozenProduct(product: ProductSeoData): boolean {
   return product.category.startsWith('Frozen')
