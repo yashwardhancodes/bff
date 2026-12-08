@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { FaWhatsapp, FaLinkedin } from 'react-icons/fa'
+import { FaWhatsapp, FaLinkedin, FaInstagram, FaFacebook } from 'react-icons/fa'
 import brandIcon from '@/app/icon.png'
 
 // Same design as the footer on the homepage and product pages.
@@ -19,6 +19,12 @@ export default function SiteFooter() {
             </a>
             <a href="https://www.linkedin.com/company/baliraja-farm-fresh" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
               <FaLinkedin size={22} />
+            </a>
+            <a href="https://www.instagram.com/balirajafarmfresh/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+              <FaInstagram size={22} />
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61597138179367" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+              <FaFacebook size={22} />
             </a>
           </div>
           <p className="text-gray-400 text-sm">© 2026 BFF Frozen Corns — Baliraja Farm Fresh. All rights reserved.</p>

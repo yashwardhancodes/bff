@@ -118,7 +118,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                   '✓ ISO 22000 Certified',
                   '✓ FSSAI Certified',
                   '✓ APEDA Registered',
-                  isFrozenProduct(product) ? '🚢 Min Order: 1 × 40 ft reefer (mixed loads OK)' : '🚢 Min Order: Full container load',
+                  isFrozenProduct(product) ? '🚢 Min Order: 1 × 40 ft reefer (single product)' : '🚢 Min Order: Full container load',
                   '🇮🇳 Origin: Maharashtra, India',
                 ].map((tag) => (
                   <span

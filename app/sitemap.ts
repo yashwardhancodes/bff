@@ -3,7 +3,7 @@ import { productSeoData } from '@/lib/productData';
 import { blogPosts } from '@/lib/blogData';
 
 const BASE_URL = 'https://bfffrozencorns.com';
-const LAST_UPDATED = '2026-11-14';
+const LAST_UPDATED = '2026-12-08';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const productRoutes: MetadataRoute.Sitemap = productSeoData.map((product) => ({

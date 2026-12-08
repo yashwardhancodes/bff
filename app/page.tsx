@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
-import { FaWhatsapp, FaLinkedin } from 'react-icons/fa';
+import { FaWhatsapp, FaLinkedin, FaInstagram, FaFacebook } from 'react-icons/fa';
 
  
 // Import image files with proper TypeScript typing
@@ -61,17 +61,17 @@ export default function Home() {
         return `https://wa.me/${phoneNumber}?text=${message}`
     }
 
-  // Product data with organic and farm-sourced emphasis
+  // Product data with farm-sourced emphasis
   const products: Product[] = [
     {
       id: 1,
-      name: 'Organic Sweet Corn Kernels',
-      description: 'Organic, farm-sourced sweet corn kernels, flash-frozen to preserve their natural sweetness.',
+      name: 'Frozen Sweet Corn Kernels',
+      description: 'Farm-sourced sweet corn kernels, flash-frozen to preserve their natural sweetness.',
       image: frozen,
-      details: 'Sourced from our sustainable family farms, our Organic Sweet Corn Kernels are harvested at peak ripeness and flash-frozen to lock in farm-fresh flavor and nutrition. Perfect for organic soups, salads, and side dishes.',
+      details: 'Sourced from selected farms, our Frozen Sweet Corn Kernels are harvested at peak ripeness and flash-frozen to lock in farm-fresh flavor and nutrition. Perfect for soups, salads, and side dishes.',
       highlights: [
-        '100% organic and non-GMO',
-        'Sourced from sustainable family farms',
+        'Non-GMO sweet corn',
+        'Sourced from selected farms',
         'Rich in fiber and vitamins',
         'Available in 1lb and 5lb packages',
       ],
@@ -87,7 +87,7 @@ export default function Home() {
         instructions: 'Store in freezer at 0°F (-18°C) or below. Use within recommended timeframe.',
         shelfLife: '18 months from production date',
         usageTips: [
-          'Add to organic casseroles or stir-fries',
+          'Add to casseroles or stir-fries',
           'Steam for 3-5 minutes as a farm-fresh side dish',
           'Perfect for wholesome corn chowder',
         ],
@@ -98,10 +98,10 @@ export default function Home() {
       name: 'Farm-Fresh Frozen Corn Cobs',
       description: 'Sustainably grown whole corn cobs, flash-frozen to retain their farm-fresh taste.',
       image: cob,
-      details: 'Our Farm-Fresh Frozen Corn Cobs are sourced from the heart of our organic farms, carefully selected for maximum flavor and tenderness. Flash-frozen to preserve their natural sweetness, they’re ideal for grilling, boiling, or roasting.',
+      details: 'Our Farm-Fresh Frozen Corn Cobs are sourced from farms in Maharashtra and carefully selected for maximum flavor and tenderness. Flash-frozen to preserve their natural sweetness, they’re ideal for grilling, boiling, or roasting.',
       highlights: [
-        'Sustainably grown on family farms',
-        'Organic and pesticide-free',
+        'Sourced from selected farms',
+        'Graded for size and tenderness',
         'Perfect for BBQs and family meals',
         'Available in packs of 4, 8, or 12',
       ],
@@ -117,7 +117,7 @@ export default function Home() {
         instructions: 'Store in freezer at 0°F (-18°C) or below. Use within recommended timeframe.',
         shelfLife: '18 months from production date',
         usageTips: [
-          'Grill for 10-12 minutes with organic butter',
+          'Grill for 10-12 minutes with butter',
           'Boil for 5-7 minutes for a farm-fresh taste',
           'Great for sustainable summer barbecues',
         ],
@@ -128,9 +128,9 @@ export default function Home() {
       name: 'IQF Mixed Vegetables',
       description: 'IQF 4-way (peas, sweet corn, carrot, French beans) and 3-way (peas, sweet corn, carrot) blends.',
       image: mixed,
-      details: 'Our Organic Mixed Vegetables combine the best of nature’s bounty, sourced from sustainable family farms. This carefully crafted blend of tender carrots, sweet peas, crisp corn kernels, and fresh green beans is flash-frozen at peak ripeness. Perfect for busy families seeking organic, farm-fresh nutrition without the prep work.',
+      details: 'Our IQF Mixed Vegetables combine the best of nature’s bounty, sourced from selected farms. This carefully crafted blend of tender carrots, sweet peas, crisp corn kernels, and fresh green beans is flash-frozen at peak ripeness. Perfect for busy families seeking organic, farm-fresh nutrition without the prep work.',
       highlights: [
-        '100% organic, four premium vegetables',
+        'Four premium vegetables',
         'Flash-frozen for maximum nutrition',
         'Sourced from sustainable farms',
         'No washing or chopping required',
@@ -147,7 +147,7 @@ export default function Home() {
         instructions: 'Store in freezer at 0°F (-18°C) or below. Use within recommended timeframe.',
         shelfLife: '18 months from production date',
         usageTips: [
-          'Add directly to organic soups and stews',
+          'Add directly to soups and stews',
           'Steam for 4-6 minutes as a wholesome side dish',
           'Great for farm-fresh fried rice and pasta dishes',
           'Perfect for sustainable meal prep',
@@ -156,13 +156,13 @@ export default function Home() {
     },
     {
       id: 4,
-      name: 'Organic Frozen Baby Corns',
-      description: 'Tender, organic baby corns, sustainably sourced and frozen for gourmet dishes.',
+      name: 'Frozen Baby Corns',
+      description: 'Tender baby corns, sustainably sourced and frozen for gourmet dishes.',
       image: babycorn,
-      details: 'Sourced from our organic farms, our Organic Frozen Baby Corns are hand-picked at peak freshness and flash-frozen to maintain their crisp texture. Ideal for gourmet stir-fries, salads, and appetizers with a farm-fresh taste.',
+      details: 'Sourced from selected farms, our Frozen Baby Corns are hand-picked at peak freshness and flash-frozen to maintain their crisp texture. Ideal for gourmet stir-fries, salads, and appetizers with a farm-fresh taste.',
       highlights: [
-        'Organic and rich in antioxidants',
-        'Sourced from sustainable family farms',
+        'Tender and rich in antioxidants',
+        'Sourced from selected farms',
         'Perfect for Asian-inspired cuisine',
         'Available in 12oz and 2lb bags',
       ],
@@ -178,7 +178,7 @@ export default function Home() {
         instructions: 'Store in freezer at 0°F (-18°C) or below. Use within recommended timeframe.',
         shelfLife: '18 months from production date',
         usageTips: [
-          'Stir-fry with organic soy sauce and garlic',
+          'Stir-fry with soy sauce and garlic',
           'Add to farm-fresh salads for crunch',
           'Perfect for gourmet appetizers',
         ],
@@ -208,7 +208,7 @@ export default function Home() {
         instructions: 'Store in freezer at 0°F (-18°C) or below. Use within recommended timeframe.',
         shelfLife: '18 months from production date',
         usageTips: [
-          'Add to organic curries and stir-fries',
+          'Add to curries and stir-fries',
           'Steam for 3-5 minutes as a side dish',
           'Perfect for wholesome pea soup or pulao',
         ],
@@ -369,9 +369,9 @@ export default function Home() {
       name: 'Fresh Onions',
       description: 'Farm-fresh onions, harvested from sustainable fields for everyday cooking.',
       image: onion,
-      details: 'Our Fresh Onions are grown on our family farms using sustainable practices. These firm, flavorful onions are perfect for daily Indian cooking, curries, salads, and as a base for many dishes. Not frozen — kept fresh for maximum versatility.',
+      details: 'Our Fresh Onions are grown in Maharashtra using sustainable practices. These firm, flavorful onions are perfect for daily Indian cooking, curries, salads, and as a base for many dishes. Not frozen — kept fresh for maximum versatility.',
       highlights: [
-        'Freshly harvested from family farms',
+        'Freshly harvested from Maharashtra farms',
         'Sustainably grown',
         'Essential for everyday cooking',
         'Available in 2kg and 5kg mesh bags',
@@ -397,12 +397,12 @@ export default function Home() {
     {
       id: 7,
       name: 'Dry Mature Maize',
-      description: 'Full matured and dry maize cobs, sustainably sourced from family farms.',
+      description: 'Full matured and dry maize cobs, sustainably sourced from Maharashtra farms.',
       image: maize,
-      details: 'Our Dry Mature Maize is harvested at full maturity and naturally dried on our sustainable family farms. These hard, golden cobs are ideal for grinding into maize flour, making popcorn, or traditional uses. Delivered dry, not frozen or fresh sweet corn.',
+      details: 'Our Dry Mature Maize is harvested at full maturity and naturally dried on selected farms. These hard, golden cobs are ideal for grinding into maize flour, making popcorn, or traditional uses. Delivered dry, not frozen or fresh sweet corn.',
       highlights: [
         'Fully matured and naturally dried',
-        'Sustainably grown on family farms',
+        'Sourced from selected farms',
         'Perfect for flour, popcorn and traditional recipes',
         'Available in packs of 5kg and 10kg',
       ],
@@ -520,7 +520,7 @@ export default function Home() {
 
               <p className="text-lg text-white/75 mb-10">
                 IQF sweet corn, okra, green peas, bitter gourd &amp; mixed vegetables.
-                Full or mixed 40 ft reefer containers, any pack size. HACCP &amp; ISO 22000 certified.
+                Full 40 ft reefer containers, single-product shipments, any pack size. HACCP &amp; ISO 22000 certified.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -530,7 +530,7 @@ export default function Home() {
                   </Button>
                 </Link>
                 <a
-                  href="mailto:exports@bfffrozencorns.com?subject=Export%20Inquiry%20-%20Organic%20Frozen%20Vegetables"
+                  href="mailto:exports@bfffrozencorns.com?subject=Export%20Inquiry%20-%20IQF%20Frozen%20Vegetables"
                   className="inline-flex items-center justify-center gap-2 border-2 border-white/60 text-white hover:border-amber-400 hover:text-amber-400 font-semibold px-8 h-12 rounded-md transition-colors"
                 >
                   <Globe className="h-5 w-5" />
@@ -639,7 +639,7 @@ export default function Home() {
             <div className="relative">
               <img
                 src="https://images.pexels.com/photos/1595104/pexels-photo-1595104.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
-                alt="Organic corn harvest"
+                alt="Sweet corn harvest"
                 className="rounded-lg shadow-lg w-full h-96 object-cover"
               />
             </div>
@@ -673,7 +673,7 @@ export default function Home() {
               { Icon: FileCheck2, color: 'text-indigo-600', bg: 'bg-indigo-100', label: 'ISO 22000 Certified', desc: 'Food Safety Management System' },
               { Icon: ShieldCheck, color: 'text-green-600', bg: 'bg-green-100', label: 'FSSAI Certified', desc: 'Indian Food Safety Compliant' },
               { Icon: Award, color: 'text-amber-600', bg: 'bg-amber-100', label: 'APEDA Registered', desc: 'Agri Export Approved' },
-              { Icon: Leaf, color: 'text-emerald-600', bg: 'bg-emerald-100', label: 'Organic Certified', desc: 'Non-GMO & Pesticide-Free' },
+              { Icon: Leaf, color: 'text-emerald-600', bg: 'bg-emerald-100', label: 'Non-GMO Produce', desc: 'Indian-grown, farm-sourced' },
               { Icon: Truck, color: 'text-blue-600', bg: 'bg-blue-100', label: 'Cold Chain Logistics', desc: 'Farm to Port — Integrity Assured' },
             ].map(({ Icon, color, bg, label, desc }) => (
               <div key={label} className="bg-white rounded-xl p-6 text-center shadow-sm border border-amber-100">
@@ -748,10 +748,10 @@ export default function Home() {
               {[
                 'Consistent quality across seasons — farm-controlled harvest',
                 'Customisable packaging and labelling for international markets',
-                'Mixed containers: combine several products in one 40 ft reefer',
+                'Full-container, single-product shipments for consistent lots',
                 'Cold chain logistics from farm gate to port of origin',
                 'Full documentation: Phytosanitary, COA, HACCP &amp; more',
-                'Three generations of organic farming — zero compromise on quality',
+                'Strict quality checks from sourcing to shipment',
               ].map((point) => (
                 <div key={point} className="flex items-start gap-3">
                   <span className="text-amber-400 font-bold mt-0.5">✓</span>
@@ -764,14 +764,14 @@ export default function Home() {
           {/* Export CTA */}
           <div className="text-center flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="mailto:exports@bfffrozencorns.com?subject=Export%20Inquiry%20-%20Organic%20Frozen%20Vegetables"
+              href="mailto:exports@bfffrozencorns.com?subject=Export%20Inquiry%20-%20IQF%20Frozen%20Vegetables"
               className="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors"
             >
               <Mail className="h-5 w-5" />
               Send Export Inquiry
             </a>
             <a
-              href="https://wa.me/917559258750?text=Hello%20BFF%20Frozen%20Corns%2C%20I%20am%20interested%20in%20bulk%20export%20of%20your%20organic%20frozen%20vegetables.%20Please%20share%20your%20product%20catalogue%20and%20pricing."
+              href="https://wa.me/917559258750?text=Hello%20BFF%20Frozen%20Corns%2C%20I%20am%20interested%20in%20bulk%20export%20of%20your%20frozen%20vegetables.%20Please%20share%20your%20product%20catalogue%20and%20pricing."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 border-2 border-amber-500 text-amber-600 hover:bg-amber-50 font-semibold px-8 py-4 rounded-lg text-lg transition-colors"
@@ -872,7 +872,7 @@ export default function Home() {
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
-                    'Non-GMO, organic and pesticide-free sweet corn from Maharashtra',
+                    'Non-GMO sweet corn from Maharashtra',
                     'IQF-frozen within hours of harvest at our Ahilyanagar facility',
                     '50 MT daily processing capacity — consistent bulk supply guaranteed',
                     'Available in 1 kg, 5 kg consumer packs and bulk export bags',
@@ -895,8 +895,8 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -913,10 +913,10 @@ export default function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
               <div className="lg:col-span-3">
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  Baby Corn Exporter from India — Organic Frozen Baby Corn Bulk Supplier
+                  Baby Corn Exporter from India — Frozen Baby Corn Bulk Supplier
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-4">
-                  Our organic frozen baby corn is hand-picked at the ideal stage of maturity and IQF-frozen at our
+                  Our frozen baby corn is hand-picked at the ideal stage of maturity and IQF-frozen at our
                   Ahilyanagar facility within hours of harvest. One of the highest-demand export products for Asian
                   cuisine, our baby corn is sourced directly from farmer networks across Maharashtra and processed
                   under strict FSSAI and APEDA guidelines. We supply frozen baby corn to importers in UAE, UK, USA,
@@ -924,7 +924,7 @@ export default function Home() {
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
-                    '100% organic, hand-picked baby corn from Maharashtra farms',
+                    'Hand-picked baby corn from Maharashtra farms',
                     'Tender, crisp texture — ideal for stir-fries, salads, Asian cuisine',
                     'IQF-frozen at peak freshness — no browning or sogginess',
                     'Available in 500 g, 1 kg consumer packs and bulk export bags',
@@ -943,12 +943,12 @@ export default function Home() {
                 <h4 className="font-bold text-gray-800 mb-4 text-sm uppercase tracking-wide">Export Specifications</h4>
                 <div className="space-y-3 text-sm">
                   {[
-                    ['Product', 'IQF Organic Frozen Baby Corn'],
+                    ['Product', 'IQF Frozen Baby Corn'],
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', '500 g, 1 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1005,7 +1005,7 @@ export default function Home() {
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1056,7 +1056,7 @@ export default function Home() {
                     ['Slice', 'Approx. 4–5 mm, caliper-checked'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1107,7 +1107,7 @@ export default function Home() {
                     ['Processing', 'Straight-cut, IQF-frozen'],
                     ['Shelf Life', '18 months at -18°C'],
                     ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', 'Retail packs, bulk export cartons'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1164,8 +1164,8 @@ export default function Home() {
                     ['Origin', 'Maharashtra, India'],
                     ['Processing', 'Individual Quick Freezing (IQF)'],
                     ['Shelf Life', '18 months at -18°C'],
-                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000, Organic'],
-                    ['Min Order', '1 × 40 ft reefer container (mixed loads OK)'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
                     ['Packing', '1 kg, 5 kg, bulk export bags'],
                   ].map(([k, v]) => (
                     <div key={k} className="flex gap-2">
@@ -1250,7 +1250,7 @@ export default function Home() {
             {[
               {
                 q: 'Are you a sweet corn exporter from India?',
-                a: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. Our sweet corn is organic, non-GMO and supplied to importers in UAE, UK, USA, Germany and across Asia.',
+                a: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. Our sweet corn is non-GMO and supplied to importers in UAE, UK, USA, Germany and across Asia.',
               },
               {
                 q: 'Are you a green peas exporter from India?',
@@ -1274,11 +1274,15 @@ export default function Home() {
               },
               {
                 q: 'What is the minimum order quantity for frozen vegetables export?',
-                a: 'Our minimum order is one full 40 ft reefer container. You can mix several products in that container, for example sweet corn, okra and green peas, and we pack any pack size to your requirement with custom labelling for your market.',
+                a: 'Our minimum order is one full 40 ft reefer container of a single product, for example a full container of IQF sweet corn or of green peas. We pack any pack size to your requirement, with custom labelling for your market.',
               },
               {
                 q: 'Which countries do you export frozen sweet corn and vegetables to?',
                 a: 'We export frozen vegetables to UAE, Saudi Arabia, Qatar, United Kingdom, USA, Germany, Canada, Singapore, Australia and Japan, among others. We supply importers, distributors, supermarket chains and food processors worldwide.',
+              },
+              {
+                q: 'Do you supply frozen vegetables to Saudi Arabia and Qatar?',
+                a: 'Yes. We are an Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd for B2B importers, frozen food distributors and wholesalers in Saudi Arabia and Qatar. We ship full 40 ft reefer containers, one product per container, to Jeddah, Dammam and Hamad Port, with Arabic/English labelling available.',
               },
               {
                 q: 'What is your production capacity for frozen vegetables?',
@@ -1401,6 +1405,12 @@ export default function Home() {
               aria-label="LinkedIn"
             >
               <FaLinkedin size={24} />
+            </a>
+            <a href="https://www.instagram.com/balirajafarmfresh/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+              <FaInstagram size={24} />
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61597138179367" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+              <FaFacebook size={24} />
             </a>
           </div>
           <p className="text-gray-400">© 2026 BFF Frozen Corns — Baliraja Farm Fresh. All rights reserved.</p>

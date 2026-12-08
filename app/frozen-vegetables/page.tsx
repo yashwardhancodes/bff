@@ -24,6 +24,8 @@ export const metadata: Metadata = {
     'frozen okra exporter India',
     'frozen bitter gourd exporter India',
     'frozen green peas exporter India',
+    'frozen vegetables supplier in Saudi Arabia',
+    'frozen vegetables supplier in Qatar',
   ],
   alternates: { canonical: '/frozen-vegetables' },
   openGraph: {
@@ -43,7 +45,7 @@ const FAQS = [
   },
   {
     q: 'What is the minimum order quantity?',
-    a: 'Our minimum order is one full 40 ft reefer container. You can mix several vegetables in that container, for example sweet corn, okra, green peas and mixed vegetables, so you can stock a full range from one supplier in one shipment.',
+    a: 'Our minimum order is one full 40 ft reefer container of a single product, for example a full container of IQF sweet corn or of green peas. We pack any pack size to your requirement, with custom labelling for your market.',
   },
   {
     q: 'Do you offer private label packaging?',
@@ -102,7 +104,7 @@ export default function FrozenVegetablesPage() {
               corn cobs, okra (cut, whole and baby), green peas, bitter gourd and mixed vegetable blends.
             </p>
             <p>
-              Our minimum order is one 40 ft reefer container, and you can mix several vegetables in that container.
+              Our minimum order is one full 40 ft reefer container of a single product, which keeps every lot consistent.
               We pack in any pack size to your requirement, with private label available.
             </p>
             <p>
@@ -112,7 +114,7 @@ export default function FrozenVegetablesPage() {
             </p>
           </div>
           <div className="flex flex-wrap gap-3 mt-6">
-            {['HACCP Certified', 'ISO 22000 Certified', 'APEDA Registered', 'IEC Registered', 'Any Pack Size', 'Mixed 40 ft Containers'].map((tag) => (
+            {['HACCP Certified', 'ISO 22000 Certified', 'APEDA Registered', 'IEC Registered', 'Any Pack Size', 'Full 40 ft Containers'].map((tag) => (
               <span key={tag} className="bg-white border border-amber-200 text-gray-700 text-sm px-3 py-1.5 rounded-full font-medium">
                 ✓ {tag}
               </span>
@@ -167,7 +169,7 @@ export default function FrozenVegetablesPage() {
             <h2 className="text-2xl font-bold text-gray-900 mb-2">More Vegetables, Processed to Order</h2>
             <p className="text-gray-600 mb-5 max-w-3xl">
               We also IQF-process the following vegetables to your requirements. Cut size, grade and packing are agreed
-              per order, and they can be added to a mixed container.
+              per order.
             </p>
             <div className="flex flex-wrap gap-2">
               {MADE_TO_ORDER_VEGETABLES.map((v) => (

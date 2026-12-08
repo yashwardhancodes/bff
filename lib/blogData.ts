@@ -19,6 +19,201 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'frozen-vegetables-supplier-saudi-arabia',
+    title: 'Frozen Vegetables Supplier for Saudi Arabia: IQF Sweet Corn, Green Peas & Mixed Vegetables from India',
+    description:
+      'A guide for Saudi importers, distributors and wholesalers sourcing IQF frozen sweet corn, green peas and mixed vegetables from India: specs, SFDA and labelling, ports, and full-container shipments.',
+    date: '2026-12-08',
+    keywords: [
+      'frozen vegetables supplier in Saudi Arabia',
+      'frozen sweet corn supplier Saudi Arabia',
+      'frozen green peas exporter to Saudi Arabia',
+      'IQF frozen vegetables importer Saudi Arabia',
+      'frozen food wholesale supplier Saudi Arabia',
+      'Indian frozen vegetables exporter Saudi Arabia',
+    ],
+    readMinutes: 6,
+    coverProductId: 1,
+    relatedProductIds: [1, 5, 3, 9],
+    intro:
+      'Saudi Arabia is the largest frozen food market in the GCC. Supermarket chains, food-service distributors, catering companies and food manufacturers across Riyadh, Jeddah and the Eastern Province need steady volumes of frozen vegetables all year. This guide is for Saudi importers and wholesalers who are sourcing IQF frozen sweet corn, green peas and mixed vegetables from India.',
+    sections: [
+      {
+        heading: 'Why Saudi importers source frozen vegetables from India',
+        paragraphs: [
+          'India’s west coast ports, such as Nhava Sheva (JNPT), have regular reefer services to both Jeddah Islamic Port on the Red Sea and King Abdulaziz Port in Dammam. The short sea route keeps transit times and freight costs low compared with suppliers in Europe or the Americas.',
+          'Indian sweet corn, peas and mixed vegetables are also priced competitively, and Indian exporters are used to the packing and labelling formats that Gulf buyers ask for.',
+        ],
+      },
+      {
+        heading: 'Products in highest demand',
+        paragraphs: ['For Saudi wholesale and food-service buyers, three frozen vegetables make up most of the volume:'],
+        bullets: [
+          'IQF frozen sweet corn kernels: for salads, pizza, rice dishes, soups and ready meals.',
+          'IQF frozen green peas: a staple in rice dishes, stews and catering kitchens.',
+          'IQF frozen mixed vegetables: 4-way (peas, sweet corn, carrot, French beans) and 3-way blends for kabsa-style rice dishes, soups and food service.',
+          'Frozen okra (bamia), whole or cut, for traditional stews.',
+        ],
+      },
+      {
+        heading: 'Why full-container, single-product shipments work best',
+        paragraphs: [
+          'Most Saudi distributors move large volumes of a few fast-selling lines. Ordering one full 40 ft reefer container of a single product, for example a container of sweet corn or a container of green peas, gives you the lowest freight cost per kilo and one production lot per container.',
+          'One lot means one set of test results, consistent colour and grade across every carton, and simpler stock rotation in your cold store.',
+        ],
+      },
+      {
+        heading: 'SFDA, labelling and documents',
+        paragraphs: [
+          'Food imports into Saudi Arabia are regulated by the Saudi Food and Drug Authority (SFDA), and labels must follow GCC standards, including Arabic. Your Saudi customs broker or SFDA-registered importer should confirm current requirements before the first shipment, and your supplier should print labels to match.',
+          'From the exporter, expect a commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate and certificate of analysis with every container.',
+        ],
+      },
+      {
+        heading: 'Specifications to agree before ordering',
+        paragraphs: ['Put these in writing with your supplier:'],
+        bullets: [
+          'Grade, cut and size for each product (kernel size, pea size, blend ratio)',
+          'Colour, defect and foreign-matter tolerances',
+          'Microbiological limits for your market',
+          'Pack size, carton type and Arabic/English label artwork',
+          'Shelf life and storage temperature (-18°C or below)',
+          'Incoterm and destination port: Jeddah or Dammam',
+        ],
+      },
+      {
+        heading: 'Frozen vegetables from Baliraja Farm Fresh',
+        paragraphs: [
+          'Baliraja Farm Fresh supplies IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd from Maharashtra, India, under HACCP and ISO 22000 certified food safety systems. We ship full 40 ft reefer containers, one product per container, to Jeddah and Dammam, with any pack size, private label and Arabic/English labelling available. Send us your specification and destination port for a quotation.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'frozen-vegetables-supplier-qatar',
+    title: 'Frozen Vegetables Supplier for Qatar: Sourcing IQF Vegetables from India for Hamad Port',
+    description:
+      'For Qatar importers, frozen food distributors and wholesalers: how to source IQF frozen sweet corn, green peas and mixed vegetables from India, with MoPH requirements, packing and full-container shipping to Hamad Port.',
+    date: '2026-12-08',
+    keywords: [
+      'frozen vegetables supplier in Qatar',
+      'frozen sweet corn supplier Qatar',
+      'frozen green peas exporter to Qatar',
+      'IQF frozen vegetables importer Qatar',
+      'frozen food wholesale supplier Qatar',
+      'Indian frozen vegetables exporter Qatar',
+    ],
+    readMinutes: 5,
+    coverProductId: 3,
+    relatedProductIds: [3, 1, 5, 11],
+    intro:
+      'Qatar imports most of its food, and frozen vegetables are a core line for its wholesalers, hotel and restaurant suppliers, catering companies and supermarkets. For Qatari importers, a reliable overseas supplier with consistent quality matters more than anything. Here is what to know when sourcing IQF frozen vegetables from India for the Qatar market.',
+    sections: [
+      {
+        heading: 'Who buys frozen vegetables in Qatar',
+        paragraphs: [
+          'Demand in Qatar is driven by food service. Hotels, restaurants, contract caterers for large worksites, and central kitchens all use frozen vegetables because they cut prep time and waste. Supermarkets and hypermarkets add steady retail demand, with sales rising around Ramadan.',
+          'Most of this volume flows through a small number of importers and wholesale distributors, who supply the market from cold stores in Doha.',
+        ],
+      },
+      {
+        heading: 'Best-selling products for Qatari wholesalers',
+        bullets: [
+          'IQF frozen mixed vegetables: the workhorse of hotel and catering kitchens',
+          'IQF frozen green peas: for rice dishes, curries and side dishes',
+          'IQF frozen sweet corn kernels: for salads, pizza and buffet counters',
+          'Frozen okra and bitter gourd: for South Asian and Arab cuisine',
+        ],
+        paragraphs: ['Indian exporters can supply all of these from the same growing region:'],
+      },
+      {
+        heading: 'Shipping to Hamad Port',
+        paragraphs: [
+          'Frozen vegetables from India ship in 40 ft reefer containers at -18°C or below, from west coast ports such as Nhava Sheva to Hamad Port. It is a short route, which keeps transit times and freight costs low.',
+          'A full container of a single product gives you the best cost per kilo and one consistent production lot. If your cold store turns over a single line quickly, such as mixed vegetables for catering, a full-container order of that product keeps your stock uniform from carton to carton.',
+        ],
+      },
+      {
+        heading: 'MoPH requirements and labelling',
+        paragraphs: [
+          'Imported food in Qatar is inspected by the Ministry of Public Health (MoPH). Labels must follow GCC labelling standards, including Arabic, and show production and expiry dates, storage conditions and country of origin. Confirm the current requirements with your clearing agent before printing packaging.',
+          'Each shipment should come with a commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate and certificate of analysis.',
+        ],
+      },
+      {
+        heading: 'Pack sizes for the Qatar market',
+        paragraphs: [
+          'Food-service buyers usually prefer bulk packs, such as 10 kg cartons or 2.5 kg bags in master cartons, while retail runs on 400 g to 1 kg packs. Private label packing lets a Qatari distributor build its own brand with an Indian supplier doing the production.',
+        ],
+      },
+      {
+        heading: 'Frozen vegetables from Baliraja Farm Fresh',
+        paragraphs: [
+          'Baliraja Farm Fresh supplies IQF frozen mixed vegetables, green peas, sweet corn, okra and bitter gourd from Maharashtra, India, produced under HACCP and ISO 22000 certified systems. We ship full 40 ft reefer containers, one product per container, to Hamad Port, in any pack size, with private label and Arabic/English labelling available. Send us your requirement for a quotation.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'iqf-frozen-green-peas-exporter-india',
+    title: 'IQF Frozen Green Peas Exporter from India: Grades, Season and Packing for Importers',
+    description:
+      'What importers and wholesalers should know when buying IQF frozen green peas from India: harvest season, quality checks, packing, shelf life and full-container supply to the Gulf.',
+    date: '2026-12-08',
+    keywords: [
+      'IQF frozen green peas exporter',
+      'frozen green peas supplier',
+      'frozen peas wholesale',
+      'frozen green peas exporter from India',
+      'frozen green peas exporter to Saudi Arabia',
+      'frozen green peas exporter to Qatar',
+    ],
+    readMinutes: 5,
+    coverProductId: 5,
+    relatedProductIds: [5, 3, 1],
+    intro:
+      'Frozen green peas are one of the highest-volume frozen vegetables in wholesale and food service. They go into rice dishes, curries, soups, mixed vegetable blends and ready meals. This guide covers what to check when you buy IQF frozen green peas from an Indian exporter.',
+    sections: [
+      {
+        heading: 'The Indian green peas season',
+        paragraphs: [
+          'In India, green peas are harvested mainly in the winter months, roughly December to February. Exporters freeze peas during this window and hold them in cold storage, which allows supply through the rest of the year. If you need large volumes, book your requirement early in the season.',
+        ],
+      },
+      {
+        heading: 'Quality checks for IQF green peas',
+        paragraphs: ['Good frozen peas should be:'],
+        bullets: [
+          'Tender, sweet and free from hard, starchy or fibrous peas',
+          'Bright, uniform green, with limits on pale, yellow or blemished peas',
+          'Uniform in size, graded to the range you agree',
+          'Free-flowing, with no clumps or ice build-up in the pack',
+          'Free from pods, stems and other extraneous matter',
+          'Within agreed microbiological limits, confirmed on the certificate of analysis',
+        ],
+      },
+      {
+        heading: 'How IQF peas are processed',
+        paragraphs: [
+          'Peas are shelled, washed, size-graded and blanched to stop enzyme activity and keep their colour. They are then individually quick frozen so every pea stays separate, sorted for defects, packed and stored at -18°C or below until shipment.',
+        ],
+      },
+      {
+        heading: 'Packing, shelf life and shipping',
+        paragraphs: [
+          'Bulk peas are commonly packed in 10 kg food-grade bags inside 5-ply cartons for wholesale and food service, with retail packs and private label available. Stored at -18°C or below, IQF peas have a shelf life of about 18 months.',
+          'For importers in Saudi Arabia, Qatar and the wider GCC, a full 40 ft reefer container of green peas gives the lowest freight cost per kilo and one consistent production lot.',
+        ],
+      },
+      {
+        heading: 'Green peas from Baliraja Farm Fresh',
+        paragraphs: [
+          'Baliraja Farm Fresh exports IQF frozen green peas from Maharashtra, India, produced under HACCP and ISO 22000 certified food safety systems. We supply full 40 ft reefer containers of green peas to importers, distributors and wholesalers, with 10 kg cartons as standard, other pack sizes on request, and private label available.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'import-frozen-vegetables-from-india-buyers-guide',
     title: 'Importing Frozen Vegetables from India: A Buyer’s Guide to Specs, Certifications and Shipping',
     description:
@@ -169,7 +364,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Frozen okra from Baliraja Farm Fresh',
         paragraphs: [
-          'Baliraja Farm Fresh exports IQF frozen okra cut and frozen okra whole from our HACCP and ISO 22000 certified plant in Maharashtra. Okra is washed, graded and IQF-frozen within hours of harvest, packed in retail or bulk cartons, including private label, and shipped in reefer containers to Gulf ports. Our minimum order is one 40 ft reefer container, and you can mix okra with other frozen vegetables such as bitter gourd, drumsticks and mixed vegetables in the same container.',
+          'Baliraja Farm Fresh exports IQF frozen okra cut and frozen okra whole from our HACCP and ISO 22000 certified plant in Maharashtra. Okra is washed, graded and IQF-frozen within hours of harvest, packed in retail or bulk cartons, including private label, and shipped in reefer containers to Gulf ports. Our minimum order is one full 40 ft reefer container of a single product, such as frozen okra cut or frozen okra whole.',
         ],
       },
     ],
@@ -235,7 +430,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Sweet corn from Baliraja Farm Fresh',
         paragraphs: [
-          'Sweet corn is where Baliraja Farm Fresh started. We export IQF sweet corn kernels, frozen corn cobs and frozen baby corn from our HACCP and ISO 22000 certified plant in Ahilyanagar, Maharashtra, with 50 MT/day processing capacity and 2000 MT of cold storage. Corn is sourced from our 2000+ farmer network and frozen within hours of harvest. Minimum order is one 40 ft reefer container, which can be a mix of sweet corn and other frozen vegetables, with any pack size and private-label packing available.',
+          'Sweet corn is where Baliraja Farm Fresh started. We export IQF sweet corn kernels and frozen corn cobs from our HACCP and ISO 22000 certified plant in Ahilyanagar, Maharashtra, with 50 MT/day processing capacity and 2000 MT of cold storage. Corn is sourced from our 2000+ farmer network and frozen within hours of harvest. Minimum order is one full 40 ft reefer container of a single product, with any pack size and private-label packing available.',
         ],
       },
     ],

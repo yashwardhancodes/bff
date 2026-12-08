@@ -30,21 +30,26 @@ export interface ProductSeoData {
 export const allProductSeoData: ProductSeoData[] = [
   {
     id: 1,
-    name: 'Organic Sweet Corn Kernels',
-    seoTitle: 'Sweet Corn Exporter from India | IQF Frozen Corn Kernels',
+    name: 'Frozen Sweet Corn Kernels',
+    seoTitle: 'IQF Frozen Sweet Corn Exporter to Saudi Arabia & Qatar',
     seoDescription:
-      'Sweet corn exporter from India — IQF organic frozen sweet corn kernels. Non-GMO, FSSAI certified, 18-month shelf life. Bulk supply to UAE, UK, USA & worldwide.',
+      'IQF frozen sweet corn exporter and wholesale supplier from India. Non-GMO kernels, 18-month shelf life, full-container shipments to Saudi Arabia, Qatar and the GCC.',
     keywords: [
+      'IQF frozen sweet corn exporter',
+      'frozen sweet corn supplier',
+      'frozen sweet corn wholesale',
+      'frozen sweet corn supplier Saudi Arabia',
+      'frozen sweet corn supplier Qatar',
       'sweet corn exporter from India',
       'frozen sweet corn exporter from India',
       'IQF sweet corn bulk supplier India',
-      'organic sweet corn kernels exporter India',
+      'IQF sweet corn kernels exporter India',
       'frozen corn kernels manufacturer India',
     ],
     details:
-      'Sourced from sustainable family farms across Maharashtra, our Organic Sweet Corn Kernels are harvested at peak ripeness and IQF-frozen to lock in farm-fresh flavour and nutrition.',
+      'Sourced from selected farms across Maharashtra, our Frozen Sweet Corn Kernels are harvested at peak ripeness and IQF-frozen to lock in farm-fresh flavour and nutrition.',
     highlights: [
-      '100% organic and non-GMO',
+      'Non-GMO sweet corn',
       'IQF frozen at peak ripeness',
       'Rich in fibre and vitamins',
       'Available in 1 kg, 5 kg and bulk export packs',
@@ -71,19 +76,19 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Farm-Fresh Frozen Corn Cobs',
     seoTitle: 'Frozen Corn Cobs Exporter from India | IQF Corn Cob Bulk',
     seoDescription:
-      'Frozen corn cob exporter from India — organic, IQF-frozen, pesticide-free. Bulk export to Middle East, Europe & USA. FSSAI & APEDA certified.',
+      'Frozen corn cob exporter from India — IQF-frozen, carefully graded. Bulk export to Middle East, Europe & USA. FSSAI & APEDA certified.',
     keywords: [
       'frozen corn cobs exporter from India',
       'sweet corn exporter from India',
       'whole corn cob bulk supplier India',
       'IQF corn cob export India',
-      'organic corn cob manufacturer Maharashtra',
+      'frozen corn cob supplier Maharashtra',
     ],
     details:
-      'Our Farm-Fresh Frozen Corn Cobs are sourced from the heart of our organic farms, carefully selected for maximum flavour and tenderness, then IQF-frozen to preserve natural sweetness.',
+      'Our Farm-Fresh Frozen Corn Cobs are sourced from farms in Maharashtra and carefully selected for maximum flavour and tenderness, then IQF-frozen to preserve natural sweetness.',
     highlights: [
-      'Sustainably grown on family farms',
-      'Organic and pesticide-free',
+      'Sourced from selected farms',
+      'Graded for size and tenderness',
       'Ideal for retail and food service',
       'Available in packs of 4, 8, 12 or bulk',
     ],
@@ -93,10 +98,12 @@ export const allProductSeoData: ProductSeoData[] = [
   {
     id: 3,
     name: 'IQF Mixed Vegetables',
-    seoTitle: 'Frozen Mixed Vegetables Exporter from India | IQF 4-Way & 3-Way Blends',
+    seoTitle: 'IQF Frozen Mixed Vegetables Exporter from India',
     seoDescription:
-      'Frozen mixed vegetables exporter from India — IQF 4-way blend (peas, sweet corn, carrot, French beans) and 3-way blend (peas, sweet corn, carrot). Any pack size, private label.',
+      'IQF frozen mixed vegetables exporter and supplier from India: 4-way and 3-way blends for importers and distributors in Saudi Arabia, Qatar and the GCC. Any pack size, private label.',
     keywords: [
+      'IQF frozen mixed vegetables exporter',
+      'frozen mixed vegetables supplier',
       'frozen mixed vegetables exporter from India',
       'IQF mixed vegetables supplier India',
       '4 way mixed vegetables frozen',
@@ -125,21 +132,21 @@ export const allProductSeoData: ProductSeoData[] = [
   },
   {
     id: 4,
-    name: 'Organic Frozen Baby Corns',
+    name: 'Frozen Baby Corns',
     seoTitle: 'Baby Corn Exporter from India | IQF Frozen Baby Corn Bulk',
     seoDescription:
-      'Baby corn exporter from India — premium IQF organic frozen baby corn. Tender, pesticide-free. Bulk export to UAE, UK, USA & Asia. Full and mixed 40 ft reefer containers.',
+      'Baby corn exporter from India — premium IQF frozen baby corn. Tender and uniformly graded. Bulk export to UAE, UK, USA & Asia. Full 40 ft reefer containers.',
     keywords: [
       'baby corn exporter from India',
       'frozen baby corn exporter from India',
       'IQF baby corn bulk supplier India',
-      'organic baby corn manufacturer Maharashtra',
+      'frozen baby corn supplier Maharashtra',
       'baby corn wholesale India',
     ],
     details:
-      'Hand-picked at peak freshness from our organic farms and IQF-frozen to maintain crisp texture. Ideal for stir-fries, salads, appetizers, and Asian cuisine.',
+      'Hand-picked at peak freshness from selected farms and IQF-frozen to maintain crisp texture. Ideal for stir-fries, salads, appetizers, and Asian cuisine.',
     highlights: [
-      'Organic, tender and rich in antioxidants',
+      'Tender and rich in antioxidants',
       'IQF-frozen within hours of harvest',
       'Perfect for Asian cuisine and food service',
       'Available in 500 g, 1 kg and bulk bags',
@@ -150,10 +157,15 @@ export const allProductSeoData: ProductSeoData[] = [
   {
     id: 5,
     name: 'IQF Green Peas',
-    seoTitle: 'IQF Green Peas Supplier & Exporter from India | Frozen Peas Bulk',
+    seoTitle: 'Frozen Green Peas Supplier for Saudi Arabia & Qatar',
     seoDescription:
-      'IQF green peas supplier and exporter from India — uniform, tender frozen peas in 10 kg cartons, private label available. 18-month shelf life. HACCP & ISO 22000 certified.',
+      'IQF frozen green peas exporter and wholesale supplier from India for Saudi Arabia, Qatar and the GCC. Tender peas in 10 kg cartons, private label, 18-month shelf life. HACCP & ISO 22000.',
     keywords: [
+      'IQF frozen green peas exporter',
+      'frozen green peas supplier',
+      'frozen peas wholesale',
+      'frozen green peas exporter to Saudi Arabia',
+      'frozen green peas exporter to Qatar',
       'IQF green peas',
       'IQF peas supplier',
       'IQF green peas supplier India',
@@ -235,9 +247,9 @@ export const allProductSeoData: ProductSeoData[] = [
       'farm fresh onion wholesale India',
     ],
     details:
-      'Grown on our family farms in Maharashtra using sustainable practices. Firm, flavourful onions harvested at the right maturity — ideal for daily cooking and export markets.',
+      'Grown in Maharashtra using sustainable practices. Firm, flavourful onions harvested at the right maturity — ideal for daily cooking and export markets.',
     highlights: [
-      'Freshly harvested from family farms',
+      'Freshly harvested from Maharashtra farms',
       'Sustainably grown in Maharashtra',
       'Firm texture and strong flavour',
       'Available in 2 kg and 5 kg mesh bags',
@@ -258,10 +270,10 @@ export const allProductSeoData: ProductSeoData[] = [
       'maize grain wholesale India',
     ],
     details:
-      'Harvested at full maturity and naturally sun-dried on our sustainable farms. Hard, golden kernels ideal for grinding into maize flour, popcorn or industrial starch production.',
+      'Harvested at full maturity and naturally sun-dried at source. Hard, golden kernels ideal for grinding into maize flour, popcorn or industrial starch production.',
     highlights: [
       'Fully matured and naturally dried',
-      'Sustainably grown on family farms',
+      'Sourced from selected farms',
       'Ideal for flour, popcorn and starch',
       'Available in 5 kg, 10 kg and bulk sacks',
     ],
@@ -808,7 +820,7 @@ export const FROZEN_PACKAGING_POINTS: [string, string][] = [
   ['Freezing', 'IQF (Individual Quick Freezing), stored and shipped at -18°C or below'],
   ['Shipping', '20 ft and 40 ft reefer containers, cold chain from plant to port'],
   ['Documents', 'Phytosanitary certificate, certificate of origin, COA, packing list, invoice, bill of lading'],
-  ['Min order', 'One 40 ft reefer container — mixed products in one container accepted'],
+  ['Min order', 'One full 40 ft reefer container per product (single-product shipments)'],
 ]
 
 export function getProductSeo(id: number): ProductSeoData | undefined {

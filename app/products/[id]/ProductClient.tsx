@@ -9,7 +9,7 @@ import { productImages } from '@/lib/productImages'
 import Image, { StaticImageData } from 'next/image'
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
-import { FaWhatsapp, FaLinkedin } from 'react-icons/fa'
+import { FaWhatsapp, FaLinkedin, FaInstagram, FaFacebook } from 'react-icons/fa'
 
 import brandIcon from '@/app/icon.png'
 import frozen from '@/public/frozen.jpg'
@@ -51,12 +51,12 @@ interface Product {
 const products: Product[] = [
   {
     id: 1,
-    name: 'Organic Sweet Corn Kernels',
-    description: 'Organic, farm-sourced sweet corn kernels, IQF-frozen to preserve natural sweetness and nutrition.',
+    name: 'Frozen Sweet Corn Kernels',
+    description: 'Farm-sourced sweet corn kernels, IQF-frozen to preserve natural sweetness and nutrition.',
     image: frozen,
-    details: 'Sourced from our sustainable family farms across Maharashtra, our Organic Sweet Corn Kernels are harvested at peak ripeness and IQF-frozen to lock in farm-fresh flavour and nutrition. Perfect for soups, salads, ready meals and side dishes.',
+    details: 'Sourced from selected farms across Maharashtra, our Frozen Sweet Corn Kernels are harvested at peak ripeness and IQF-frozen to lock in farm-fresh flavour and nutrition. Perfect for soups, salads, ready meals and side dishes.',
     highlights: [
-      '100% organic and non-GMO',
+      'Non-GMO sweet corn',
       'IQF-frozen at peak ripeness',
       'Rich in fibre and vitamins',
       'Available in 1 kg, 5 kg and bulk export packs',
@@ -73,10 +73,10 @@ const products: Product[] = [
     name: 'Farm-Fresh Frozen Corn Cobs',
     description: 'Sustainably grown whole corn cobs, IQF-frozen to retain farm-fresh taste and texture.',
     image: cob,
-    details: 'Our Farm-Fresh Frozen Corn Cobs are sourced from our organic farms, carefully selected for maximum flavour and tenderness. IQF-frozen to preserve natural sweetness — ideal for grilling, boiling or roasting.',
+    details: 'Our Farm-Fresh Frozen Corn Cobs are sourced from farms in Maharashtra and carefully selected for maximum flavour and tenderness. IQF-frozen to preserve natural sweetness — ideal for grilling, boiling or roasting.',
     highlights: [
-      'Sustainably grown on family farms',
-      'Organic and pesticide-free',
+      'Sourced from selected farms',
+      'Graded for size and tenderness',
       'Ideal for retail and food service',
       'Available in packs of 4, 8, 12 or bulk',
     ],
@@ -108,12 +108,12 @@ const products: Product[] = [
   },
   {
     id: 4,
-    name: 'Organic Frozen Baby Corns',
-    description: 'Tender, organic baby corns — hand-picked and IQF-frozen for gourmet and export-quality use.',
+    name: 'Frozen Baby Corns',
+    description: 'Tender baby corns — hand-picked and IQF-frozen for gourmet and export-quality use.',
     image: babycorn,
-    details: 'Hand-picked at peak freshness from our organic farms and IQF-frozen to maintain crisp texture. Ideal for stir-fries, salads, appetizers and Asian cuisine. Popular with food manufacturers and supermarket chains worldwide.',
+    details: 'Hand-picked at peak freshness from selected farms and IQF-frozen to maintain crisp texture. Ideal for stir-fries, salads, appetizers and Asian cuisine. Popular with food manufacturers and supermarket chains worldwide.',
     highlights: [
-      'Organic, tender and rich in antioxidants',
+      'Tender and rich in antioxidants',
       'IQF-frozen within hours of harvest',
       'Perfect for Asian cuisine and food service',
       'Available in 500 g, 1 kg and bulk bags',
@@ -149,9 +149,9 @@ const products: Product[] = [
     name: 'Fresh Onions',
     description: 'Farm-fresh onions from Maharashtra — sustainably grown, firm and flavourful.',
     image: onion,
-    details: 'Grown on our family farms in Maharashtra using sustainable practices. Firm, flavourful onions harvested at the right maturity — ideal for daily cooking, curries, salads and export markets.',
+    details: 'Grown in Maharashtra using sustainable practices. Firm, flavourful onions harvested at the right maturity — ideal for daily cooking, curries, salads and export markets.',
     highlights: [
-      'Freshly harvested from family farms',
+      'Freshly harvested from Maharashtra farms',
       'Sustainably grown in Maharashtra',
       'Firm texture and strong flavour',
       'Available in 2 kg and 5 kg mesh bags',
@@ -166,12 +166,12 @@ const products: Product[] = [
   {
     id: 7,
     name: 'Dry Mature Maize',
-    description: 'Fully matured and naturally dried maize — sustainably sourced from family farms in Maharashtra.',
+    description: 'Fully matured and naturally dried maize — sustainably sourced from Maharashtra farms in Maharashtra.',
     image: maize,
-    details: 'Harvested at full maturity and naturally sun-dried on our sustainable farms. Hard, golden kernels ideal for grinding into maize flour, making popcorn or industrial starch production.',
+    details: 'Harvested at full maturity and naturally sun-dried at source. Hard, golden kernels ideal for grinding into maize flour, making popcorn or industrial starch production.',
     highlights: [
       'Fully matured and naturally dried',
-      'Sustainably grown on family farms',
+      'Sourced from selected farms',
       'Ideal for flour, popcorn and starch',
       'Available in 5 kg, 10 kg and bulk sacks',
     ],
@@ -599,6 +599,12 @@ export default function ProductPage({ children }: { children?: ReactNode }) {
               </a>
               <a href="https://www.linkedin.com/company/baliraja-farm-fresh" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
                 <FaLinkedin size={22} />
+              </a>
+              <a href="https://www.instagram.com/balirajafarmfresh/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+                <FaInstagram size={22} />
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61597138179367" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+                <FaFacebook size={22} />
               </a>
             </div>
             <p className="text-gray-400 text-sm">© 2026 BFF Frozen Corns — Baliraja Farm Fresh. All rights reserved.</p>
