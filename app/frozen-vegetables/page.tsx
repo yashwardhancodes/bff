@@ -14,7 +14,7 @@ const SHOW_MADE_TO_ORDER = false
 export const metadata: Metadata = {
   title: 'Frozen Vegetables Exporter from India | IQF Bulk Supplier',
   description:
-    'Frozen vegetables exporter from India — IQF sweet corn, okra (cut, whole & baby), bitter gourd, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export worldwide.',
+    'Frozen vegetables exporter from India — IQF sweet corn, okra (cut, whole & baby), bitter gourd, cauliflower, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export worldwide.',
   keywords: [
     'frozen vegetables exporter from India',
     'IQF frozen vegetables supplier India',
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     'frozen sweet corn exporter India',
     'frozen okra exporter India',
     'frozen bitter gourd exporter India',
+    'frozen cauliflower exporter India',
     'frozen green peas exporter India',
     'frozen vegetables supplier in Saudi Arabia',
     'frozen vegetables supplier in Qatar',
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Frozen Vegetables Exporter from India | Baliraja Farm Fresh',
     description:
-      'IQF sweet corn, okra, bitter gourd, green peas and mixed vegetables. HACCP & ISO 22000 certified exporter.',
+      'IQF sweet corn, okra, bitter gourd, cauliflower, green peas and mixed vegetables. HACCP & ISO 22000 certified exporter.',
     url: `${BASE_URL}/frozen-vegetables`,
     type: 'website',
     images: [OG_IMAGE],
@@ -101,7 +102,7 @@ export default function FrozenVegetablesPage() {
             <p>
               Baliraja Farm Fresh is a frozen vegetables exporter from Maharashtra, India, supplying importers,
               distributors, supermarket chains and food manufacturers since 2020. Our range covers IQF sweet corn,
-              corn cobs, okra (cut, whole and baby), green peas, bitter gourd and mixed vegetable blends.
+              corn cobs, okra (cut, whole and baby), green peas, bitter gourd, cauliflower florets and mixed vegetable blends.
             </p>
             <p>
               Our minimum order is one full 40 ft reefer container of a single product, which keeps every lot consistent.
@@ -207,7 +208,7 @@ export default function FrozenVegetablesPage() {
               'Private label and custom packaging for your market',
               'Cold chain from our plant to port in 20 ft and 40 ft reefer containers',
               'Full export documentation with every shipment',
-              'One supplier for sweet corn, okra, bitter gourd, green peas and mixed vegetables',
+              'One supplier for sweet corn, okra, bitter gourd, cauliflower, green peas and mixed vegetables',
             ].map((point) => (
               <div key={point} className="flex items-start gap-2 text-gray-700 text-sm">
                 <span className="text-amber-500 font-bold mt-0.5 flex-shrink-0">✓</span>

@@ -19,6 +19,74 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'frozen-cauliflower-exporter-india',
+    title: 'IQF Frozen Cauliflower Florets from India: Grades, Season and Bulk Supply for Importers',
+    description:
+      'A buyer’s guide to IQF frozen cauliflower florets from India: floret grades, harvest season, quality checks, packing and full-container supply to Saudi Arabia, Qatar and the GCC.',
+    date: '2026-12-09',
+    keywords: [
+      'frozen cauliflower exporter from India',
+      'IQF frozen cauliflower florets exporter',
+      'frozen cauliflower supplier',
+      'frozen cauliflower wholesale',
+      'frozen cauliflower supplier Saudi Arabia',
+      'frozen cauliflower supplier Qatar',
+    ],
+    readMinutes: 5,
+    coverProductId: 14,
+    relatedProductIds: [14, 3, 5, 1],
+    intro:
+      'Frozen cauliflower is an everyday workhorse for hotel kitchens, caterers, ready-meal manufacturers and supermarket freezer aisles. India is one of the world’s largest cauliflower producers, which makes it a strong source of IQF cauliflower florets for importers in the Gulf and beyond. This guide covers what to agree with an Indian supplier before you order.',
+    sections: [
+      {
+        heading: 'Floret grades',
+        paragraphs: ['IQF cauliflower is sold by floret size. Indian exporters commonly offer:'],
+        bullets: [
+          'Grade A, 2–4 cm: small, uniform florets for retail packs, ready meals and mixed dishes',
+          'Grade B, 3–5 cm: an all-round size for food service and catering',
+          'Grade C, 4–6 cm: larger florets for buffets, roasting and dishes where the floret is the centrepiece',
+        ],
+      },
+      {
+        heading: 'Harvest season and year-round supply',
+        paragraphs: [
+          'In Maharashtra, cauliflower is harvested mainly from November to February, when cool weather produces firm, white, tightly packed heads. Florets frozen during the season are held at -18°C or below, so exporters can supply containers through the rest of the year. For large annual volumes, agree your requirement before the season starts.',
+        ],
+      },
+      {
+        heading: 'Quality checks for frozen cauliflower',
+        paragraphs: ['When you assess samples or a first shipment, check for:'],
+        bullets: [
+          'White to creamy-white colour, without brown spots, black mould spots or yellowing',
+          'Firm florets that hold their shape after cooking',
+          'Floret size within the agreed grade, with limits on small crumbs and loose pieces',
+          'Free-flowing IQF florets, with no clumps or heavy frost in the bag',
+          'No leaves, thick stalk pieces or extraneous matter',
+          'Microbiological results within your market’s limits on the certificate of analysis',
+        ],
+      },
+      {
+        heading: 'Packing and container loading',
+        paragraphs: [
+          'Bulk frozen cauliflower is usually packed in 10 kg food-grade LDPE bags inside 5-ply cartons. A 40 ft reefer container holds about 2,300 of these cartons. Retail packs and private label packing can be produced to order.',
+          'A full container of a single product gives you the lowest freight cost per kilo and one consistent production lot, which makes quality checks and stock rotation simpler for your cold store.',
+        ],
+      },
+      {
+        heading: 'Shipping to Saudi Arabia and Qatar',
+        paragraphs: [
+          'Reefer containers from India’s west coast reach Jeddah, Dammam and Hamad Port on a short sea route. Labels for Saudi Arabia and Qatar must follow GCC labelling standards, including Arabic, so share your label requirements with your supplier before production. Each shipment should include a commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate and certificate of analysis.',
+        ],
+      },
+      {
+        heading: 'Frozen cauliflower from Baliraja Farm Fresh',
+        paragraphs: [
+          'Baliraja Farm Fresh exports IQF frozen cauliflower florets from Maharashtra, India, in 2–4 cm, 3–5 cm and 4–6 cm grades, produced under HACCP and ISO 22000 certified food safety systems. We ship full 40 ft reefer containers to importers, distributors and wholesalers, with 10 kg cartons as standard, other pack sizes on request and private label available. Send us your grade, quantity and destination port for a quotation.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'frozen-vegetables-supplier-saudi-arabia',
     title: 'Frozen Vegetables Supplier for Saudi Arabia: IQF Sweet Corn, Green Peas & Mixed Vegetables from India',
     description:
@@ -84,7 +152,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Frozen vegetables from Baliraja Farm Fresh',
         paragraphs: [
-          'Baliraja Farm Fresh supplies IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd from Maharashtra, India, under HACCP and ISO 22000 certified food safety systems. We ship full 40 ft reefer containers, one product per container, to Jeddah and Dammam, with any pack size, private label and Arabic/English labelling available. Send us your specification and destination port for a quotation.',
+          'Baliraja Farm Fresh supplies IQF frozen sweet corn, green peas, mixed vegetables, okra, bitter gourd and cauliflower from Maharashtra, India, under HACCP and ISO 22000 certified food safety systems. We ship full 40 ft reefer containers, one product per container, to Jeddah and Dammam, with any pack size, private label and Arabic/English labelling available. Send us your specification and destination port for a quotation.',
         ],
       },
     ],
@@ -122,6 +190,7 @@ export const blogPosts: BlogPost[] = [
           'IQF frozen mixed vegetables: the workhorse of hotel and catering kitchens',
           'IQF frozen green peas: for rice dishes, curries and side dishes',
           'IQF frozen sweet corn kernels: for salads, pizza and buffet counters',
+          'Frozen cauliflower florets: for hotel buffets, curries, soups and ready meals',
           'Frozen okra and bitter gourd: for South Asian and Arab cuisine',
         ],
         paragraphs: ['Indian exporters can supply all of these from the same growing region:'],
@@ -149,7 +218,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Frozen vegetables from Baliraja Farm Fresh',
         paragraphs: [
-          'Baliraja Farm Fresh supplies IQF frozen mixed vegetables, green peas, sweet corn, okra and bitter gourd from Maharashtra, India, produced under HACCP and ISO 22000 certified systems. We ship full 40 ft reefer containers, one product per container, to Hamad Port, in any pack size, with private label and Arabic/English labelling available. Send us your requirement for a quotation.',
+          'Baliraja Farm Fresh supplies IQF frozen mixed vegetables, green peas, sweet corn, okra, bitter gourd and cauliflower from Maharashtra, India, produced under HACCP and ISO 22000 certified systems. We ship full 40 ft reefer containers, one product per container, to Hamad Port, in any pack size, with private label and Arabic/English labelling available. Send us your requirement for a quotation.',
         ],
       },
     ],

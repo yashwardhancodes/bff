@@ -488,7 +488,7 @@ export default function Home() {
             { src: peas, alt: 'Frozen green peas' },
             { src: okraCut, alt: 'Frozen cut okra' },
             { src: cob, alt: 'Frozen sweet corn cobs' },
-            { src: productImages[19], alt: 'Frozen baby okra' },
+            { src: productImages[14], alt: 'IQF frozen cauliflower florets' },
           ].map(({ src, alt }, i) => (
             <div key={alt} className="relative overflow-hidden">
               <Image
@@ -519,7 +519,7 @@ export default function Home() {
               </h1>
 
               <p className="text-lg text-white/75 mb-10">
-                IQF sweet corn, okra, green peas, bitter gourd &amp; mixed vegetables.
+                IQF sweet corn, okra, green peas, bitter gourd, cauliflower &amp; mixed vegetables.
                 Full 40 ft reefer containers, single-product shipments, any pack size. HACCP &amp; ISO 22000 certified.
               </p>
 
@@ -579,7 +579,7 @@ export default function Home() {
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Baliraja Farm Fresh is a HACCP and ISO 22000 certified, FSSAI licensed and APEDA registered frozen vegetables exporter
               from Maharashtra, India. Since 2020 we have supplied global buyers with IQF frozen
-              sweet corn, okra, bitter gourd, green peas and mixed vegetables.
+              sweet corn, okra, bitter gourd, cauliflower, green peas and mixed vegetables.
             </p>
           </div>
 
@@ -596,7 +596,7 @@ export default function Home() {
                     </h3>
                     <p className="text-gray-600">
                       Advanced IQF processing plant with 50 MT daily capacity. Frozen sweet corn, okra,
-                      bitter gourd, green peas and mixed vegetables are
+                      bitter gourd, cauliflower, green peas and mixed vegetables are
                       processed and packed to international food safety standards.
                     </p>
                   </div>
@@ -1120,6 +1120,57 @@ export default function Home() {
             </div>
             )}
 
+            {/* Cauliflower */}
+            <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start pb-16 border-b border-gray-100">
+              <div className="lg:col-span-3">
+                <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                  Frozen Cauliflower Exporter from India — IQF Cauliflower Florets
+                </h3>
+                <p className="text-gray-600 leading-relaxed mb-4">
+                  We export IQF frozen cauliflower florets cut from white cauliflower heads grown in Maharashtra during
+                  the November–February season. Florets are graded, blanched and individually quick frozen, so they stay
+                  separate, white and firm. Frozen cauliflower is a steady seller for hotel and catering kitchens,
+                  ready-meal makers and supermarkets, and we supply it in bulk to importers, distributors and wholesalers
+                  in Saudi Arabia, Qatar and across the GCC.
+                </p>
+                <ul className="space-y-2 text-sm text-gray-600 mb-4">
+                  {[
+                    'Three floret grades: 2–4 cm, 3–5 cm and 4–6 cm',
+                    'Blanched and IQF-frozen: free-flowing, no clumping',
+                    'Cook straight from frozen for curries, soups, stir-fries and buffets',
+                    '10 kg export cartons, any pack size, private label available',
+                    'Full 40 ft reefer containers, about 2,300 cartons per container',
+                  ].map((p) => (
+                    <li key={p} className="flex items-start gap-2">
+                      <span className="text-amber-500 font-bold mt-0.5 flex-shrink-0">✓</span>{p}
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/products/14" className="inline-flex items-center gap-1 text-amber-600 font-semibold hover:text-amber-700 text-sm">
+                  View Frozen Cauliflower Details →
+                </Link>
+              </div>
+              <div className="lg:col-span-2 bg-amber-50 rounded-xl p-6 border border-amber-100">
+                <h4 className="font-bold text-gray-800 mb-4 text-sm uppercase tracking-wide">Export Specifications</h4>
+                <div className="space-y-3 text-sm">
+                  {[
+                    ['Product', 'IQF Frozen Cauliflower Florets'],
+                    ['Origin', 'Maharashtra, India'],
+                    ['Processing', 'Blanched, Individual Quick Freezing (IQF)'],
+                    ['Grades', '2–4 cm · 3–5 cm · 4–6 cm'],
+                    ['Certifications', 'FSSAI, APEDA, HACCP, ISO 22000'],
+                    ['Min Order', '1 × 40 ft reefer container (single product)'],
+                    ['Packing', '10 kg cartons, any pack size'],
+                  ].map(([k, v]) => (
+                    <div key={k} className="flex gap-2">
+                      <span className="text-gray-500 font-medium w-28 flex-shrink-0">{k}:</span>
+                      <span className="text-gray-800">{v}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
             {/* Mixed Veg & Green Peas */}
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
               <div className="lg:col-span-3">
@@ -1266,7 +1317,7 @@ export default function Home() {
               },
               {
                 q: 'Which frozen vegetables do you export from India?',
-                a: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
+                a: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, cauliflower, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
               },
               {
                 q: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',
@@ -1282,7 +1333,7 @@ export default function Home() {
               },
               {
                 q: 'Do you supply frozen vegetables to Saudi Arabia and Qatar?',
-                a: 'Yes. We are an Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd for B2B importers, frozen food distributors and wholesalers in Saudi Arabia and Qatar. We ship full 40 ft reefer containers, one product per container, to Jeddah, Dammam and Hamad Port, with Arabic/English labelling available.',
+                a: 'Yes. We are an Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra, bitter gourd and cauliflower for B2B importers, frozen food distributors and wholesalers in Saudi Arabia and Qatar. We ship full 40 ft reefer containers, one product per container, to Jeddah, Dammam and Hamad Port, with Arabic/English labelling available.',
               },
               {
                 q: 'What is your production capacity for frozen vegetables?',

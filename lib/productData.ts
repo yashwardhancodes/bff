@@ -462,13 +462,19 @@ export const allProductSeoData: ProductSeoData[] = [
   {
     id: 14,
     name: 'Frozen Cauliflower Florets',
-    seoTitle: 'Frozen Cauliflower Exporter from India | IQF Cauliflower Florets',
+    seoTitle: 'IQF Frozen Cauliflower Florets Exporter from India',
     seoDescription:
-      'Frozen cauliflower exporter from India — blanched IQF cauliflower florets in grades 2–4 cm, 3–5 cm and 4–6 cm. 10 kg cartons, any pack size. HACCP & ISO 22000 certified.',
+      'IQF frozen cauliflower florets exporter and wholesale supplier from India. Blanched florets in 2–4, 3–5 and 4–6 cm grades, 10 kg cartons, full-container shipments to Saudi Arabia, Qatar & the GCC.',
     keywords: [
       'frozen cauliflower exporter from India',
+      'IQF frozen cauliflower florets exporter',
+      'frozen cauliflower supplier',
+      'frozen cauliflower wholesale',
       'IQF cauliflower florets supplier India',
       'frozen cauliflower bulk supplier',
+      'frozen cauliflower supplier Saudi Arabia',
+      'frozen cauliflower supplier Qatar',
+      'frozen gobi exporter India',
       'frozen vegetables exporter from India',
     ],
     details:
@@ -495,6 +501,24 @@ export const allProductSeoData: ProductSeoData[] = [
       ['Total plate count', '<10,000 cfu/g'],
       ['Yeast & mould', '<100 cfu/g'],
       ['Coliforms', '<500 cfu/g'],
+    ],
+    faqs: [
+      {
+        q: 'Are you a frozen cauliflower exporter from India?',
+        a: 'Yes. Baliraja Farm Fresh exports IQF frozen cauliflower florets from Maharashtra, India, to importers, frozen food distributors, wholesalers and food-service companies, including buyers in Saudi Arabia, Qatar and the wider GCC.',
+      },
+      {
+        q: 'Which floret sizes do you supply?',
+        a: 'We supply three grades: Grade A 2–4 cm, Grade B 3–5 cm and Grade C 4–6 cm. Smaller florets suit retail packs and ready meals; larger florets suit food service and catering.',
+      },
+      {
+        q: 'How is frozen cauliflower packed and shipped?',
+        a: 'Standard packing is 10 kg food-grade LDPE bags in 5-ply cartons, about 2,300 cartons per 40 ft reefer container. Other pack sizes and private label are available. We ship full 40 ft reefer containers of a single product at -18°C or below.',
+      },
+      {
+        q: 'When is cauliflower harvested in India?',
+        a: 'The main harvest runs from November to February. Florets are blanched and IQF-frozen during the season and held in cold storage, so we can supply through the rest of the year.',
+      },
     ],
   },
   {
@@ -764,7 +788,7 @@ export const MADE_TO_ORDER_VEGETABLES = [
  * (no product page, not in sitemap, listings or enquiry form). Add an id back here to show it again.
  * 1–2 sweet corn · 3 mixed veg · 5 green peas · 9, 10, 19 okra · 11 bitter gourd
  */
-export const VISIBLE_PRODUCT_IDS = [1, 2, 3, 5, 9, 10, 19, 11]
+export const VISIBLE_PRODUCT_IDS = [1, 2, 3, 5, 9, 10, 19, 11, 14]
 
 export function isProductVisible(id: number): boolean {
   return VISIBLE_PRODUCT_IDS.includes(id)

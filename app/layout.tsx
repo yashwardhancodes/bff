@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: '%s | BFF',
   },
   description:
-    'Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd for B2B importers, distributors and wholesalers in Saudi Arabia, Qatar and the GCC. Full-container, single-product shipments. HACCP & ISO 22000 certified.',
+    'Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra, bitter gourd and cauliflower for B2B importers, distributors and wholesalers in Saudi Arabia, Qatar and the GCC. Full-container, single-product shipments. HACCP & ISO 22000 certified.',
   keywords: [
     'frozen vegetables exporter from India',
     'sweet corn exporter from India',
@@ -29,6 +29,10 @@ export const metadata: Metadata = {
     'frozen karela exporter India',
     'green peas exporter from India',
     'IQF frozen sweet corn exporter',
+    'frozen cauliflower exporter from India',
+    'IQF cauliflower florets supplier',
+    'frozen cauliflower supplier Saudi Arabia',
+    'frozen cauliflower supplier Qatar',
     'frozen sweet corn supplier Saudi Arabia',
     'frozen sweet corn supplier Qatar',
     'frozen vegetables supplier in Saudi Arabia',
@@ -66,7 +70,7 @@ export const metadata: Metadata = {
     url: BASE_URL,
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter from India',
     description:
-      'Indian exporter of IQF frozen sweet corn, okra, green peas, bitter gourd & mixed vegetables. Full-container, single-product shipments to Saudi Arabia, Qatar & the GCC. HACCP & ISO 22000 certified.',
+      'Indian exporter of IQF frozen sweet corn, okra, green peas, bitter gourd, cauliflower & mixed vegetables. Full-container, single-product shipments to Saudi Arabia, Qatar & the GCC. HACCP & ISO 22000 certified.',
     siteName: 'BFF Frozen Corns — Baliraja Farm Fresh',
     images: [OG_IMAGE],
     locale: 'en_US',
@@ -75,7 +79,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BFF Frozen Corns | Frozen Vegetables Exporter India',
     description:
-      'IQF frozen sweet corn, okra, green peas, bitter gourd & mixed vegetables from India. Full-container, single-product shipments to Saudi Arabia & Qatar. HACCP & ISO 22000 certified.',
+      'IQF frozen sweet corn, okra, green peas, bitter gourd, cauliflower & mixed vegetables from India. Full-container, single-product shipments to Saudi Arabia & Qatar. HACCP & ISO 22000 certified.',
     images: [OG_IMAGE.url],
   },
   robots: {
@@ -120,7 +124,7 @@ export default function RootLayout({
         },
         image: `${BASE_URL}/logo.png`,
         description:
-          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut, whole and baby), bitter gourd, green peas and mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
+          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut, whole and baby), bitter gourd, cauliflower, green peas and mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
         foundingDate: '2020',
         numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50 },
         address: {
@@ -196,7 +200,7 @@ export default function RootLayout({
         url: BASE_URL,
         name: 'BFF Frozen Corns — Baliraja Farm Fresh',
         description:
-          'Frozen vegetables exporter from India. Bulk supply of IQF frozen sweet corn, okra, bitter gourd, green peas and mixed vegetables.',
+          'Frozen vegetables exporter from India. Bulk supply of IQF frozen sweet corn, okra, bitter gourd, cauliflower, green peas and mixed vegetables.',
         publisher: { '@id': `${BASE_URL}/#organization` },
         inLanguage: 'en-US',
         potentialAction: {
@@ -248,7 +252,7 @@ export default function RootLayout({
             name: 'Which frozen vegetables do you export from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
+              text: 'We are a frozen vegetables exporter from India supplying IQF sweet corn kernels, frozen corn cobs, frozen okra (cut, whole and baby), frozen bitter gourd, cauliflower, green peas and mixed vegetables from our certified facility in Ahilyanagar, Maharashtra, India.',
             },
           },
           {
@@ -272,7 +276,7 @@ export default function RootLayout({
             name: 'Do you supply frozen vegetables to Saudi Arabia and Qatar?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. We are an Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra and bitter gourd for B2B importers, frozen food distributors and wholesalers in Saudi Arabia and Qatar. We ship full 40 ft reefer containers, one product per container, to Jeddah, Dammam and Hamad Port, with Arabic/English labelling available.',
+              text: 'Yes. We are an Indian supplier of IQF frozen sweet corn, green peas, mixed vegetables, okra, bitter gourd and cauliflower for B2B importers, frozen food distributors and wholesalers in Saudi Arabia and Qatar. We ship full 40 ft reefer containers, one product per container, to Jeddah, Dammam and Hamad Port, with Arabic/English labelling available.',
             },
           },
           {

@@ -12,7 +12,7 @@ const BASE_URL = 'https://bfffrozencorns.com'
 export const metadata: Metadata = {
   title: 'Frozen Vegetables Export Blog — Guides for Importers',
   description:
-    'Guides for importers buying frozen vegetables from India: IQF sweet corn, frozen okra, bitter gourd, green peas, certifications, documentation and cold-chain shipping.',
+    'Guides for importers buying frozen vegetables from India: IQF sweet corn, frozen okra, bitter gourd, cauliflower, green peas, certifications, documentation and cold-chain shipping.',
   alternates: { canonical: '/blog' },
   openGraph: {
     title: 'Frozen Vegetables Export Blog | Baliraja Farm Fresh',
