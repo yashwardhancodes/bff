@@ -198,7 +198,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                 <h2 className="text-2xl font-bold text-gray-900 mb-2">{product.name} Export Markets</h2>
                 <p className="text-gray-600 mb-8 max-w-3xl">
                   We export {product.name.toLowerCase()} from India to importers, distributors and food-service
-                  companies in 10+ countries, produced under {CERTIFICATIONS_SHORT} certified systems.
+                  companies across the Middle East, produced under {CERTIFICATIONS_SHORT} certified systems.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {EXPORT_MARKETS.map((market) => (

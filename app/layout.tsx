@@ -124,7 +124,7 @@ export default function RootLayout({
         },
         image: `${BASE_URL}/logo.png`,
         description:
-          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut, whole and baby), bitter gourd, cauliflower, green peas and mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying 10+ countries since 2020.',
+          'IQF frozen vegetables exporter from India — frozen sweet corn, okra (cut, whole and baby), bitter gourd, cauliflower, green peas and mixed vegetables. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. 50 MT/day processing capacity. Supplying Middle East buyers since 2020.',
         foundingDate: '2020',
         numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50 },
         address: {
@@ -144,14 +144,14 @@ export default function RootLayout({
             '@type': 'ContactPoint',
             telephone: '+91-7559258750',
             contactType: 'sales',
-            areaServed: 'Worldwide',
+            areaServed: 'Middle East',
             availableLanguage: ['English', 'Hindi', 'Marathi'],
           },
           {
             '@type': 'ContactPoint',
             email: 'exports@bfffrozencorns.com',
             contactType: 'customer support',
-            areaServed: 'Worldwide',
+            areaServed: 'Middle East',
           },
         ],
         hasOfferCatalog: {
@@ -184,14 +184,9 @@ export default function RootLayout({
           'United Arab Emirates',
           'Saudi Arabia',
           'Qatar',
-          'United Kingdom',
-          'United States',
-          'Germany',
-          'Canada',
-          'Singapore',
-          'Australia',
-          'Japan',
-          'India',
+          'Oman',
+          'Kuwait',
+          'Bahrain',
         ],
       },
       {
@@ -220,7 +215,7 @@ export default function RootLayout({
             name: 'Are you a sweet corn exporter from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Bulk supply to UAE, UK, USA, Germany and Asia.',
+              text: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. HACCP & ISO 22000 certified, FSSAI licensed, APEDA registered. Bulk supply to Saudi Arabia, Qatar, the UAE and the GCC.',
             },
           },
           {
@@ -236,7 +231,7 @@ export default function RootLayout({
             name: 'Are you a frozen okra exporter from India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. We export IQF frozen okra (bhindi) from India in two formats: frozen okra cut and frozen okra whole. Tender okra is washed, graded and IQF-frozen within hours of harvest, so it stays free-flowing and bright green. Available in retail packs and bulk export cartons for importers in the Middle East, UK, USA and Canada.',
+              text: 'Yes. We export IQF frozen okra (bhindi) from India in two formats: frozen okra cut and frozen okra whole. Tender okra is washed, graded and IQF-frozen within hours of harvest, so it stays free-flowing and bright green. Available in retail packs and bulk export cartons for importers in Saudi Arabia, Qatar, the UAE and the wider Middle East.',
             },
           },
           {
@@ -244,7 +239,7 @@ export default function RootLayout({
             name: 'Do you export frozen bitter gourd (karela)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh exports IQF frozen bitter gourd slices from India. Slices are cut to a uniform thickness of approx. 4–5 mm, checked with digital calipers on every batch, and IQF-frozen to keep their green colour. Supplied in bulk to importers and ethnic grocers worldwide.',
+              text: 'Yes. Baliraja Farm Fresh exports IQF frozen bitter gourd slices from India. Slices are cut to a uniform thickness of approx. 4–5 mm, checked with digital calipers on every batch, and IQF-frozen to keep their green colour. Supplied in bulk to importers and grocers across the Gulf.',
             },
           },
           {
@@ -260,7 +255,7 @@ export default function RootLayout({
             name: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for the Middle East, Europe, USA and other markets.',
+              text: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for Saudi Arabia, Qatar, the UAE and other GCC markets.',
             },
           },
           {

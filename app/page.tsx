@@ -545,7 +545,7 @@ export default function Home() {
                 <div className="grid grid-cols-2 gap-3">
                   {[
                     { number: '50 MT', label: 'Daily Capacity' },
-                    { number: '10+',  label: 'Countries' },
+                    { number: 'GCC',  label: 'Focus Market' },
                     { number: String(productSeoData.length), label: 'Products' },
                     { number: '18mo', label: 'Shelf Life' },
                   ].map(({ number, label }) => (
@@ -578,7 +578,7 @@ export default function Home() {
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Baliraja Farm Fresh is a HACCP and ISO 22000 certified, FSSAI licensed and APEDA registered frozen vegetables exporter
-              from Maharashtra, India. Since 2020 we have supplied global buyers with IQF frozen
+              from Maharashtra, India. Since 2020 we have supplied buyers in the Middle East with IQF frozen
               sweet corn, okra, bitter gourd, cauliflower, green peas and mixed vegetables.
             </p>
           </div>
@@ -629,7 +629,7 @@ export default function Home() {
                     <p className="text-gray-600">
                       Temperature-controlled cold storage of 2000 MT capacity with 5 blast
                       freezers ensures product quality from our facility in Ahilyanagar,
-                      Maharashtra to any global destination.
+                      Maharashtra to Gulf ports.
                     </p>
                   </div>
                 </div>
@@ -654,15 +654,15 @@ export default function Home() {
           {/* Heading */}
           <div className="text-center mb-16">
             <span className="inline-block bg-amber-100 text-amber-700 text-sm font-semibold px-4 py-1 rounded-full mb-4 uppercase tracking-wide">
-              Global Export
+              Middle East Export
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Frozen Vegetables Exporter from India — Bulk Supply Worldwide
+              Frozen Vegetables Exporter from India to the Middle East
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               We export IQF frozen sweet corn, okra, bitter gourd,
               green peas and mixed vegetables to importers, distributors and food-service
-              chains across the Middle East, Europe, North America and Southeast Asia.
+              chains in Saudi Arabia, Qatar, the UAE and across the GCC.
             </p>
           </div>
 
@@ -697,7 +697,7 @@ export default function Home() {
               { number: '50 MT', label: 'Daily Production' },
               { number: '2000+', label: 'Farmer Network' },
               { number: '2000 MT', label: 'Cold Storage' },
-              { number: '10+', label: 'Countries Exported' },
+              { number: 'Since 2020', label: 'Supplying the Gulf' },
             ].map(({ number, label }) => (
               <div key={label} className="text-center">
                 <div className="text-4xl font-bold text-amber-600 mb-2">{number}</div>
@@ -708,20 +708,16 @@ export default function Home() {
 
           {/* Export Markets */}
           <div className="bg-white rounded-2xl p-8 shadow-sm border border-amber-100 mb-10">
-            <h3 className="text-xl font-bold text-gray-900 mb-2 text-center">We Export To</h3>
-            <p className="text-gray-500 text-sm text-center mb-8">Supplying importers &amp; food manufacturers across 10+ countries</p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            <h3 className="text-xl font-bold text-gray-900 mb-2 text-center">Countries We Supply</h3>
+            <p className="text-gray-500 text-sm text-center mb-8">Supplying importers, distributors &amp; wholesalers across the Middle East</p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
               {[
-                { code: 'ae', name: 'UAE', region: 'Middle East' },
-                { code: 'sa', name: 'Saudi Arabia', region: 'Middle East' },
-                { code: 'qa', name: 'Qatar', region: 'Middle East' },
-                { code: 'gb', name: 'United Kingdom', region: 'Europe' },
-                { code: 'us', name: 'USA', region: 'North America' },
-                { code: 'de', name: 'Germany', region: 'Europe' },
-                { code: 'ca', name: 'Canada', region: 'North America' },
-                { code: 'sg', name: 'Singapore', region: 'Asia' },
-                { code: 'au', name: 'Australia', region: 'Asia Pacific' },
-                { code: 'jp', name: 'Japan', region: 'Asia' },
+                { code: 'sa', name: 'Saudi Arabia', region: 'Jeddah · Dammam' },
+                { code: 'qa', name: 'Qatar', region: 'Hamad Port' },
+                { code: 'ae', name: 'UAE', region: 'Jebel Ali' },
+                { code: 'om', name: 'Oman', region: 'GCC' },
+                { code: 'kw', name: 'Kuwait', region: 'GCC' },
+                { code: 'bh', name: 'Bahrain', region: 'GCC' },
               ].map(({ code, name, region }) => (
                 <div
                   key={name}
@@ -743,7 +739,7 @@ export default function Home() {
 
           {/* Why Choose Us */}
           <div className="bg-gray-900 rounded-2xl p-8 mb-10 text-white">
-            <h3 className="text-xl font-bold mb-6 text-center">Why Global Buyers Choose BFF</h3>
+            <h3 className="text-xl font-bold mb-6 text-center">Why Gulf Buyers Choose BFF</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {[
                 'Consistent quality across seasons — farm-controlled harvest',
@@ -868,7 +864,7 @@ export default function Home() {
                   Our sweet corn is harvested from 2000+ contracted farmers across Maharashtra and frozen within hours of harvest
                   using Individual Quick Freezing (IQF) technology — locking in natural sweetness, bright yellow colour and full
                   nutritional value. We supply frozen sweet corn in bulk to food manufacturers, supermarket chains and importers in
-                  UAE, Saudi Arabia, UK, USA, Germany and across Asia-Pacific.
+                  Saudi Arabia, Qatar, the UAE and across the GCC.
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
@@ -919,8 +915,8 @@ export default function Home() {
                   Our frozen baby corn is hand-picked at the ideal stage of maturity and IQF-frozen at our
                   Ahilyanagar facility within hours of harvest. One of the highest-demand export products for Asian
                   cuisine, our baby corn is sourced directly from farmer networks across Maharashtra and processed
-                  under strict FSSAI and APEDA guidelines. We supply frozen baby corn to importers in UAE, UK, USA,
-                  Singapore, Japan and Australia — perfect for food service, retail and food manufacturing.
+                  under strict FSSAI and APEDA guidelines. We supply frozen baby corn to importers in Saudi Arabia, Qatar, the UAE
+                  and across the GCC — perfect for food service, retail and food manufacturing.
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
@@ -971,7 +967,7 @@ export default function Home() {
                   We export IQF frozen okra in two formats: uniform cut pieces and whole stem-trimmed pods. Tender okra
                   is sourced from farms across Maharashtra, washed, graded and IQF-frozen within hours of harvest, so
                   every piece stays separate, bright green and free-flowing. Frozen okra is one of the most requested
-                  Indian vegetables in the Middle East, UK, USA and Canada, and our bulk supply serves importers,
+                  Indian vegetables in the Middle East, and our bulk supply serves importers,
                   ethnic retail chains, ready-meal makers and restaurants.
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
@@ -1026,8 +1022,8 @@ export default function Home() {
                 <p className="text-gray-600 leading-relaxed mb-4">
                   Our frozen bitter gourd (karela) is sliced from fresh green gourds grown in Maharashtra and IQF-frozen
                   within hours. We check slice thickness with digital calipers on every batch, so the slices are uniform
-                  and cook evenly. Frozen karela is in steady demand with South Asian communities in the UAE, UK, USA,
-                  Canada and Australia, and we supply it in bulk to importers, ethnic grocers and food service.
+                  and cook evenly. Frozen karela is in steady demand with South Asian communities across the Gulf,
+                  and we supply it in bulk to importers, ethnic grocers and food service.
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
@@ -1181,9 +1177,9 @@ export default function Home() {
                   Our IQF frozen mixed vegetables — a blend of green peas, sweet corn, carrot and French beans — and
                   standalone IQF green peas are processed from produce sourced across Maharashtra.
                   Both products are IQF-frozen at peak ripeness with no preservatives or additives. Ideal for ready-meal
-                  manufacturers, food service companies, and retail chains in the Middle East, Europe and North America,
+                  manufacturers, food service companies, and retail chains in Saudi Arabia, Qatar and the wider GCC,
                   our frozen mixed vegetables and green peas are export-ready with full certification and cold chain logistics
-                  from our facility in Ahilyanagar to any global destination.
+                  from our facility in Ahilyanagar to Gulf ports.
                 </p>
                 <ul className="space-y-2 text-sm text-gray-600 mb-4">
                   {[
@@ -1301,19 +1297,19 @@ export default function Home() {
             {[
               {
                 q: 'Are you a sweet corn exporter from India?',
-                a: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. Our sweet corn is non-GMO and supplied to importers in UAE, UK, USA, Germany and across Asia.',
+                a: 'Yes. Baliraja Farm Fresh (BFF) is a leading sweet corn exporter from India. We export IQF frozen sweet corn kernels and whole corn cobs processed at our Ahilyanagar, Maharashtra facility. Our sweet corn is non-GMO and supplied to importers in Saudi Arabia, Qatar, the UAE and across the GCC.',
               },
               {
                 q: 'Are you a green peas exporter from India?',
-                a: 'Yes. Baliraja Farm Fresh is an IQF green peas supplier and exporter from India. Our peas are uniform and tender, individually quick frozen, and packed in 10 kg cartons, with private label available. Shelf life is 18 months at -18°C or below. We supply importers, food processors and distributors worldwide.',
+                a: 'Yes. Baliraja Farm Fresh is an IQF green peas supplier and exporter from India. Our peas are uniform and tender, individually quick frozen, and packed in 10 kg cartons, with private label available. Shelf life is 18 months at -18°C or below. We supply importers, food processors and distributors across the Middle East.',
               },
               {
                 q: 'Are you a frozen okra exporter from India?',
-                a: 'Yes. We export IQF frozen okra (bhindi) from India in two formats: frozen okra cut and frozen okra whole. Tender okra is washed, graded and IQF-frozen within hours of harvest, so it stays free-flowing and bright green. Available in retail packs and bulk export cartons for importers in the Middle East, UK, USA and Canada.',
+                a: 'Yes. We export IQF frozen okra (bhindi) from India in two formats: frozen okra cut and frozen okra whole. Tender okra is washed, graded and IQF-frozen within hours of harvest, so it stays free-flowing and bright green. Available in retail packs and bulk export cartons for importers in Saudi Arabia, Qatar, the UAE and the wider Middle East.',
               },
               {
                 q: 'Do you export frozen bitter gourd (karela)?',
-                a: 'Yes. Baliraja Farm Fresh exports IQF frozen bitter gourd slices from India. Slices are cut to a uniform thickness of approx. 4–5 mm, checked with digital calipers on every batch, and IQF-frozen to keep their green colour. Supplied in bulk to importers and ethnic grocers worldwide.',
+                a: 'Yes. Baliraja Farm Fresh exports IQF frozen bitter gourd slices from India. Slices are cut to a uniform thickness of approx. 4–5 mm, checked with digital calipers on every batch, and IQF-frozen to keep their green colour. Supplied in bulk to importers and grocers across the Gulf.',
               },
               {
                 q: 'Which frozen vegetables do you export from India?',
@@ -1321,15 +1317,15 @@ export default function Home() {
               },
               {
                 q: 'Are you a HACCP and ISO 22000 certified frozen food exporter?',
-                a: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for the Middle East, Europe, USA and other markets.',
+                a: 'Yes. Baliraja Farm Fresh is HACCP certified and ISO 22000 certified, FSSAI licensed and APEDA registered. All our frozen vegetables are processed under strict quality control and international food safety standards, making them export-ready for Saudi Arabia, Qatar, the UAE and other GCC markets.',
               },
               {
                 q: 'What is the minimum order quantity for frozen vegetables export?',
                 a: 'Our minimum order is one full 40 ft reefer container of a single product, for example a full container of IQF sweet corn or of green peas. We pack any pack size to your requirement, with custom labelling for your market.',
               },
               {
-                q: 'Which countries do you export frozen sweet corn and vegetables to?',
-                a: 'We export frozen vegetables to UAE, Saudi Arabia, Qatar, United Kingdom, USA, Germany, Canada, Singapore, Australia and Japan, among others. We supply importers, distributors, supermarket chains and food processors worldwide.',
+                q: 'Which countries do you supply frozen vegetables to?',
+                a: 'We focus on the Middle East: Saudi Arabia, Qatar, the UAE, Oman, Kuwait and Bahrain. We supply importers, frozen food distributors, wholesalers, supermarket chains and food processors across the GCC.',
               },
               {
                 q: 'Do you supply frozen vegetables to Saudi Arabia and Qatar?',

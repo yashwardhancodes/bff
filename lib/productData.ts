@@ -76,7 +76,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Farm-Fresh Frozen Corn Cobs',
     seoTitle: 'Frozen Corn Cobs Exporter from India | IQF Corn Cob Bulk',
     seoDescription:
-      'Frozen corn cob exporter from India — IQF-frozen, carefully graded. Bulk export to Middle East, Europe & USA. FSSAI & APEDA certified.',
+      'Frozen corn cob exporter from India — IQF-frozen, carefully graded. Bulk export to Saudi Arabia, Qatar & the GCC. FSSAI & APEDA certified.',
     keywords: [
       'frozen corn cobs exporter from India',
       'sweet corn exporter from India',
@@ -135,7 +135,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Frozen Baby Corns',
     seoTitle: 'Baby Corn Exporter from India | IQF Frozen Baby Corn Bulk',
     seoDescription:
-      'Baby corn exporter from India — premium IQF frozen baby corn. Tender and uniformly graded. Bulk export to UAE, UK, USA & Asia. Full 40 ft reefer containers.',
+      'Baby corn exporter from India — premium IQF frozen baby corn. Tender and uniformly graded. Bulk export to Saudi Arabia, Qatar, UAE & the GCC. Full 40 ft reefer containers.',
     keywords: [
       'baby corn exporter from India',
       'frozen baby corn exporter from India',
@@ -309,7 +309,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Frozen Okra Cut',
     seoTitle: 'Frozen Okra Exporter from India | IQF Okra Cut (Bhindi) Bulk',
     seoDescription:
-      'Frozen okra exporter from India — IQF cut okra (bhindi), uniformly cut, bright green and free-flowing. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA & worldwide.',
+      'Frozen okra exporter from India — IQF cut okra (bhindi), uniformly cut, bright green and free-flowing. HACCP & ISO 22000 certified, APEDA registered. Bulk export to Saudi Arabia, Qatar, UAE & the GCC.',
     keywords: [
       'frozen okra exporter from India',
       'IQF okra cut exporter India',
@@ -346,7 +346,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Frozen Okra Whole',
     seoTitle: 'Frozen Whole Okra Exporter from India | IQF Bhindi Whole',
     seoDescription:
-      'Frozen whole okra exporter from India — IQF whole bhindi, tender pods, stem trimmed. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, retailers & food service worldwide.',
+      'Frozen whole okra exporter from India — IQF whole bhindi, tender pods, stem trimmed. HACCP & ISO 22000 certified, APEDA registered. Bulk supply for importers, retailers & food service in the GCC.',
     keywords: [
       'frozen whole okra exporter from India',
       'frozen okra exporter from India',
@@ -383,7 +383,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Frozen Bitter Gourd Slices',
     seoTitle: 'Frozen Bitter Gourd Exporter from India | IQF Karela Slices',
     seoDescription:
-      'Frozen bitter gourd exporter from India — IQF karela slices, uniformly cut and caliper-checked. HACCP & ISO 22000 certified, APEDA registered. Bulk export to UAE, UK, USA, Canada & worldwide.',
+      'Frozen bitter gourd exporter from India — IQF karela slices, uniformly cut and caliper-checked. HACCP & ISO 22000 certified, APEDA registered. Bulk export to Saudi Arabia, Qatar, UAE & the GCC.',
     keywords: [
       'frozen bitter gourd exporter from India',
       'frozen karela exporter from India',
@@ -396,7 +396,7 @@ export const allProductSeoData: ProductSeoData[] = [
     highlights: [
       'Uniform slices, approx. 4–5 mm, caliper-checked',
       'IQF-frozen, deep green colour retained',
-      'High demand with South Asian diaspora markets',
+      'Steady demand across the Gulf',
       '18-month shelf life; any pack size on request',
     ],
     shelfLife: '18 months',
@@ -633,7 +633,7 @@ export const allProductSeoData: ProductSeoData[] = [
     name: 'Frozen Tindora (Ivy Gourd)',
     seoTitle: 'Frozen Tindora Exporter from India | IQF Ivy Gourd (Tendli)',
     seoDescription:
-      'Frozen tindora (ivy gourd, tendli) exporter from India — blanched, IQF-frozen. 10 kg cartons, any pack size. 18-month shelf life. Bulk supply for ethnic grocers worldwide.',
+      'Frozen tindora (ivy gourd, tendli) exporter from India — blanched, IQF-frozen. 10 kg cartons, any pack size. 18-month shelf life. Bulk supply for grocers across the GCC.',
     keywords: [
       'frozen tindora exporter from India',
       'frozen ivy gourd supplier India',
@@ -641,7 +641,7 @@ export const allProductSeoData: ProductSeoData[] = [
       'frozen Indian vegetables exporter',
     ],
     details:
-      'Tindora (ivy gourd, also called tendli or kundru) is a staple of South Asian cooking. We blanch and IQF-freeze it at peak freshness for importers and ethnic grocery chains serving Indian communities in the Gulf, UK, USA, Canada and Australia. Harvested July–September.',
+      'Tindora (ivy gourd, also called tendli or kundru) is a staple of South Asian cooking. We blanch and IQF-freeze it at peak freshness for importers and ethnic grocery chains serving Indian communities across the Gulf. Harvested July–September.',
     highlights: [
       'Blanched and IQF-frozen',
       'Popular with South Asian diaspora markets',
@@ -703,7 +703,7 @@ export const allProductSeoData: ProductSeoData[] = [
       'frozen Indian vegetables exporter',
     ],
     details:
-      'Moringa drumsticks cut into uniform 65 mm pieces, free from hard fibrous material, and IQF-frozen. An essential ingredient in sambar and South Indian curries, in steady demand with diaspora markets worldwide. Harvested March–April.',
+      'Moringa drumsticks cut into uniform 65 mm pieces, free from hard fibrous material, and IQF-frozen. An essential ingredient in sambar and South Indian curries, in steady demand across the Gulf. Harvested March–April.',
     highlights: [
       'Uniform pieces: 65 mm (±5) × 12 mm (±2)',
       'Free from hard fibrous material',
@@ -812,28 +812,28 @@ export interface ExportMarket {
 
 export const EXPORT_MARKETS: ExportMarket[] = [
   {
-    region: 'UAE & Middle East',
-    countries: 'UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain',
+    region: 'Saudi Arabia',
+    countries: 'Jeddah Islamic Port · King Abdulaziz Port, Dammam',
     copy: (name) =>
-      `We ship ${name.toLowerCase()} in reefer containers from Nhava Sheva (JNPT) to Jebel Ali, Dammam, Hamad and other Gulf ports. The short sea route keeps transit times low, and bilingual Arabic/English labelling is available for retail packs.`,
+      `We supply ${name.toLowerCase()} to Saudi importers, frozen food distributors and wholesalers in full 40 ft reefer containers, shipped from Nhava Sheva (JNPT) to Jeddah or Dammam. Labels can be printed in Arabic and English to GCC standards, ready for your SFDA-registered importer.`,
   },
   {
-    region: 'United Kingdom & Europe',
-    countries: 'United Kingdom, Germany, Netherlands and the wider EU',
+    region: 'Qatar',
+    countries: 'Hamad Port, Doha',
     copy: (name) =>
-      `For UK and European importers we supply ${name.toLowerCase()} produced under our HACCP and ISO 22000 food safety systems, with phytosanitary certificate, certificate of origin and certificate of analysis prepared for each shipment.`,
+      `For Qatari wholesalers and suppliers to hotels, caterers and supermarkets, we ship ${name.toLowerCase()} in full reefer containers to Hamad Port, in bulk food-service cartons or private-label retail packs with Arabic/English labelling.`,
   },
   {
-    region: 'USA & Canada',
-    countries: 'United States, Canada',
+    region: 'UAE',
+    countries: 'Jebel Ali, Dubai',
     copy: (name) =>
-      `North American distributors and ethnic grocery chains buy ${name.toLowerCase()} from us in bulk cartons and private-label retail packs. We work with your customs broker on the documentation needed for FDA (USA) and CFIA (Canada) import requirements.`,
+      `We ship ${name.toLowerCase()} to Jebel Ali for UAE importers and re-exporters. The short sea route from India's west coast keeps transit times and freight costs low, with bilingual Arabic/English labelling available.`,
   },
   {
-    region: 'Asia Pacific',
-    countries: 'Singapore, Malaysia, Japan, Australia',
+    region: 'Oman, Kuwait & Bahrain',
+    countries: 'Sohar · Shuwaikh · Khalifa Bin Salman Port',
     copy: (name) =>
-      `We export ${name.toLowerCase()} to importers and food-service companies across Southeast Asia and Australia, with full cold-chain handling and documentation support for import permits where the destination requires them.`,
+      `We supply ${name.toLowerCase()} to importers and distributors across the rest of the GCC, with phytosanitary certificate, certificate of origin and certificate of analysis prepared for every container.`,
   },
 ]
 

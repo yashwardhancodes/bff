@@ -304,7 +304,7 @@ export const blogPosts: BlogPost[] = [
         heading: 'Why source frozen vegetables from India?',
         paragraphs: [
           'India grows a wide range of vegetables across several climate zones, which gives exporters access to raw material for much of the year. Indian processors also produce vegetables that are hard to source elsewhere at scale, such as okra, bitter gourd and baby corn, alongside global staples like sweet corn, green peas, broccoli and French fries.',
-          'For buyers in the Gulf, the short sea route from India’s west coast ports keeps transit times and freight costs low. For buyers in the UK, EU, USA and Canada, Indian frozen vegetables meet strong demand from South Asian communities and from food manufacturers looking for competitive pricing.',
+          'For buyers in the Gulf, the short sea route from India’s west coast ports keeps transit times and freight costs low. Indian frozen vegetables also meet strong demand from the Gulf’s large South Asian population and from food manufacturers looking for competitive pricing.',
         ],
       },
       {
@@ -339,7 +339,7 @@ export const blogPosts: BlogPost[] = [
           'ISO 22000: an international food safety management system that builds on HACCP and covers traceability, supplier control and audits.',
           'FSSAI licence: mandatory for food businesses in India.',
           'APEDA registration: India’s registration for agricultural and processed food exporters.',
-          'Market-specific requirements: for example, US FDA food facility registration for shipments to the United States, or retailer standards such as BRCGS where your customer requires them.',
+          'Market-specific requirements: for example, Saudi Food and Drug Authority (SFDA) requirements for Saudi Arabia, or retailer standards such as BRCGS where your customer requires them.',
         ],
       },
       {

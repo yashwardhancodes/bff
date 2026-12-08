@@ -41,7 +41,7 @@ export const certifications: Certification[] = [
     summary:
       'HACCP is the internationally recognised system for identifying and controlling food safety hazards at every stage of the food chain. Baliraja Farm Fresh is HACCP certified by London Cert Ltd., UK, for the procurement, processing, storage, trading, import, export, distribution and wholesale of frozen fruits and vegetables and processed food products.',
     buyerBenefit:
-      'Importers and retailers in the Middle East, UK, EU and North America routinely ask suppliers for HACCP. It shows that food safety hazards are identified and controlled at each critical point, from procurement through processing and cold storage to export.',
+      'Importers and retailers in Saudi Arabia, Qatar, the UAE and across the GCC routinely ask suppliers for HACCP. It shows that food safety hazards are identified and controlled at each critical point, from procurement through processing and cold storage to export.',
     file: '/certificates/haccp-certificate.jpg',
     fileIsImage: true,
     imageSize: { width: 2506, height: 3534 },

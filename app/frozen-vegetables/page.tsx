@@ -14,7 +14,7 @@ const SHOW_MADE_TO_ORDER = false
 export const metadata: Metadata = {
   title: 'Frozen Vegetables Exporter from India | IQF Bulk Supplier',
   description:
-    'Frozen vegetables exporter from India — IQF sweet corn, okra (cut, whole & baby), bitter gourd, cauliflower, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export worldwide.',
+    'Frozen vegetables exporter from India — IQF sweet corn, okra (cut, whole & baby), bitter gourd, cauliflower, green peas & mixed vegetables. HACCP & ISO 22000 certified. 50 MT/day plant, bulk export to Saudi Arabia, Qatar & the GCC.',
   keywords: [
     'frozen vegetables exporter from India',
     'IQF frozen vegetables supplier India',
@@ -193,7 +193,7 @@ export default function FrozenVegetablesPage() {
               ['50 MT', 'Daily IQF capacity'],
               ['2000 MT', 'Cold storage'],
               ['2000+', 'Farmer network'],
-              ['10+', 'Export countries'],
+              ['GCC', 'Focus market'],
             ].map(([n, l]) => (
               <div key={l} className="bg-white border border-gray-100 rounded-2xl p-5 text-center">
                 <div className="text-3xl font-bold text-amber-600">{n}</div>

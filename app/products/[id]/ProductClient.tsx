@@ -248,7 +248,7 @@ const products: Product[] = [
     highlights: [
       'Uniform slices, approx. 4–5 mm, caliper-checked',
       'IQF-frozen, deep green colour retained',
-      'High demand with South Asian diaspora markets',
+      'Steady demand across the Gulf',
       'Available in retail packs and bulk export cartons',
     ],
     nutrition: { servingSize: '100g', calories: 17, totalFat: '0.2g', sodium: '5mg', totalCarbs: '3.7g', protein: '1g' },
