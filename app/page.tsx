@@ -708,8 +708,8 @@ export default function Home() {
 
           {/* Export Markets */}
           <div className="bg-white rounded-2xl p-8 shadow-sm border border-amber-100 mb-10">
-            <h3 className="text-xl font-bold text-gray-900 mb-2 text-center">Countries We Supply</h3>
-            <p className="text-gray-500 text-sm text-center mb-8">Supplying importers, distributors &amp; wholesalers across the Middle East</p>
+            <h3 className="text-xl font-bold text-gray-900 mb-2 text-center">Currently Supplying</h3>
+            <p className="text-gray-500 text-sm text-center mb-8">Importers, distributors &amp; wholesalers across the Middle East — enquiries from other countries are welcome</p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
               {[
                 { code: 'sa', name: 'Saudi Arabia', region: 'Jeddah · Dammam' },
@@ -1325,7 +1325,7 @@ export default function Home() {
               },
               {
                 q: 'Which countries do you supply frozen vegetables to?',
-                a: 'We focus on the Middle East: Saudi Arabia, Qatar, the UAE, Oman, Kuwait and Bahrain. We supply importers, frozen food distributors, wholesalers, supermarket chains and food processors across the GCC.',
+                a: 'We currently supply buyers in the Middle East: Saudi Arabia, Qatar, the UAE, Oman, Kuwait and Bahrain, including importers, frozen food distributors, wholesalers, supermarket chains and food processors. We also welcome enquiries from importers in other countries; send us your destination port and we will quote.',
               },
               {
                 q: 'Do you supply frozen vegetables to Saudi Arabia and Qatar?',
