@@ -212,6 +212,18 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
                     </div>
                   ))}
                 </div>
+                {product.id === 1 && (
+                  <p className="mt-6 text-sm text-gray-700">
+                    Importing sweet corn into Russia?{' '}
+                    <a href="/frozen-sweet-corn-russia" className="text-amber-600 font-semibold hover:text-amber-700">
+                      Frozen sweet corn supplier for Russia →
+                    </a>
+                    <span className="mx-2 text-gray-300">|</span>
+                    <a href="/ru/frozen-sweet-corn" hrefLang="ru" className="text-amber-600 font-semibold hover:text-amber-700">
+                      На русском →
+                    </a>
+                  </p>
+                )}
               </div>
             </div>
 

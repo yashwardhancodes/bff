@@ -19,6 +19,76 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'frozen-sweet-corn-supplier-russia',
+    title: 'Importing Frozen Sweet Corn into Russia from India: A Buyer’s Guide',
+    description:
+      'A guide for Russian importers, distributors and wholesalers sourcing IQF frozen sweet corn kernels from India: specs, shipping routes to St Petersburg, Novorossiysk and Vladivostok, labelling and documents.',
+    date: '2026-12-21',
+    keywords: [
+      'frozen sweet corn supplier Russia',
+      'import frozen sweet corn Russia',
+      'frozen sweet corn exporter to Russia',
+      'IQF sweet corn kernels Russia',
+      'frozen corn wholesale Russia',
+      'Indian frozen vegetables Russia',
+    ],
+    readMinutes: 5,
+    coverProductId: 1,
+    relatedProductIds: [1, 3, 5],
+    intro:
+      'Frozen sweet corn is a year-round staple for Russian supermarkets, frozen food brands, HoReCa distributors and food manufacturers, who use it in salads, pizza, ready meals and vegetable blends. This guide is for importers and wholesalers in Russia who are considering IQF frozen sweet corn kernels from India.',
+    sections: [
+      {
+        heading: 'Why look at India for frozen sweet corn',
+        paragraphs: [
+          'India grows sweet corn on a large scale, and Indian IQF plants freeze it within hours of harvest. For Russian buyers, an Indian supplier adds another source alongside existing ones, which helps when prices or availability tighten elsewhere.',
+          'Indian exporters also pack under the buyer’s brand and print labels in the buyer’s language, so the product can go straight onto Russian retail shelves or into food-service channels.',
+        ],
+      },
+      {
+        heading: 'What to ask for in the specification',
+        paragraphs: ['Agree these points with your supplier before the first order:'],
+        bullets: [
+          'Variety and Brix: sweet corn kernels with Brix around 12–13 give a sweet, consistent product.',
+          'Colour and defects: characteristic yellow colour, with limits for husk, silk and damaged kernels.',
+          'Microbiology: limits for E. coli and total plate count, confirmed by a certificate of analysis for each lot.',
+          'Packing: 10 kg bulk cartons for food service and repacking, or 400 g–1 kg retail bags under your brand.',
+          'Non-GMO status and shelf life (typically 18 months at -18°C).',
+        ],
+      },
+      {
+        heading: 'Shipping routes from India to Russia',
+        paragraphs: [
+          'Frozen sweet corn ships at -18°C in 40 ft reefer containers from Indian west coast ports such as Nhava Sheva (JNPT). Ask your supplier to quote to the Russian port closest to your cold store:',
+        ],
+        bullets: [
+          'St Petersburg (Baltic Sea): for Moscow, St Petersburg and north-west Russia.',
+          'Novorossiysk (Black Sea): for southern Russia, the Volga region and central Russia.',
+          'Vladivostok (Far East): for Siberia and the Russian Far East.',
+        ],
+      },
+      {
+        heading: 'Why a full container of one product works best',
+        paragraphs: [
+          'A full 40 ft reefer holds about 23 MT of sweet corn (2,300 cartons of 10 kg). Ordering a full container of a single product gives the lowest freight cost per kilo and keeps the whole shipment to one production lot, with one set of test results and consistent quality across every carton.',
+        ],
+      },
+      {
+        heading: 'Labelling, conformity and documents',
+        paragraphs: [
+          'Food imported into Russia must meet the Eurasian Economic Union (EAEU) technical regulations, including Russian-language labelling and confirmation of conformity. Your customs broker or importer of record should confirm current requirements before the first shipment, and your supplier should print labels to match.',
+          'From the exporter, expect a phytosanitary certificate, certificate of origin, certificate of analysis, commercial invoice, packing list and bill of lading with every container.',
+        ],
+      },
+      {
+        heading: 'Working with Baliraja Farm Fresh',
+        paragraphs: [
+          'Baliraja Farm Fresh produces IQF frozen sweet corn kernels at its HACCP and ISO 22000 certified plant in Maharashtra, India, and currently supplies buyers in Saudi Arabia, Qatar and the GCC. We are now taking enquiries from importers in Russia. Send us your quantity, destination port and packing requirements for a quote; you can write to us in English or Russian.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'frozen-cauliflower-exporter-india',
     title: 'IQF Frozen Cauliflower Florets from India: Grades, Season and Bulk Supply for Importers',
     description:

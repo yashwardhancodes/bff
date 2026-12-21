@@ -3,7 +3,7 @@ import { productSeoData } from '@/lib/productData';
 import { blogPosts } from '@/lib/blogData';
 
 const BASE_URL = 'https://bfffrozencorns.com';
-const LAST_UPDATED = '2026-12-08';
+const LAST_UPDATED = '2026-12-21';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const productRoutes: MetadataRoute.Sitemap = productSeoData.map((product) => ({
@@ -44,6 +44,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: LAST_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.7,
+    },
+    {
+      url: `${BASE_URL}/frozen-sweet-corn-russia`,
+      lastModified: LAST_UPDATED,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: { languages: { en: `${BASE_URL}/frozen-sweet-corn-russia`, ru: `${BASE_URL}/ru/frozen-sweet-corn` } },
+    },
+    {
+      url: `${BASE_URL}/ru/frozen-sweet-corn`,
+      lastModified: LAST_UPDATED,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: { languages: { ru: `${BASE_URL}/ru/frozen-sweet-corn`, en: `${BASE_URL}/frozen-sweet-corn-russia` } },
     },
     ...productRoutes,
     ...blogRoutes,

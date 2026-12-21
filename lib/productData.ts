@@ -45,6 +45,8 @@ export const allProductSeoData: ProductSeoData[] = [
       'IQF sweet corn bulk supplier India',
       'IQF sweet corn kernels exporter India',
       'frozen corn kernels manufacturer India',
+      'frozen sweet corn supplier Russia',
+      'frozen sweet corn exporter to Russia',
     ],
     details:
       'Sourced from selected farms across Maharashtra, our Frozen Sweet Corn Kernels are harvested at peak ripeness and IQF-frozen to lock in farm-fresh flavour and nutrition.',
@@ -69,6 +71,24 @@ export const allProductSeoData: ProductSeoData[] = [
     microLimits: [
       ['E. coli', '<10 cfu/g'],
       ['Total plate count', '<10,000 cfu/g'],
+    ],
+    faqs: [
+      {
+        q: 'What is the minimum order for frozen sweet corn?',
+        a: 'One full 40 ft reefer container of sweet corn, about 23 MT (2,300 cartons × 10 kg). Each container is one product from one production lot.',
+      },
+      {
+        q: 'Is your sweet corn non-GMO?',
+        a: 'Yes. Our IQF sweet corn kernels are non-GMO, harvested at peak sweetness (Brix 12–13) and frozen within hours of harvest.',
+      },
+      {
+        q: 'Which countries do you supply frozen sweet corn to?',
+        a: 'We currently supply buyers in Saudi Arabia, Qatar, the UAE and the wider GCC, and we are now taking enquiries from importers in Russia, with shipping to St Petersburg, Novorossiysk or Vladivostok.',
+      },
+      {
+        q: 'Can you pack sweet corn under our brand with Russian or Arabic labels?',
+        a: 'Yes. We pack in 10 kg bulk cartons, 1 kg bags or retail packs under your brand, with labels printed in Russian, Arabic or English to your text.',
+      },
     ],
   },
   {
