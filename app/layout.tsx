@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import Image from 'next/image';
 import Analytics from '@/components/Analytics';
-import { productSeoData, OG_IMAGE } from '@/lib/productData';
+import { OG_IMAGE } from '@/lib/productData';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -154,14 +154,6 @@ export default function RootLayout({
             areaServed: 'Middle East',
           },
         ],
-        hasOfferCatalog: {
-          '@type': 'OfferCatalog',
-          name: 'Frozen Vegetables Export Catalogue',
-          itemListElement: productSeoData.map(({ id, name }) => ({
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name, url: `${BASE_URL}/products/${id}` },
-          })),
-        },
         sameAs: [
           'https://www.linkedin.com/company/baliraja-farm-fresh',
           'https://www.instagram.com/balirajafarmfresh/',
