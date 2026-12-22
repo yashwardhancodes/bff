@@ -6,22 +6,26 @@ import Script from 'next/script'
 
 export const GA_MEASUREMENT_ID = 'G-3Y574Z8FDP'
 export const META_PIXEL_ID = '1944020050291489'
+export const YANDEX_METRIKA_ID = 115268950
 
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void
     fbq?: (...args: unknown[]) => void
+    ym?: (...args: unknown[]) => void
   }
 }
 
 /**
  * Send a GA4 event; safe to call before gtag has loaded or when it is blocked.
- * Lead events are also sent to the Meta Pixel as a standard `Lead` event.
+ * Lead events are also sent to the Meta Pixel as a standard `Lead` event,
+ * and to Yandex Metrika as the goal `lead` (create a JavaScript-event goal with ID `lead` in Metrika).
  */
 export function trackEvent(name: string, params: Record<string, string | number> = {}) {
   window.gtag?.('event', name, params)
   if (name === 'generate_lead') {
     window.fbq?.('track', 'Lead', { content_name: String(params.product ?? params.method ?? '') })
+    window.ym?.(YANDEX_METRIKA_ID, 'reachGoal', 'lead', params)
   }
 }
 
@@ -31,15 +35,19 @@ export function trackEvent(name: string, params: Record<string, string | number>
  * Enquiry form submissions are tracked in EnquiryForm.
  */
 export default function Analytics() {
-  // Meta Pixel: the init script sends the first PageView; send one for each client-side navigation after that
+  // Meta Pixel and Yandex Metrika: the init scripts record the first page view;
+  // record one for each client-side navigation after that
   const pathname = usePathname()
-  const firstView = useRef(true)
+  const lastUrl = useRef<string | null>(null)
   useEffect(() => {
-    if (firstView.current) {
-      firstView.current = false
+    const url = window.location.href
+    if (lastUrl.current === null) {
+      lastUrl.current = url
       return
     }
     window.fbq?.('track', 'PageView')
+    window.ym?.(YANDEX_METRIKA_ID, 'hit', url, { referer: lastUrl.current })
+    lastUrl.current = url
   }, [pathname])
 
   useEffect(() => {
@@ -91,6 +99,23 @@ fbq('track', 'PageView');`}
           src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`} />
       </noscript>
       {/* End Meta Pixel Code */}
+      {/* Yandex.Metrika counter */}
+      <Script id="yandex-metrika" strategy="afterInteractive">
+        {`(function(m,e,t,r,i,k,a){
+    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=${YANDEX_METRIKA_ID}', 'ym');
+ym(${YANDEX_METRIKA_ID}, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});`}
+      </Script>
+      <noscript>
+        <div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`https://mc.yandex.ru/watch/${YANDEX_METRIKA_ID}`} style={{ position: 'absolute', left: '-9999px' }} alt="" />
+        </div>
+      </noscript>
+      {/* /Yandex.Metrika counter */}
     </>
   )
 }
